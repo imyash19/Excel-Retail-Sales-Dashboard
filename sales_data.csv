@@ -1,0 +1,1801 @@
+OrderID,OrderDate,Region,SalesRep,Category,Product,Quantity,UnitPrice,Discount,Revenue,Cost,Profit
+10001,2025-10-16,East,Priya Sharma,Electronics,Headphones,4,9944,0.1,35798.4,25854.4,9944.0
+10002,2024-03-30,North,Aman Gupta,Groceries,Rice 5kg,4,107,0.1,385.2,278.2,107.0
+10003,2024-07-22,West,Karan Mehta,Groceries,Cooking Oil,5,512,0,2560,1664.0,896.0
+10004,2024-10-11,East,Aman Gupta,Furniture,Desk,2,4669,0.1,8404.2,6069.7,2334.5
+10005,2024-09-27,North,Sneha Iyer,Electronics,Smartwatch,2,36978,0.2,59164.8,48071.4,11093.4
+10006,2025-01-05,North,Divya Nair,Furniture,Office Chair,4,4114,0.05,15633.2,10696.4,4936.8
+10007,2024-10-11,South,Rohit Verma,Groceries,Snack Pack,6,798,0.15,4069.8,3112.2,957.6
+10008,2025-10-25,South,Karan Mehta,Electronics,Tablet,12,16843,0,202116,131375.4,70740.6
+10009,2025-10-17,North,Priya Sharma,Furniture,Bookshelf,1,14645,0,14645,9519.25,5125.75
+10010,2025-08-03,West,Sneha Iyer,Clothing,Jeans,11,1384,0,15224,9895.6,5328.4
+10011,2025-07-28,West,Karan Mehta,Clothing,Cap,7,866,0.05,5758.9,3940.3,1818.6
+10012,2024-04-03,South,Divya Nair,Electronics,Headphones,3,28466,0.05,81128.1,55508.7,25619.4
+10013,2025-09-02,East,Karan Mehta,Groceries,Tea Box,1,848,0,848,551.2,296.8
+10014,2025-10-18,East,Sneha Iyer,Clothing,T-Shirt,3,3257,0,9771,6351.15,3419.85
+10015,2025-05-27,North,Divya Nair,Furniture,Bed Frame,5,18135,0,90675,58938.75,31736.25
+10016,2025-01-17,North,Karan Mehta,Furniture,Bed Frame,6,2138,0.2,10262.4,8338.2,1924.2
+10017,2024-11-10,South,Karan Mehta,Furniture,Office Chair,2,17424,0.1,31363.2,22651.2,8712.0
+10018,2024-05-08,South,Rohit Verma,Furniture,Sofa,9,15365,0.2,110628.0,89885.25,20742.75
+10019,2025-12-07,West,Divya Nair,Furniture,Bookshelf,11,15855,0,174405,113363.25,61041.75
+10020,2024-09-10,East,Aman Gupta,Furniture,Office Chair,10,9040,0,90400,58760.0,31640.0
+10021,2024-03-13,North,Aman Gupta,Electronics,Smartphone,6,5443,0.15,27759.3,21227.7,6531.6
+10022,2025-05-12,South,Divya Nair,Furniture,Bed Frame,10,16988,0.05,161386.0,110422.0,50964.0
+10023,2025-02-20,North,Divya Nair,Furniture,Office Chair,7,15379,0.2,86122.4,69974.45,16147.95
+10024,2024-02-25,West,Divya Nair,Electronics,Headphones,6,7961,0.1,42989.4,31047.9,11941.5
+10025,2025-04-04,South,Rohit Verma,Furniture,Sofa,8,3970,0,31760,20644.0,11116.0
+10026,2024-02-21,South,Priya Sharma,Electronics,Headphones,7,32626,0,228382,148448.3,79933.7
+10027,2024-06-17,West,Rohit Verma,Groceries,Rice 5kg,8,828,0.2,5299.2,4305.6,993.6
+10028,2025-07-23,South,Rohit Verma,Groceries,Cooking Oil,4,635,0,2540,1651.0,889.0
+10029,2024-11-17,West,Karan Mehta,Electronics,Headphones,9,11117,0.2,80042.4,65034.45,15007.95
+10030,2024-07-09,North,Divya Nair,Electronics,Tablet,4,27261,0.1,98139.6,70878.6,27261.0
+10031,2025-08-31,North,Sneha Iyer,Electronics,Tablet,11,39051,0,429561,279214.65,150346.35
+10032,2024-07-28,East,Sneha Iyer,Clothing,Jeans,3,1528,0,4584,2979.6,1604.4
+10033,2024-03-15,North,Aman Gupta,Electronics,Smartwatch,9,14769,0,132921,86398.65,46522.35
+10034,2024-03-11,East,Priya Sharma,Furniture,Bookshelf,8,24553,0.2,157139.2,127675.6,29463.6
+10035,2025-10-31,East,Divya Nair,Electronics,Tablet,2,9600,0.15,16320.0,12480.0,3840.0
+10036,2025-07-20,East,Karan Mehta,Furniture,Bookshelf,4,8171,0.2,26147.2,21244.6,4902.6
+10037,2024-09-27,North,Aman Gupta,Groceries,Snack Pack,11,83,0,913,593.45,319.55
+10038,2024-05-13,West,Karan Mehta,Clothing,Jeans,12,339,0,4068,2644.2,1423.8
+10039,2025-12-08,North,Rohit Verma,Furniture,Bed Frame,10,6352,0,63520,41288.0,22232.0
+10040,2024-11-11,East,Priya Sharma,Clothing,T-Shirt,11,721,0.2,6344.8,5155.15,1189.65
+10041,2025-07-27,South,Priya Sharma,Groceries,Tea Box,3,263,0.15,670.65,512.85,157.8
+10042,2024-12-06,East,Priya Sharma,Groceries,Cooking Oil,12,561,0,6732,4375.8,2356.2
+10043,2024-07-23,East,Priya Sharma,Groceries,Snack Pack,4,488,0,1952,1268.8,683.2
+10044,2024-10-12,East,Divya Nair,Electronics,Laptop,9,26993,0,242937,157909.05,85027.95
+10045,2024-04-28,East,Aman Gupta,Clothing,Jeans,2,1715,0.2,2744.0,2229.5,514.5
+10046,2024-11-17,North,Sneha Iyer,Groceries,Tea Box,10,805,0.05,7647.5,5232.5,2415.0
+10047,2024-01-02,West,Aman Gupta,Furniture,Bookshelf,11,21919,0.2,192887.2,156720.85,36166.35
+10048,2024-05-07,East,Divya Nair,Clothing,Cap,7,3155,0.1,19876.5,14355.25,5521.25
+10049,2024-05-10,West,Divya Nair,Furniture,Sofa,12,21669,0.05,247026.6,169018.2,78008.4
+10050,2025-07-15,East,Priya Sharma,Electronics,Laptop,7,38809,0.05,258079.85,176580.95,81498.9
+10051,2025-03-28,West,Divya Nair,Groceries,Cooking Oil,3,607,0.15,1547.85,1183.65,364.2
+10052,2025-10-10,South,Divya Nair,Clothing,T-Shirt,5,903,0,4515,2934.75,1580.25
+10053,2024-09-07,North,Sneha Iyer,Groceries,Tea Box,7,815,0.15,4849.25,3708.25,1141.0
+10054,2025-01-28,South,Priya Sharma,Groceries,Coffee Beans,11,515,0,5665,3682.25,1982.75
+10055,2024-06-29,South,Aman Gupta,Groceries,Rice 5kg,8,623,0.1,4485.6,3239.6,1246.0
+10056,2025-09-01,West,Karan Mehta,Clothing,Sneakers,8,2143,0.2,13715.2,11143.6,2571.6
+10057,2024-09-10,West,Divya Nair,Clothing,Cap,4,617,0,2468,1604.2,863.8
+10058,2024-08-28,East,Karan Mehta,Clothing,Jacket,2,1247,0.15,2119.9,1621.1,498.8
+10059,2024-06-05,West,Sneha Iyer,Furniture,Office Chair,6,16767,0,100602,65391.3,35210.7
+10060,2025-03-06,North,Karan Mehta,Groceries,Tea Box,7,385,0.2,2156.0,1751.75,404.25
+10061,2025-02-03,South,Sneha Iyer,Groceries,Tea Box,4,109,0.05,414.2,283.4,130.8
+10062,2024-12-10,West,Priya Sharma,Groceries,Cooking Oil,10,686,0.1,6174.0,4459.0,1715.0
+10063,2025-11-09,West,Priya Sharma,Electronics,Headphones,8,12709,0,101672,66086.8,35585.2
+10064,2024-08-04,East,Sneha Iyer,Groceries,Snack Pack,5,561,0,2805,1823.25,981.75
+10065,2025-07-06,South,Divya Nair,Electronics,Laptop,2,43513,0,87026,56566.9,30459.1
+10066,2024-07-23,South,Priya Sharma,Electronics,Tablet,3,31835,0,95505,62078.25,33426.75
+10067,2025-04-21,South,Karan Mehta,Clothing,Jacket,10,1574,0.1,14166.0,10231.0,3935.0
+10068,2024-01-27,West,Sneha Iyer,Clothing,Cap,12,2725,0.2,26160.0,21255.0,4905.0
+10069,2025-10-04,East,Divya Nair,Furniture,Office Chair,10,20044,0.1,180396.0,130286.0,50110.0
+10070,2025-03-14,East,Aman Gupta,Clothing,T-Shirt,7,2075,0.15,12346.25,9441.25,2905.0
+10071,2025-04-15,South,Divya Nair,Furniture,Sofa,9,10350,0.2,74520.0,60547.5,13972.5
+10072,2025-05-10,East,Rohit Verma,Groceries,Coffee Beans,4,329,0.2,1052.8,855.4,197.4
+10073,2025-04-20,North,Sneha Iyer,Groceries,Snack Pack,6,443,0.2,2126.4,1727.7,398.7
+10074,2024-09-21,East,Karan Mehta,Clothing,Jacket,1,650,0.15,552.5,422.5,130.0
+10075,2025-02-20,South,Divya Nair,Groceries,Tea Box,8,538,0.2,3443.2,2797.6,645.6
+10076,2024-01-18,South,Sneha Iyer,Electronics,Laptop,12,16745,0,200940,130611.0,70329.0
+10077,2025-04-29,East,Rohit Verma,Clothing,Sneakers,12,1555,0,18660,12129.0,6531.0
+10078,2024-05-03,North,Divya Nair,Furniture,Bookshelf,9,7776,0.05,66484.8,45489.6,20995.2
+10079,2024-10-10,South,Rohit Verma,Clothing,T-Shirt,4,1538,0.15,5229.2,3998.8,1230.4
+10080,2025-06-30,North,Aman Gupta,Furniture,Bookshelf,9,24352,0.2,175334.4,142459.2,32875.2
+10081,2025-05-17,East,Sneha Iyer,Electronics,Headphones,8,29666,0,237328,154263.2,83064.8
+10082,2025-05-04,West,Sneha Iyer,Electronics,Headphones,2,38615,0,77230,50199.5,27030.5
+10083,2024-06-01,South,Aman Gupta,Clothing,T-Shirt,9,2741,0.1,22202.1,16034.85,6167.25
+10084,2024-08-19,West,Rohit Verma,Groceries,Coffee Beans,10,715,0,7150,4647.5,2502.5
+10085,2025-09-16,South,Rohit Verma,Electronics,Smartphone,11,6120,0.1,60588.0,43758.0,16830.0
+10086,2024-03-17,West,Sneha Iyer,Furniture,Office Chair,12,16898,0,202776,131804.4,70971.6
+10087,2024-10-22,North,Divya Nair,Clothing,Sneakers,4,2715,0.2,8688.0,7059.0,1629.0
+10088,2024-07-21,South,Divya Nair,Groceries,Rice 5kg,3,141,0,423,274.95,148.05
+10089,2024-11-10,North,Sneha Iyer,Clothing,Sneakers,12,1948,0.1,21038.4,15194.4,5844.0
+10090,2025-07-06,North,Karan Mehta,Groceries,Coffee Beans,1,336,0,336,218.4,117.6
+10091,2024-04-03,North,Divya Nair,Furniture,Bed Frame,5,2818,0,14090,9158.5,4931.5
+10092,2025-04-26,South,Karan Mehta,Groceries,Snack Pack,7,561,0,3927,2552.55,1374.45
+10093,2025-02-22,North,Priya Sharma,Clothing,Jacket,6,2329,0.15,11877.9,9083.1,2794.8
+10094,2025-02-14,North,Rohit Verma,Electronics,Smartwatch,5,21986,0.2,87944.0,71454.5,16489.5
+10095,2025-06-10,West,Sneha Iyer,Electronics,Tablet,1,13093,0.2,10474.4,8510.45,1963.95
+10096,2025-05-25,South,Rohit Verma,Groceries,Rice 5kg,9,795,0.05,6797.25,4650.75,2146.5
+10097,2024-05-04,South,Divya Nair,Electronics,Tablet,3,21165,0.05,60320.25,41271.75,19048.5
+10098,2024-04-05,West,Aman Gupta,Furniture,Office Chair,11,17830,0.1,176517.0,127484.5,49032.5
+10099,2025-12-23,West,Sneha Iyer,Clothing,Sneakers,4,892,0,3568,2319.2,1248.8
+10100,2025-09-05,East,Sneha Iyer,Furniture,Office Chair,6,10254,0.15,52295.4,39990.6,12304.8
+10101,2024-11-01,West,Karan Mehta,Groceries,Cooking Oil,8,861,0.1,6199.2,4477.2,1722.0
+10102,2025-01-21,South,Divya Nair,Groceries,Snack Pack,4,874,0.05,3321.2,2272.4,1048.8
+10103,2024-02-14,West,Sneha Iyer,Clothing,Sneakers,11,2328,0,25608,16645.2,8962.8
+10104,2025-05-29,West,Aman Gupta,Clothing,T-Shirt,9,3259,0.05,27864.45,19065.15,8799.3
+10105,2025-11-01,West,Rohit Verma,Furniture,Office Chair,6,24198,0,145188,94372.2,50815.8
+10106,2024-12-02,West,Karan Mehta,Groceries,Snack Pack,1,726,0.15,617.1,471.9,145.2
+10107,2024-10-21,West,Aman Gupta,Furniture,Office Chair,11,16038,0,176418,114671.7,61746.3
+10108,2024-01-30,North,Rohit Verma,Electronics,Laptop,6,25365,0.1,136971.0,98923.5,38047.5
+10109,2025-02-25,South,Aman Gupta,Furniture,Desk,10,21806,0.05,207157.0,141739.0,65418.0
+10110,2025-08-20,West,Divya Nair,Furniture,Desk,5,9866,0.2,39464.0,32064.5,7399.5
+10111,2025-04-21,South,Aman Gupta,Clothing,Cap,8,1525,0.05,11590.0,7930.0,3660.0
+10112,2025-12-07,East,Priya Sharma,Clothing,Sneakers,7,1271,0.1,8007.3,5783.05,2224.25
+10113,2025-01-02,North,Divya Nair,Clothing,Jacket,7,2618,0.2,14660.8,11911.9,2748.9
+10114,2024-02-20,South,Karan Mehta,Groceries,Snack Pack,6,715,0,4290,2788.5,1501.5
+10115,2025-11-25,North,Rohit Verma,Furniture,Office Chair,8,20491,0,163928,106553.2,57374.8
+10116,2024-04-02,West,Priya Sharma,Clothing,Jacket,4,1798,0.1,6472.8,4674.8,1798.0
+10117,2024-10-06,West,Rohit Verma,Furniture,Bookshelf,12,5273,0,63276,41129.4,22146.6
+10118,2024-08-19,East,Aman Gupta,Groceries,Tea Box,7,206,0.05,1369.9,937.3,432.6
+10119,2025-01-12,West,Divya Nair,Clothing,Cap,6,1257,0,7542,4902.3,2639.7
+10120,2025-09-26,South,Divya Nair,Clothing,Cap,2,3171,0.15,5390.7,4122.3,1268.4
+10121,2025-02-22,North,Aman Gupta,Electronics,Smartphone,5,33084,0.1,148878.0,107523.0,41355.0
+10122,2024-05-18,East,Divya Nair,Groceries,Coffee Beans,12,840,0.15,8568.0,6552.0,2016.0
+10123,2024-06-07,West,Karan Mehta,Groceries,Rice 5kg,7,459,0,3213,2088.45,1124.55
+10124,2025-03-30,East,Aman Gupta,Groceries,Cooking Oil,11,447,0,4917,3196.05,1720.95
+10125,2025-02-11,North,Sneha Iyer,Clothing,Jeans,2,2928,0.1,5270.4,3806.4,1464.0
+10126,2024-01-22,South,Priya Sharma,Electronics,Laptop,10,14248,0,142480,92612.0,49868.0
+10127,2025-08-23,East,Priya Sharma,Furniture,Desk,10,10585,0.1,95265.0,68802.5,26462.5
+10128,2024-09-13,North,Priya Sharma,Furniture,Office Chair,1,9296,0,9296,6042.4,3253.6
+10129,2024-06-27,South,Divya Nair,Clothing,T-Shirt,7,3354,0.05,22304.1,15260.7,7043.4
+10130,2025-04-04,North,Sneha Iyer,Clothing,Cap,9,477,0.2,3434.4,2790.45,643.95
+10131,2025-11-05,North,Aman Gupta,Clothing,Sneakers,8,3110,0.05,23636.0,16172.0,7464.0
+10132,2025-12-30,North,Rohit Verma,Groceries,Rice 5kg,10,361,0.1,3249.0,2346.5,902.5
+10133,2025-10-10,East,Sneha Iyer,Clothing,Sneakers,9,706,0.15,5400.9,4130.1,1270.8
+10134,2024-04-27,West,Priya Sharma,Furniture,Sofa,7,16360,0.15,97342.0,74438.0,22904.0
+10135,2024-04-07,East,Divya Nair,Clothing,Sneakers,5,3113,0,15565,10117.25,5447.75
+10136,2024-04-03,West,Aman Gupta,Electronics,Headphones,12,25221,0.1,272386.8,196723.8,75663.0
+10137,2025-07-29,West,Rohit Verma,Clothing,T-Shirt,11,1478,0,16258,10567.7,5690.3
+10138,2024-12-26,South,Priya Sharma,Electronics,Tablet,11,32400,0.2,285120.0,231660.0,53460.0
+10139,2025-07-23,East,Karan Mehta,Clothing,T-Shirt,4,3443,0.1,12394.8,8951.8,3443.0
+10140,2025-11-22,East,Aman Gupta,Electronics,Tablet,3,18709,0,56127,36482.55,19644.45
+10141,2024-12-25,South,Karan Mehta,Electronics,Smartphone,11,27065,0.15,253057.75,193514.75,59543.0
+10142,2024-02-01,South,Sneha Iyer,Electronics,Tablet,7,30530,0,213710,138911.5,74798.5
+10143,2024-11-28,South,Priya Sharma,Electronics,Headphones,10,4061,0.05,38579.5,26396.5,12183.0
+10144,2025-11-08,West,Sneha Iyer,Groceries,Coffee Beans,5,433,0.05,2056.75,1407.25,649.5
+10145,2024-04-23,West,Karan Mehta,Clothing,Cap,11,1203,0.1,11909.7,8601.45,3308.25
+10146,2024-02-26,East,Priya Sharma,Electronics,Smartphone,3,17545,0,52635,34212.75,18422.25
+10147,2025-05-24,South,Sneha Iyer,Groceries,Cooking Oil,9,764,0.2,5500.8,4469.4,1031.4
+10148,2024-12-28,North,Sneha Iyer,Electronics,Smartwatch,1,30930,0.05,29383.5,20104.5,9279.0
+10149,2025-08-10,East,Aman Gupta,Groceries,Coffee Beans,7,900,0.1,5670.0,4095.0,1575.0
+10150,2025-04-16,West,Aman Gupta,Clothing,T-Shirt,4,1940,0,7760,5044.0,2716.0
+10151,2025-02-09,South,Rohit Verma,Clothing,Jacket,3,2893,0.1,7811.1,5641.35,2169.75
+10152,2025-06-06,East,Divya Nair,Furniture,Bookshelf,11,9242,0,101662,66080.3,35581.7
+10153,2024-07-21,South,Divya Nair,Furniture,Bed Frame,2,22076,0.2,35321.6,28698.8,6622.8
+10154,2025-07-31,East,Divya Nair,Groceries,Tea Box,6,560,0.05,3192.0,2184.0,1008.0
+10155,2025-10-08,North,Rohit Verma,Clothing,Jacket,9,2191,0,19719,12817.35,6901.65
+10156,2024-02-28,North,Divya Nair,Clothing,Jacket,2,2376,0.05,4514.4,3088.8,1425.6
+10157,2025-08-17,South,Rohit Verma,Electronics,Smartwatch,10,31970,0.05,303715.0,207805.0,95910.0
+10158,2024-04-15,South,Aman Gupta,Clothing,T-Shirt,4,2446,0.1,8805.6,6359.6,2446.0
+10159,2024-06-11,East,Sneha Iyer,Clothing,Jacket,7,2748,0.2,15388.8,12503.4,2885.4
+10160,2025-10-08,East,Aman Gupta,Clothing,T-Shirt,9,1332,0.2,9590.4,7792.2,1798.2
+10161,2025-11-03,North,Karan Mehta,Furniture,Bookshelf,11,12962,0.15,121194.7,92678.3,28516.4
+10162,2025-11-09,North,Rohit Verma,Groceries,Cooking Oil,9,210,0.15,1606.5,1228.5,378.0
+10163,2025-12-20,East,Aman Gupta,Electronics,Smartwatch,6,21041,0.2,100996.8,82059.9,18936.9
+10164,2025-05-12,South,Priya Sharma,Furniture,Desk,2,4814,0.1,8665.2,6258.2,2407.0
+10165,2025-06-23,South,Karan Mehta,Electronics,Laptop,7,10909,0.2,61090.4,49635.95,11454.45
+10166,2025-10-01,North,Sneha Iyer,Furniture,Sofa,6,16055,0.2,77064.0,62614.5,14449.5
+10167,2025-04-04,South,Rohit Verma,Furniture,Bed Frame,8,13553,0.05,103002.8,70475.6,32527.2
+10168,2025-04-17,West,Priya Sharma,Clothing,Sneakers,4,1324,0.15,4501.6,3442.4,1059.2
+10169,2025-05-07,North,Divya Nair,Clothing,Cap,9,643,0,5787,3761.55,2025.45
+10170,2024-10-06,South,Sneha Iyer,Groceries,Tea Box,2,107,0.05,203.3,139.1,64.2
+10171,2024-02-24,East,Priya Sharma,Groceries,Tea Box,7,108,0,756,491.4,264.6
+10172,2024-04-11,South,Aman Gupta,Clothing,Jeans,5,868,0.15,3689.0,2821.0,868.0
+10173,2025-04-25,North,Aman Gupta,Groceries,Tea Box,1,641,0.15,544.85,416.65,128.2
+10174,2025-09-15,East,Priya Sharma,Groceries,Rice 5kg,5,509,0.15,2163.25,1654.25,509.0
+10175,2025-09-29,North,Sneha Iyer,Groceries,Rice 5kg,10,607,0.1,5463.0,3945.5,1517.5
+10176,2024-09-04,West,Aman Gupta,Furniture,Bookshelf,10,9382,0,93820,60983.0,32837.0
+10177,2025-11-11,East,Aman Gupta,Electronics,Tablet,9,36456,0,328104,213267.6,114836.4
+10178,2025-02-03,West,Rohit Verma,Groceries,Rice 5kg,5,433,0,2165,1407.25,757.75
+10179,2025-11-03,East,Priya Sharma,Electronics,Tablet,1,23888,0,23888,15527.2,8360.8
+10180,2025-12-02,South,Priya Sharma,Groceries,Coffee Beans,2,286,0,572,371.8,200.2
+10181,2024-07-23,East,Karan Mehta,Electronics,Laptop,7,36388,0.2,203772.8,165565.4,38207.4
+10182,2025-10-24,East,Aman Gupta,Furniture,Bookshelf,11,10452,0,114972,74731.8,40240.2
+10183,2025-03-23,West,Rohit Verma,Groceries,Coffee Beans,3,456,0.2,1094.4,889.2,205.2
+10184,2025-06-15,West,Aman Gupta,Clothing,T-Shirt,7,2534,0,17738,11529.7,6208.3
+10185,2024-04-15,East,Rohit Verma,Electronics,Laptop,8,40293,0.05,306226.8,209523.6,96703.2
+10186,2024-12-25,East,Karan Mehta,Groceries,Rice 5kg,7,156,0.15,928.2,709.8,218.4
+10187,2025-10-14,South,Aman Gupta,Groceries,Snack Pack,3,528,0,1584,1029.6,554.4
+10188,2024-05-09,East,Rohit Verma,Electronics,Smartphone,7,37974,0.15,225945.3,172781.7,53163.6
+10189,2025-04-05,West,Aman Gupta,Clothing,Jacket,10,1803,0,18030,11719.5,6310.5
+10190,2025-10-27,North,Aman Gupta,Clothing,Jeans,12,2420,0.1,26136.0,18876.0,7260.0
+10191,2024-04-30,West,Priya Sharma,Clothing,Jacket,10,2311,0,23110,15021.5,8088.5
+10192,2024-05-18,South,Divya Nair,Electronics,Smartwatch,8,6553,0,52424,34075.6,18348.4
+10193,2025-12-27,East,Rohit Verma,Electronics,Tablet,3,42592,0,127776,83054.4,44721.6
+10194,2024-05-04,South,Sneha Iyer,Furniture,Desk,1,19654,0.05,18671.3,12775.1,5896.2
+10195,2025-07-18,North,Aman Gupta,Furniture,Bed Frame,5,24992,0.1,112464.0,81224.0,31240.0
+10196,2025-02-24,North,Priya Sharma,Groceries,Tea Box,6,557,0.15,2840.7,2172.3,668.4
+10197,2025-06-13,South,Priya Sharma,Clothing,Jeans,7,808,0,5656,3676.4,1979.6
+10198,2024-11-07,East,Divya Nair,Furniture,Desk,4,18503,0,74012,48107.8,25904.2
+10199,2024-07-20,East,Karan Mehta,Clothing,Jeans,9,2925,0.1,23692.5,17111.25,6581.25
+10200,2025-08-17,East,Karan Mehta,Furniture,Desk,1,4161,0.2,3328.8,2704.65,624.15
+10201,2025-08-13,West,Karan Mehta,Clothing,Jeans,11,2868,0,31548,20506.2,11041.8
+10202,2025-10-19,South,Divya Nair,Clothing,Sneakers,7,598,0,4186,2720.9,1465.1
+10203,2024-06-10,West,Sneha Iyer,Groceries,Coffee Beans,4,400,0.2,1280.0,1040.0,240.0
+10204,2024-11-22,South,Rohit Verma,Clothing,Sneakers,9,1607,0.05,13739.85,9400.95,4338.9
+10205,2024-05-05,South,Priya Sharma,Clothing,Sneakers,2,1873,0.05,3558.7,2434.9,1123.8
+10206,2024-09-11,East,Priya Sharma,Furniture,Bookshelf,3,18366,0,55098,35813.7,19284.3
+10207,2025-05-24,West,Karan Mehta,Electronics,Headphones,8,16576,0,132608,86195.2,46412.8
+10208,2024-02-21,West,Rohit Verma,Clothing,Sneakers,9,2065,0,18585,12080.25,6504.75
+10209,2025-01-09,North,Sneha Iyer,Groceries,Snack Pack,1,451,0.1,405.9,293.15,112.75
+10210,2024-10-22,West,Karan Mehta,Electronics,Smartwatch,5,41644,0,208220,135343.0,72877.0
+10211,2024-04-09,East,Karan Mehta,Groceries,Snack Pack,6,601,0.05,3425.7,2343.9,1081.8
+10212,2025-05-27,North,Priya Sharma,Electronics,Headphones,12,22626,0,271512,176482.8,95029.2
+10213,2025-09-12,East,Priya Sharma,Furniture,Bookshelf,7,11305,0.1,71221.5,51437.75,19783.75
+10214,2025-06-05,East,Sneha Iyer,Groceries,Tea Box,1,192,0.05,182.4,124.8,57.6
+10215,2025-08-20,West,Rohit Verma,Clothing,T-Shirt,11,1232,0,13552,8808.8,4743.2
+10216,2025-08-20,West,Priya Sharma,Groceries,Cooking Oil,11,797,0,8767,5698.55,3068.45
+10217,2024-07-14,East,Sneha Iyer,Electronics,Smartwatch,3,27863,0.1,75230.1,54332.85,20897.25
+10218,2025-09-18,South,Karan Mehta,Groceries,Rice 5kg,4,569,0.1,2048.4,1479.4,569.0
+10219,2025-01-20,West,Karan Mehta,Clothing,Jeans,6,3068,0.2,14726.4,11965.2,2761.2
+10220,2025-11-28,West,Priya Sharma,Clothing,Cap,4,1522,0,6088,3957.2,2130.8
+10221,2024-10-22,East,Sneha Iyer,Furniture,Sofa,6,10460,0.1,56484.0,40794.0,15690.0
+10222,2025-11-23,East,Priya Sharma,Groceries,Coffee Beans,5,160,0,800,520.0,280.0
+10223,2025-03-28,South,Priya Sharma,Clothing,Sneakers,9,3151,0,28359,18433.35,9925.65
+10224,2024-04-21,North,Divya Nair,Furniture,Desk,9,22404,0,201636,131063.4,70572.6
+10225,2025-02-27,North,Divya Nair,Clothing,Sneakers,3,946,0.15,2412.3,1844.7,567.6
+10226,2025-05-02,East,Rohit Verma,Groceries,Cooking Oil,5,171,0.15,726.75,555.75,171.0
+10227,2025-08-10,North,Priya Sharma,Furniture,Bed Frame,7,2690,0.05,17888.5,12239.5,5649.0
+10228,2024-07-09,North,Rohit Verma,Clothing,T-Shirt,10,1672,0.05,15884.0,10868.0,5016.0
+10229,2025-10-18,West,Rohit Verma,Groceries,Cooking Oil,4,828,0.05,3146.4,2152.8,993.6
+10230,2025-10-25,North,Divya Nair,Clothing,Jeans,6,3062,0,18372,11941.8,6430.2
+10231,2024-06-28,East,Aman Gupta,Groceries,Coffee Beans,7,223,0.05,1482.95,1014.65,468.3
+10232,2024-11-27,East,Sneha Iyer,Furniture,Office Chair,4,10248,0.1,36892.8,26644.8,10248.0
+10233,2025-08-09,East,Divya Nair,Electronics,Laptop,4,4871,0,19484,12664.6,6819.4
+10234,2024-06-12,East,Divya Nair,Groceries,Tea Box,2,709,0,1418,921.7,496.3
+10235,2024-08-12,South,Sneha Iyer,Furniture,Sofa,12,13742,0.1,148413.6,107187.6,41226.0
+10236,2025-04-27,North,Karan Mehta,Furniture,Desk,8,24561,0.1,176839.2,127717.2,49122.0
+10237,2024-04-24,South,Karan Mehta,Electronics,Tablet,9,10620,0.05,90801.0,62127.0,28674.0
+10238,2024-04-29,West,Aman Gupta,Furniture,Bed Frame,9,3323,0.1,26916.3,19439.55,7476.75
+10239,2025-03-01,North,Karan Mehta,Groceries,Tea Box,8,102,0.05,775.2,530.4,244.8
+10240,2024-09-17,North,Aman Gupta,Electronics,Smartphone,7,23379,0,163653,106374.45,57278.55
+10241,2024-03-11,East,Sneha Iyer,Groceries,Rice 5kg,3,741,0.05,2111.85,1444.95,666.9
+10242,2025-01-18,West,Sneha Iyer,Groceries,Coffee Beans,2,749,0.2,1198.4,973.7,224.7
+10243,2024-12-22,West,Karan Mehta,Electronics,Smartphone,3,15394,0,46182,30018.3,16163.7
+10244,2025-04-19,West,Priya Sharma,Groceries,Tea Box,4,362,0,1448,941.2,506.8
+10245,2024-04-25,North,Priya Sharma,Electronics,Smartwatch,4,5209,0.05,19794.2,13543.4,6250.8
+10246,2025-09-04,North,Sneha Iyer,Electronics,Smartphone,8,16157,0.2,103404.8,84016.4,19388.4
+10247,2024-02-27,East,Priya Sharma,Furniture,Bed Frame,12,11949,0.2,114710.4,93202.2,21508.2
+10248,2025-11-19,East,Priya Sharma,Clothing,Jeans,11,1993,0,21923,14249.95,7673.05
+10249,2024-03-03,West,Aman Gupta,Furniture,Sofa,6,23498,0.1,126889.2,91642.2,35247.0
+10250,2024-11-22,South,Rohit Verma,Groceries,Coffee Beans,7,326,0.2,1825.6,1483.3,342.3
+10251,2024-08-18,West,Aman Gupta,Clothing,Jeans,9,2582,0,23238,15104.7,8133.3
+10252,2025-02-01,South,Rohit Verma,Furniture,Bookshelf,11,16238,0.1,160756.2,116101.7,44654.5
+10253,2024-07-14,West,Divya Nair,Electronics,Laptop,10,40313,0.2,322504.0,262034.5,60469.5
+10254,2025-08-24,South,Rohit Verma,Furniture,Sofa,5,8440,0,42200,27430.0,14770.0
+10255,2025-05-05,South,Sneha Iyer,Furniture,Bed Frame,4,12038,0.05,45744.4,31298.8,14445.6
+10256,2025-04-22,East,Rohit Verma,Clothing,Jacket,9,703,0.05,6010.65,4112.55,1898.1
+10257,2024-11-23,East,Sneha Iyer,Furniture,Bookshelf,1,8750,0,8750,5687.5,3062.5
+10258,2024-09-24,South,Priya Sharma,Groceries,Snack Pack,6,331,0.05,1886.7,1290.9,595.8
+10259,2025-07-17,West,Divya Nair,Clothing,Jacket,11,989,0.2,8703.2,7071.35,1631.85
+10260,2024-12-26,West,Priya Sharma,Furniture,Desk,9,3424,0.2,24652.8,20030.4,4622.4
+10261,2024-03-17,West,Priya Sharma,Electronics,Headphones,11,15967,0,175637,114164.05,61472.95
+10262,2024-08-11,North,Karan Mehta,Groceries,Snack Pack,11,755,0.05,7889.75,5398.25,2491.5
+10263,2024-01-17,West,Aman Gupta,Electronics,Tablet,1,35495,0,35495,23071.75,12423.25
+10264,2025-05-29,North,Aman Gupta,Groceries,Cooking Oil,9,714,0.1,5783.4,4176.9,1606.5
+10265,2024-09-15,West,Aman Gupta,Clothing,Jacket,6,2614,0.15,13331.4,10194.6,3136.8
+10266,2024-08-19,North,Aman Gupta,Clothing,T-Shirt,7,2563,0,17941,11661.65,6279.35
+10267,2025-10-14,North,Sneha Iyer,Electronics,Smartphone,7,43064,0.1,271303.2,195941.2,75362.0
+10268,2024-02-13,West,Rohit Verma,Furniture,Desk,1,23927,0.1,21534.3,15552.55,5981.75
+10269,2025-11-04,East,Aman Gupta,Electronics,Smartphone,4,39271,0.2,125667.2,102104.6,23562.6
+10270,2025-02-11,South,Karan Mehta,Electronics,Laptop,4,37938,0,151752,98638.8,53113.2
+10271,2025-01-28,East,Aman Gupta,Furniture,Office Chair,2,9106,0.1,16390.8,11837.8,4553.0
+10272,2025-09-20,North,Divya Nair,Groceries,Snack Pack,5,444,0.1,1998.0,1443.0,555.0
+10273,2025-01-19,West,Aman Gupta,Groceries,Cooking Oil,10,155,0,1550,1007.5,542.5
+10274,2024-10-01,South,Divya Nair,Furniture,Sofa,7,13319,0,93233,60601.45,32631.55
+10275,2024-11-11,East,Aman Gupta,Groceries,Snack Pack,3,539,0.1,1455.3,1051.05,404.25
+10276,2025-07-22,North,Aman Gupta,Groceries,Rice 5kg,6,692,0.2,3321.6,2698.8,622.8
+10277,2024-11-28,East,Sneha Iyer,Groceries,Rice 5kg,7,665,0.1,4189.5,3025.75,1163.75
+10278,2024-06-22,South,Rohit Verma,Groceries,Cooking Oil,5,144,0,720,468.0,252.0
+10279,2025-03-21,East,Sneha Iyer,Clothing,Sneakers,2,1310,0.15,2227.0,1703.0,524.0
+10280,2025-05-22,North,Priya Sharma,Furniture,Sofa,5,14466,0.05,68713.5,47014.5,21699.0
+10281,2024-12-03,West,Divya Nair,Groceries,Snack Pack,10,697,0.15,5924.5,4530.5,1394.0
+10282,2024-07-24,South,Sneha Iyer,Groceries,Snack Pack,6,582,0.1,3142.8,2269.8,873.0
+10283,2024-09-05,East,Sneha Iyer,Clothing,Sneakers,6,1118,0.1,6037.2,4360.2,1677.0
+10284,2024-07-03,South,Sneha Iyer,Electronics,Smartwatch,5,5332,0,26660,17329.0,9331.0
+10285,2025-10-10,East,Divya Nair,Clothing,Jeans,3,602,0.1,1625.4,1173.9,451.5
+10286,2025-05-05,West,Karan Mehta,Groceries,Tea Box,1,688,0.15,584.8,447.2,137.6
+10287,2024-03-28,East,Priya Sharma,Electronics,Smartphone,11,40952,0.15,382901.2,292806.8,90094.4
+10288,2025-10-24,West,Aman Gupta,Groceries,Snack Pack,1,602,0.15,511.7,391.3,120.4
+10289,2025-06-15,East,Sneha Iyer,Furniture,Sofa,8,24124,0,192992,125444.8,67547.2
+10290,2024-01-26,East,Sneha Iyer,Groceries,Rice 5kg,2,399,0,798,518.7,279.3
+10291,2025-04-11,West,Rohit Verma,Furniture,Bed Frame,8,15857,0.05,120513.2,82456.4,38056.8
+10292,2024-11-22,North,Divya Nair,Electronics,Laptop,2,2280,0.15,3876.0,2964.0,912.0
+10293,2024-06-17,South,Karan Mehta,Furniture,Bed Frame,3,19845,0,59535,38697.75,20837.25
+10294,2025-02-18,West,Sneha Iyer,Furniture,Desk,1,7965,0.05,7566.75,5177.25,2389.5
+10295,2025-02-02,South,Rohit Verma,Electronics,Smartphone,12,4900,0.2,47040.0,38220.0,8820.0
+10296,2025-07-03,East,Priya Sharma,Furniture,Bookshelf,8,10096,0.1,72691.2,52499.2,20192.0
+10297,2025-10-16,West,Karan Mehta,Clothing,Cap,7,1725,0.2,9660.0,7848.75,1811.25
+10298,2025-04-13,North,Divya Nair,Furniture,Bookshelf,3,5362,0,16086,10455.9,5630.1
+10299,2024-07-06,West,Sneha Iyer,Clothing,Jeans,10,1871,0,18710,12161.5,6548.5
+10300,2025-05-13,South,Sneha Iyer,Furniture,Bed Frame,5,7630,0.1,34335.0,24797.5,9537.5
+10301,2024-02-24,West,Priya Sharma,Clothing,T-Shirt,4,2370,0.05,9006.0,6162.0,2844.0
+10302,2025-02-22,West,Sneha Iyer,Groceries,Coffee Beans,3,894,0.2,2145.6,1743.3,402.3
+10303,2024-08-13,East,Priya Sharma,Clothing,T-Shirt,9,3497,0.1,28325.7,20457.45,7868.25
+10304,2025-05-22,North,Rohit Verma,Electronics,Tablet,9,24842,0.2,178862.4,145325.7,33536.7
+10305,2025-03-27,North,Divya Nair,Furniture,Sofa,11,11255,0,123805,80473.25,43331.75
+10306,2024-12-22,North,Priya Sharma,Electronics,Smartwatch,4,39330,0.1,141588.0,102258.0,39330.0
+10307,2025-10-09,South,Priya Sharma,Groceries,Cooking Oil,4,625,0,2500,1625.0,875.0
+10308,2025-09-03,East,Rohit Verma,Furniture,Bookshelf,10,18356,0,183560,119314.0,64246.0
+10309,2025-02-25,South,Divya Nair,Electronics,Laptop,3,17162,0.2,41188.8,33465.9,7722.9
+10310,2024-09-10,South,Karan Mehta,Groceries,Coffee Beans,11,464,0.05,4848.8,3317.6,1531.2
+10311,2024-03-18,East,Divya Nair,Electronics,Smartwatch,6,30598,0,183588,119332.2,64255.8
+10312,2024-04-05,North,Karan Mehta,Groceries,Snack Pack,7,586,0,4102,2666.3,1435.7
+10313,2024-11-26,South,Karan Mehta,Clothing,Jacket,8,3422,0,27376,17794.4,9581.6
+10314,2024-04-11,North,Priya Sharma,Groceries,Rice 5kg,8,287,0.15,1951.6,1492.4,459.2
+10315,2024-05-15,East,Aman Gupta,Clothing,Jeans,11,637,0.15,5955.95,4554.55,1401.4
+10316,2025-10-26,West,Divya Nair,Furniture,Office Chair,5,15565,0.15,66151.25,50586.25,15565.0
+10317,2024-04-07,West,Aman Gupta,Electronics,Smartphone,3,39707,0.05,113164.95,77428.65,35736.3
+10318,2024-01-10,North,Sneha Iyer,Electronics,Laptop,12,9462,0.05,107866.8,73803.6,34063.2
+10319,2024-04-01,East,Rohit Verma,Electronics,Headphones,5,9786,0.2,39144.0,31804.5,7339.5
+10320,2024-05-16,North,Karan Mehta,Furniture,Office Chair,11,15921,0,175131,113835.15,61295.85
+10321,2025-10-05,West,Priya Sharma,Furniture,Sofa,2,6087,0.1,10956.6,7913.1,3043.5
+10322,2025-01-28,East,Priya Sharma,Clothing,Sneakers,4,645,0.1,2322.0,1677.0,645.0
+10323,2025-09-07,East,Priya Sharma,Clothing,T-Shirt,9,1072,0.05,9165.6,6271.2,2894.4
+10324,2024-10-29,West,Sneha Iyer,Electronics,Smartphone,2,16599,0,33198,21578.7,11619.3
+10325,2025-06-24,East,Priya Sharma,Electronics,Laptop,7,38049,0.15,226391.55,173122.95,53268.6
+10326,2024-06-25,North,Karan Mehta,Groceries,Rice 5kg,2,120,0,240,156.0,84.0
+10327,2025-02-11,West,Sneha Iyer,Clothing,Cap,12,2923,0.1,31568.4,22799.4,8769.0
+10328,2025-09-22,North,Rohit Verma,Furniture,Bookshelf,2,8158,0,16316,10605.4,5710.6
+10329,2025-02-04,West,Divya Nair,Electronics,Laptop,4,4594,0,18376,11944.4,6431.6
+10330,2025-04-09,South,Aman Gupta,Electronics,Laptop,1,9792,0.05,9302.4,6364.8,2937.6
+10331,2024-12-21,East,Priya Sharma,Clothing,Jeans,12,3459,0,41508,26980.2,14527.8
+10332,2025-03-15,North,Rohit Verma,Clothing,Cap,12,615,0.05,7011.0,4797.0,2214.0
+10333,2025-06-07,West,Karan Mehta,Clothing,T-Shirt,3,1344,0,4032,2620.8,1411.2
+10334,2025-08-10,North,Aman Gupta,Electronics,Smartphone,1,16826,0.05,15984.7,10936.9,5047.8
+10335,2024-06-02,West,Priya Sharma,Furniture,Office Chair,6,15139,0,90834,59042.1,31791.9
+10336,2024-03-20,North,Priya Sharma,Clothing,T-Shirt,4,1942,0.05,7379.6,5049.2,2330.4
+10337,2024-10-16,North,Karan Mehta,Clothing,Jacket,8,1121,0.1,8071.2,5829.2,2242.0
+10338,2024-11-07,East,Karan Mehta,Furniture,Sofa,8,19409,0,155272,100926.8,54345.2
+10339,2024-06-03,North,Priya Sharma,Electronics,Smartwatch,9,23503,0,211527,137492.55,74034.45
+10340,2024-01-02,North,Priya Sharma,Groceries,Snack Pack,9,141,0,1269,824.85,444.15
+10341,2025-12-29,North,Priya Sharma,Clothing,T-Shirt,9,1825,0.15,13961.25,10676.25,3285.0
+10342,2024-03-27,South,Divya Nair,Electronics,Tablet,7,5704,0.05,37931.6,25953.2,11978.4
+10343,2025-11-09,East,Rohit Verma,Furniture,Desk,6,24461,0,146766,95397.9,51368.1
+10344,2025-04-08,North,Priya Sharma,Clothing,Jeans,3,936,0,2808,1825.2,982.8
+10345,2025-04-05,West,Aman Gupta,Groceries,Snack Pack,9,395,0.05,3377.25,2310.75,1066.5
+10346,2024-09-28,South,Divya Nair,Electronics,Headphones,5,40338,0,201690,131098.5,70591.5
+10347,2024-04-03,West,Karan Mehta,Furniture,Bookshelf,1,10025,0.05,9523.75,6516.25,3007.5
+10348,2025-04-08,West,Aman Gupta,Furniture,Office Chair,3,1891,0,5673,3687.45,1985.55
+10349,2024-05-13,East,Divya Nair,Furniture,Sofa,11,4253,0,46783,30408.95,16374.05
+10350,2024-03-17,South,Divya Nair,Electronics,Headphones,8,9240,0,73920,48048.0,25872.0
+10351,2025-04-17,West,Divya Nair,Electronics,Smartphone,7,33314,0.05,221538.1,151578.7,69959.4
+10352,2024-06-25,South,Rohit Verma,Clothing,Jeans,5,441,0.1,1984.5,1433.25,551.25
+10353,2025-09-23,West,Sneha Iyer,Furniture,Bookshelf,9,3498,0.05,29907.9,20463.3,9444.6
+10354,2024-05-20,South,Divya Nair,Groceries,Cooking Oil,9,447,0.05,3821.85,2614.95,1206.9
+10355,2025-07-11,East,Sneha Iyer,Groceries,Snack Pack,5,691,0,3455,2245.75,1209.25
+10356,2024-01-31,West,Karan Mehta,Clothing,T-Shirt,6,953,0,5718,3716.7,2001.3
+10357,2025-11-03,North,Priya Sharma,Furniture,Bookshelf,10,13126,0,131260,85319.0,45941.0
+10358,2025-08-29,North,Divya Nair,Clothing,Jacket,12,2608,0.1,28166.4,20342.4,7824.0
+10359,2024-07-11,East,Priya Sharma,Groceries,Tea Box,8,318,0.1,2289.6,1653.6,636.0
+10360,2024-08-12,West,Aman Gupta,Electronics,Tablet,6,41047,0.15,209339.7,160083.3,49256.4
+10361,2024-06-30,North,Priya Sharma,Clothing,T-Shirt,10,2455,0,24550,15957.5,8592.5
+10362,2025-01-17,North,Rohit Verma,Groceries,Tea Box,5,829,0.05,3937.75,2694.25,1243.5
+10363,2025-10-16,South,Divya Nair,Groceries,Snack Pack,9,761,0.1,6164.1,4451.85,1712.25
+10364,2024-06-28,East,Priya Sharma,Groceries,Snack Pack,3,480,0.2,1152.0,936.0,216.0
+10365,2025-08-04,East,Karan Mehta,Electronics,Smartphone,4,42719,0,170876,111069.4,59806.6
+10366,2024-12-05,East,Rohit Verma,Electronics,Smartphone,3,42493,0.15,108357.15,82861.35,25495.8
+10367,2024-12-09,East,Priya Sharma,Groceries,Rice 5kg,4,885,0,3540,2301.0,1239.0
+10368,2024-01-02,West,Divya Nair,Electronics,Smartwatch,7,11701,0,81907,53239.55,28667.45
+10369,2025-07-13,West,Karan Mehta,Groceries,Rice 5kg,11,155,0.2,1364.0,1108.25,255.75
+10370,2024-02-04,East,Rohit Verma,Clothing,T-Shirt,2,996,0,1992,1294.8,697.2
+10371,2024-03-17,West,Divya Nair,Electronics,Laptop,1,29067,0.05,27613.65,18893.55,8720.1
+10372,2024-06-09,East,Priya Sharma,Electronics,Headphones,4,27622,0.15,93914.8,71817.2,22097.6
+10373,2025-07-07,East,Priya Sharma,Clothing,Jacket,2,2641,0.2,4225.6,3433.3,792.3
+10374,2025-05-17,East,Aman Gupta,Furniture,Office Chair,7,11151,0.1,70251.3,50737.05,19514.25
+10375,2025-05-06,North,Priya Sharma,Furniture,Office Chair,3,11062,0.2,26548.8,21570.9,4977.9
+10376,2024-04-28,West,Sneha Iyer,Clothing,Sneakers,11,2929,0.05,30608.05,20942.35,9665.7
+10377,2024-07-08,East,Priya Sharma,Clothing,Sneakers,8,2101,0,16808,10925.2,5882.8
+10378,2024-08-19,North,Priya Sharma,Clothing,Cap,12,651,0,7812,5077.8,2734.2
+10379,2025-07-08,South,Karan Mehta,Groceries,Tea Box,1,628,0.15,533.8,408.2,125.6
+10380,2025-05-01,East,Aman Gupta,Furniture,Sofa,7,17952,0.2,100531.2,81681.6,18849.6
+10381,2025-08-08,West,Priya Sharma,Furniture,Office Chair,3,7815,0.05,22272.75,15239.25,7033.5
+10382,2024-03-21,South,Karan Mehta,Groceries,Cooking Oil,5,477,0.1,2146.5,1550.25,596.25
+10383,2025-02-10,West,Aman Gupta,Clothing,Jacket,12,2440,0.05,27816.0,19032.0,8784.0
+10384,2024-04-25,South,Karan Mehta,Groceries,Cooking Oil,10,656,0.2,5248.0,4264.0,984.0
+10385,2024-04-13,East,Sneha Iyer,Clothing,Cap,5,2288,0.1,10296.0,7436.0,2860.0
+10386,2025-04-29,East,Sneha Iyer,Electronics,Smartphone,3,41317,0.05,117753.45,80568.15,37185.3
+10387,2024-02-09,South,Aman Gupta,Groceries,Snack Pack,12,100,0,1200,780.0,420.0
+10388,2024-11-06,West,Divya Nair,Clothing,Jacket,11,850,0.15,7947.5,6077.5,1870.0
+10389,2025-03-29,West,Karan Mehta,Clothing,Jacket,11,2109,0.2,18559.2,15079.35,3479.85
+10390,2025-02-20,East,Aman Gupta,Groceries,Tea Box,9,806,0.1,6528.6,4715.1,1813.5
+10391,2025-02-17,North,Priya Sharma,Furniture,Bed Frame,4,3388,0.05,12874.4,8808.8,4065.6
+10392,2024-02-21,East,Rohit Verma,Clothing,Jeans,8,2902,0.15,19733.6,15090.4,4643.2
+10393,2024-02-01,West,Karan Mehta,Furniture,Bookshelf,8,17051,0,136408,88665.2,47742.8
+10394,2024-12-18,North,Rohit Verma,Furniture,Bookshelf,1,3126,0.2,2500.8,2031.9,468.9
+10395,2024-08-07,South,Rohit Verma,Furniture,Desk,11,18319,0.2,161207.2,130980.85,30226.35
+10396,2025-11-29,South,Divya Nair,Electronics,Smartwatch,3,40196,0.1,108529.2,78382.2,30147.0
+10397,2024-11-08,West,Rohit Verma,Clothing,Sneakers,8,2211,0.15,15034.8,11497.2,3537.6
+10398,2025-06-17,North,Aman Gupta,Groceries,Tea Box,9,742,0.1,6010.2,4340.7,1669.5
+10399,2025-09-15,North,Sneha Iyer,Clothing,Jacket,2,2923,0.2,4676.8,3799.9,876.9
+10400,2024-10-10,South,Priya Sharma,Clothing,Jacket,9,2757,0.15,21091.05,16128.45,4962.6
+10401,2024-11-23,West,Rohit Verma,Furniture,Office Chair,5,14757,0,73785,47960.25,25824.75
+10402,2025-08-20,South,Divya Nair,Furniture,Bookshelf,9,17088,0.1,138412.8,99964.8,38448.0
+10403,2024-11-03,South,Rohit Verma,Furniture,Bed Frame,2,5692,0.15,9676.4,7399.6,2276.8
+10404,2025-07-26,North,Priya Sharma,Furniture,Bookshelf,6,11562,0,69372,45091.8,24280.2
+10405,2025-01-15,East,Sneha Iyer,Clothing,Cap,2,2898,0.1,5216.4,3767.4,1449.0
+10406,2025-09-27,South,Karan Mehta,Electronics,Smartwatch,2,25813,0,51626,33556.9,18069.1
+10407,2024-06-03,East,Sneha Iyer,Furniture,Desk,10,6193,0,61930,40254.5,21675.5
+10408,2024-03-23,South,Rohit Verma,Groceries,Snack Pack,11,360,0,3960,2574.0,1386.0
+10409,2024-06-21,North,Priya Sharma,Furniture,Sofa,10,22258,0.05,211451.0,144677.0,66774.0
+10410,2025-05-03,North,Karan Mehta,Groceries,Rice 5kg,4,855,0.2,2736.0,2223.0,513.0
+10411,2025-06-27,North,Divya Nair,Furniture,Office Chair,12,8914,0,106968,69529.2,37438.8
+10412,2024-05-12,East,Priya Sharma,Electronics,Smartwatch,2,3796,0.15,6453.2,4934.8,1518.4
+10413,2025-06-16,South,Rohit Verma,Clothing,Sneakers,8,975,0,7800,5070.0,2730.0
+10414,2024-08-21,South,Divya Nair,Furniture,Desk,1,18035,0,18035,11722.75,6312.25
+10415,2025-12-29,East,Karan Mehta,Electronics,Smartwatch,10,3984,0,39840,25896.0,13944.0
+10416,2025-10-31,North,Sneha Iyer,Electronics,Headphones,8,25720,0.05,195472.0,133744.0,61728.0
+10417,2025-12-19,North,Rohit Verma,Furniture,Desk,7,4808,0,33656,21876.4,11779.6
+10418,2025-09-29,North,Karan Mehta,Furniture,Sofa,12,5357,0.2,51427.2,41784.6,9642.6
+10419,2024-04-18,South,Rohit Verma,Groceries,Cooking Oil,9,499,0,4491,2919.15,1571.85
+10420,2024-06-13,West,Priya Sharma,Electronics,Tablet,12,32300,0,387600,251940.0,135660.0
+10421,2025-11-18,West,Priya Sharma,Electronics,Headphones,2,34335,0,68670,44635.5,24034.5
+10422,2024-09-19,East,Rohit Verma,Furniture,Sofa,8,4770,0.2,30528.0,24804.0,5724.0
+10423,2024-10-24,West,Divya Nair,Clothing,Jacket,2,339,0.15,576.3,440.7,135.6
+10424,2025-10-24,East,Sneha Iyer,Furniture,Bookshelf,10,4545,0,45450,29542.5,15907.5
+10425,2024-04-26,West,Rohit Verma,Groceries,Coffee Beans,7,896,0,6272,4076.8,2195.2
+10426,2024-04-25,South,Aman Gupta,Furniture,Office Chair,7,17316,0.05,115151.4,78787.8,36363.6
+10427,2024-07-04,North,Divya Nair,Groceries,Snack Pack,12,195,0.05,2223.0,1521.0,702.0
+10428,2025-03-27,East,Divya Nair,Electronics,Headphones,6,1610,0.2,7728.0,6279.0,1449.0
+10429,2025-08-13,North,Sneha Iyer,Furniture,Bookshelf,11,17291,0.15,161670.85,123630.65,38040.2
+10430,2025-10-18,North,Aman Gupta,Groceries,Cooking Oil,11,587,0.2,5165.6,4197.05,968.55
+10431,2024-06-18,East,Priya Sharma,Electronics,Smartwatch,6,19029,0.1,102756.6,74213.1,28543.5
+10432,2025-10-20,South,Aman Gupta,Groceries,Coffee Beans,8,170,0.2,1088.0,884.0,204.0
+10433,2025-05-25,North,Sneha Iyer,Groceries,Snack Pack,12,493,0.05,5620.2,3845.4,1774.8
+10434,2024-02-06,East,Karan Mehta,Electronics,Headphones,9,14356,0,129204,83982.6,45221.4
+10435,2025-01-07,West,Rohit Verma,Electronics,Smartphone,9,41416,0.15,316832.4,242283.6,74548.8
+10436,2025-01-07,North,Divya Nair,Groceries,Rice 5kg,4,728,0.2,2329.6,1892.8,436.8
+10437,2024-10-25,North,Priya Sharma,Clothing,T-Shirt,8,3341,0.05,25391.6,17373.2,8018.4
+10438,2024-04-19,South,Priya Sharma,Clothing,Cap,2,2172,0,4344,2823.6,1520.4
+10439,2024-12-12,North,Divya Nair,Electronics,Smartwatch,11,39388,0.05,411604.6,281624.2,129980.4
+10440,2025-11-05,North,Karan Mehta,Furniture,Sofa,12,19628,0.05,223759.2,153098.4,70660.8
+10441,2025-06-04,South,Divya Nair,Furniture,Bed Frame,3,14194,0.1,38323.8,27678.3,10645.5
+10442,2024-11-25,South,Rohit Verma,Groceries,Coffee Beans,7,216,0,1512,982.8,529.2
+10443,2025-02-26,East,Divya Nair,Clothing,Cap,12,1190,0,14280,9282.0,4998.0
+10444,2025-10-01,South,Divya Nair,Clothing,Jacket,11,2522,0.15,23580.7,18032.3,5548.4
+10445,2024-11-26,West,Karan Mehta,Electronics,Laptop,10,44522,0.15,378437.0,289393.0,89044.0
+10446,2025-06-30,North,Karan Mehta,Clothing,Sneakers,2,895,0.15,1521.5,1163.5,358.0
+10447,2024-02-27,South,Rohit Verma,Furniture,Bookshelf,11,6298,0.2,55422.4,45030.7,10391.7
+10448,2024-10-29,North,Rohit Verma,Furniture,Bed Frame,8,21688,0.1,156153.6,112777.6,43376.0
+10449,2024-08-17,East,Divya Nair,Groceries,Cooking Oil,11,506,0.2,4452.8,3617.9,834.9
+10450,2025-12-02,North,Aman Gupta,Clothing,Cap,12,2841,0.2,27273.6,22159.8,5113.8
+10451,2025-03-29,South,Divya Nair,Furniture,Bookshelf,4,16206,0,64824,42135.6,22688.4
+10452,2024-07-10,North,Sneha Iyer,Furniture,Bed Frame,1,10645,0,10645,6919.25,3725.75
+10453,2024-06-13,East,Sneha Iyer,Clothing,T-Shirt,12,929,0.1,10033.2,7246.2,2787.0
+10454,2024-02-22,East,Aman Gupta,Clothing,Sneakers,12,1200,0.1,12960.0,9360.0,3600.0
+10455,2024-03-10,West,Aman Gupta,Furniture,Sofa,6,8491,0,50946,33114.9,17831.1
+10456,2025-01-04,West,Karan Mehta,Clothing,Jeans,11,3039,0.05,31757.55,21728.85,10028.7
+10457,2024-09-03,East,Sneha Iyer,Furniture,Office Chair,2,9907,0,19814,12879.1,6934.9
+10458,2024-01-26,West,Sneha Iyer,Clothing,Cap,1,1088,0.1,979.2,707.2,272.0
+10459,2024-03-25,North,Divya Nair,Electronics,Smartphone,2,14613,0,29226,18996.9,10229.1
+10460,2025-12-02,South,Karan Mehta,Groceries,Rice 5kg,12,844,0.15,8608.8,6583.2,2025.6
+10461,2024-06-06,East,Aman Gupta,Electronics,Smartwatch,2,5600,0,11200,7280.0,3920.0
+10462,2025-07-25,South,Rohit Verma,Electronics,Tablet,7,26230,0.05,174429.5,119346.5,55083.0
+10463,2024-11-19,North,Karan Mehta,Electronics,Smartwatch,1,42836,0.15,36410.6,27843.4,8567.2
+10464,2025-08-22,East,Karan Mehta,Electronics,Headphones,2,19794,0,39588,25732.2,13855.8
+10465,2024-10-15,West,Divya Nair,Groceries,Coffee Beans,1,305,0,305,198.25,106.75
+10466,2025-02-04,East,Divya Nair,Clothing,Jeans,12,345,0.2,3312.0,2691.0,621.0
+10467,2025-07-22,North,Aman Gupta,Furniture,Office Chair,10,14413,0,144130,93684.5,50445.5
+10468,2024-11-08,South,Sneha Iyer,Furniture,Bookshelf,11,6167,0,67837,44094.05,23742.95
+10469,2025-09-23,North,Priya Sharma,Clothing,Jeans,11,3376,0.05,35279.2,24138.4,11140.8
+10470,2025-10-22,North,Rohit Verma,Electronics,Laptop,2,13737,0,27474,17858.1,9615.9
+10471,2024-05-11,East,Karan Mehta,Furniture,Office Chair,2,11913,0,23826,15486.9,8339.1
+10472,2025-09-23,South,Karan Mehta,Clothing,Cap,10,2054,0,20540,13351.0,7189.0
+10473,2024-11-16,West,Rohit Verma,Furniture,Desk,6,23768,0.05,135477.6,92695.2,42782.4
+10474,2025-04-18,East,Sneha Iyer,Groceries,Snack Pack,9,701,0,6309,4100.85,2208.15
+10475,2024-10-14,South,Rohit Verma,Furniture,Bed Frame,12,4005,0,48060,31239.0,16821.0
+10476,2025-06-03,West,Karan Mehta,Electronics,Tablet,4,3202,0.1,11527.2,8325.2,3202.0
+10477,2025-04-28,West,Priya Sharma,Furniture,Bookshelf,10,5887,0.1,52983.0,38265.5,14717.5
+10478,2024-04-02,North,Divya Nair,Groceries,Snack Pack,4,855,0.1,3078.0,2223.0,855.0
+10479,2024-05-23,South,Karan Mehta,Groceries,Cooking Oil,10,829,0.05,7875.5,5388.5,2487.0
+10480,2025-01-02,West,Priya Sharma,Electronics,Smartphone,2,18124,0.15,30810.8,23561.2,7249.6
+10481,2024-07-30,West,Sneha Iyer,Clothing,Sneakers,1,1627,0.15,1382.95,1057.55,325.4
+10482,2025-06-17,South,Sneha Iyer,Clothing,Jacket,11,2707,0.2,23821.6,19355.05,4466.55
+10483,2024-03-20,South,Karan Mehta,Clothing,Sneakers,7,2294,0.05,15255.1,10437.7,4817.4
+10484,2025-09-10,South,Sneha Iyer,Electronics,Tablet,3,15872,0,47616,30950.4,16665.6
+10485,2024-08-04,South,Rohit Verma,Furniture,Desk,10,23163,0.2,185304.0,150559.5,34744.5
+10486,2024-12-04,West,Sneha Iyer,Electronics,Smartwatch,4,39518,0,158072,102746.8,55325.2
+10487,2024-09-06,South,Priya Sharma,Electronics,Smartphone,11,34396,0,378356,245931.4,132424.6
+10488,2024-06-19,West,Karan Mehta,Clothing,Jeans,10,3247,0.15,27599.5,21105.5,6494.0
+10489,2024-10-17,West,Karan Mehta,Electronics,Smartphone,8,32366,0.1,233035.2,168303.2,64732.0
+10490,2024-05-26,East,Priya Sharma,Furniture,Bed Frame,12,16359,0,196308,127600.2,68707.8
+10491,2024-08-23,South,Aman Gupta,Groceries,Coffee Beans,1,780,0.05,741.0,507.0,234.0
+10492,2024-06-02,West,Karan Mehta,Electronics,Smartphone,10,3358,0,33580,21827.0,11753.0
+10493,2024-04-05,North,Divya Nair,Groceries,Cooking Oil,11,459,0.2,4039.2,3281.85,757.35
+10494,2024-02-14,West,Sneha Iyer,Groceries,Cooking Oil,6,180,0.05,1026.0,702.0,324.0
+10495,2024-05-17,South,Aman Gupta,Clothing,Sneakers,5,1973,0,9865,6412.25,3452.75
+10496,2024-01-06,North,Karan Mehta,Electronics,Tablet,1,25377,0.2,20301.6,16495.05,3806.55
+10497,2024-11-19,North,Priya Sharma,Groceries,Snack Pack,7,347,0.2,1943.2,1578.85,364.35
+10498,2025-07-02,East,Karan Mehta,Groceries,Tea Box,5,645,0.2,2580.0,2096.25,483.75
+10499,2025-07-24,East,Karan Mehta,Groceries,Cooking Oil,9,671,0,6039,3925.35,2113.65
+10500,2025-12-23,North,Divya Nair,Groceries,Cooking Oil,4,182,0,728,473.2,254.8
+10501,2025-06-04,North,Priya Sharma,Groceries,Snack Pack,7,228,0.05,1516.2,1037.4,478.8
+10502,2025-09-06,North,Rohit Verma,Groceries,Rice 5kg,4,118,0.15,401.2,306.8,94.4
+10503,2025-01-28,East,Divya Nair,Groceries,Tea Box,10,586,0.05,5567.0,3809.0,1758.0
+10504,2024-01-11,East,Priya Sharma,Furniture,Bed Frame,1,18229,0,18229,11848.85,6380.15
+10505,2025-09-21,East,Priya Sharma,Furniture,Office Chair,11,6659,0.2,58599.2,47611.85,10987.35
+10506,2025-02-13,West,Karan Mehta,Clothing,Sneakers,4,3318,0,13272,8626.8,4645.2
+10507,2024-04-02,East,Rohit Verma,Clothing,Cap,5,1096,0.05,5206.0,3562.0,1644.0
+10508,2025-08-11,South,Sneha Iyer,Electronics,Laptop,9,7777,0,69993,45495.45,24497.55
+10509,2024-12-14,East,Karan Mehta,Electronics,Tablet,10,17193,0.1,154737.0,111754.5,42982.5
+10510,2025-05-10,West,Divya Nair,Furniture,Bookshelf,8,2396,0,19168,12459.2,6708.8
+10511,2024-03-10,South,Rohit Verma,Groceries,Cooking Oil,7,89,0.15,529.55,404.95,124.6
+10512,2024-09-26,North,Sneha Iyer,Furniture,Bookshelf,11,3991,0.05,41705.95,28535.65,13170.3
+10513,2024-11-17,East,Priya Sharma,Clothing,Jeans,12,3319,0,39828,25888.2,13939.8
+10514,2024-09-04,South,Priya Sharma,Clothing,Jeans,4,938,0,3752,2438.8,1313.2
+10515,2024-05-02,North,Karan Mehta,Electronics,Smartwatch,1,32407,0.05,30786.65,21064.55,9722.1
+10516,2025-08-11,South,Karan Mehta,Clothing,Sneakers,5,3372,0,16860,10959.0,5901.0
+10517,2024-02-25,North,Karan Mehta,Groceries,Coffee Beans,6,258,0.05,1470.6,1006.2,464.4
+10518,2024-05-03,North,Aman Gupta,Groceries,Snack Pack,11,183,0,2013,1308.45,704.55
+10519,2025-01-05,East,Priya Sharma,Clothing,Jeans,5,1705,0,8525,5541.25,2983.75
+10520,2025-05-25,West,Divya Nair,Groceries,Cooking Oil,6,541,0,3246,2109.9,1136.1
+10521,2025-08-08,South,Aman Gupta,Furniture,Bed Frame,12,9226,0.2,88569.6,71962.8,16606.8
+10522,2025-01-25,South,Sneha Iyer,Furniture,Desk,1,15312,0.2,12249.6,9952.8,2296.8
+10523,2025-10-07,East,Rohit Verma,Clothing,Sneakers,9,1931,0.15,14772.15,11296.35,3475.8
+10524,2024-06-16,East,Sneha Iyer,Electronics,Smartphone,11,7111,0,78221,50843.65,27377.35
+10525,2025-01-04,East,Rohit Verma,Clothing,Cap,1,1738,0.1,1564.2,1129.7,434.5
+10526,2024-07-22,East,Rohit Verma,Furniture,Bookshelf,11,17474,0.05,182603.3,124939.1,57664.2
+10527,2024-03-21,East,Sneha Iyer,Groceries,Tea Box,11,425,0.05,4441.25,3038.75,1402.5
+10528,2025-10-08,North,Priya Sharma,Groceries,Rice 5kg,6,748,0,4488,2917.2,1570.8
+10529,2025-12-28,West,Rohit Verma,Clothing,Cap,8,2433,0.05,18490.8,12651.6,5839.2
+10530,2024-06-20,South,Divya Nair,Furniture,Office Chair,4,9745,0.15,33133.0,25337.0,7796.0
+10531,2024-03-22,West,Aman Gupta,Furniture,Desk,2,17005,0,34010,22106.5,11903.5
+10532,2025-02-10,East,Karan Mehta,Electronics,Headphones,3,6325,0,18975,12333.75,6641.25
+10533,2024-09-10,South,Priya Sharma,Clothing,Sneakers,9,443,0,3987,2591.55,1395.45
+10534,2024-11-29,East,Karan Mehta,Groceries,Coffee Beans,8,261,0.1,1879.2,1357.2,522.0
+10535,2025-09-03,West,Karan Mehta,Groceries,Tea Box,11,435,0.05,4545.75,3110.25,1435.5
+10536,2025-07-06,West,Rohit Verma,Furniture,Office Chair,6,10013,0,60078,39050.7,21027.3
+10537,2024-01-01,East,Sneha Iyer,Furniture,Bookshelf,9,24036,0.05,205507.8,140610.6,64897.2
+10538,2024-11-02,East,Karan Mehta,Electronics,Smartwatch,4,1273,0.05,4837.4,3309.8,1527.6
+10539,2025-07-28,South,Priya Sharma,Groceries,Coffee Beans,12,305,0,3660,2379.0,1281.0
+10540,2024-03-22,East,Rohit Verma,Groceries,Cooking Oil,11,272,0.2,2393.6,1944.8,448.8
+10541,2024-03-11,East,Aman Gupta,Furniture,Desk,11,21741,0.15,203278.35,155448.15,47830.2
+10542,2025-09-29,East,Aman Gupta,Groceries,Cooking Oil,3,270,0,810,526.5,283.5
+10543,2024-10-15,West,Divya Nair,Clothing,Jeans,1,917,0.05,871.15,596.05,275.1
+10544,2024-08-10,East,Sneha Iyer,Clothing,Sneakers,6,429,0,2574,1673.1,900.9
+10545,2024-05-29,West,Aman Gupta,Electronics,Laptop,9,31611,0.2,227599.2,184924.35,42674.85
+10546,2025-01-25,South,Sneha Iyer,Electronics,Headphones,8,16998,0.15,115586.4,88389.6,27196.8
+10547,2024-04-06,West,Divya Nair,Furniture,Sofa,5,6697,0,33485,21765.25,11719.75
+10548,2025-07-16,West,Divya Nair,Electronics,Laptop,5,13823,0,69115,44924.75,24190.25
+10549,2024-04-25,East,Aman Gupta,Furniture,Sofa,3,20659,0.2,49581.6,40285.05,9296.55
+10550,2024-09-05,West,Divya Nair,Electronics,Headphones,10,10957,0,109570,71220.5,38349.5
+10551,2024-06-10,East,Divya Nair,Groceries,Rice 5kg,1,237,0.15,201.45,154.05,47.4
+10552,2025-07-03,West,Priya Sharma,Electronics,Smartphone,6,37392,0.2,179481.6,145828.8,33652.8
+10553,2025-03-25,West,Rohit Verma,Furniture,Office Chair,12,9714,0.15,99082.8,75769.2,23313.6
+10554,2025-03-24,West,Priya Sharma,Clothing,Cap,10,1724,0.15,14654.0,11206.0,3448.0
+10555,2025-04-24,South,Aman Gupta,Clothing,Cap,9,1511,0.1,12239.1,8839.35,3399.75
+10556,2025-01-10,West,Divya Nair,Groceries,Rice 5kg,3,874,0.1,2359.8,1704.3,655.5
+10557,2024-09-01,West,Priya Sharma,Clothing,T-Shirt,9,931,0,8379,5446.35,2932.65
+10558,2024-11-26,North,Aman Gupta,Groceries,Snack Pack,9,212,0,1908,1240.2,667.8
+10559,2024-02-02,West,Priya Sharma,Furniture,Office Chair,2,20210,0.15,34357.0,26273.0,8084.0
+10560,2025-05-16,East,Priya Sharma,Clothing,T-Shirt,10,1154,0.05,10963.0,7501.0,3462.0
+10561,2024-03-22,East,Karan Mehta,Groceries,Rice 5kg,12,139,0.2,1334.4,1084.2,250.2
+10562,2025-09-23,North,Divya Nair,Clothing,Cap,2,1184,0,2368,1539.2,828.8
+10563,2024-04-13,West,Priya Sharma,Furniture,Bed Frame,4,23024,0.15,78281.6,59862.4,18419.2
+10564,2024-07-02,East,Divya Nair,Groceries,Rice 5kg,8,250,0.2,1600.0,1300.0,300.0
+10565,2024-07-03,East,Divya Nair,Groceries,Tea Box,3,440,0,1320,858.0,462.0
+10566,2025-07-17,West,Divya Nair,Clothing,Jacket,7,1285,0.1,8095.5,5846.75,2248.75
+10567,2024-08-07,East,Rohit Verma,Groceries,Tea Box,8,823,0,6584,4279.6,2304.4
+10568,2024-10-18,South,Rohit Verma,Electronics,Tablet,1,20482,0,20482,13313.3,7168.7
+10569,2025-12-07,South,Aman Gupta,Clothing,Cap,1,939,0,939,610.35,328.65
+10570,2025-01-10,East,Rohit Verma,Furniture,Desk,2,14600,0.15,24820.0,18980.0,5840.0
+10571,2024-03-20,South,Sneha Iyer,Clothing,Sneakers,12,2738,0,32856,21356.4,11499.6
+10572,2024-02-08,North,Rohit Verma,Groceries,Rice 5kg,6,868,0,5208,3385.2,1822.8
+10573,2025-10-30,North,Rohit Verma,Electronics,Smartwatch,9,3498,0,31482,20463.3,11018.7
+10574,2024-11-30,North,Divya Nair,Furniture,Desk,12,16101,0.1,173890.8,125587.8,48303.0
+10575,2025-05-31,West,Rohit Verma,Electronics,Smartphone,7,10500,0.05,69825.0,47775.0,22050.0
+10576,2025-08-08,West,Rohit Verma,Electronics,Tablet,2,26917,0.15,45758.9,34992.1,10766.8
+10577,2024-05-13,South,Sneha Iyer,Furniture,Sofa,7,20221,0.1,127392.3,92005.55,35386.75
+10578,2025-06-20,North,Rohit Verma,Furniture,Desk,7,23937,0,167559,108913.35,58645.65
+10579,2025-11-18,East,Rohit Verma,Groceries,Coffee Beans,4,751,0,3004,1952.6,1051.4
+10580,2024-11-08,West,Karan Mehta,Furniture,Bookshelf,3,2970,0.15,7573.5,5791.5,1782.0
+10581,2025-01-17,North,Divya Nair,Furniture,Office Chair,1,21849,0,21849,14201.85,7647.15
+10582,2024-12-17,West,Sneha Iyer,Electronics,Laptop,1,22549,0,22549,14656.85,7892.15
+10583,2024-07-27,West,Karan Mehta,Clothing,Cap,12,3162,0,37944,24663.6,13280.4
+10584,2025-01-20,South,Aman Gupta,Electronics,Laptop,5,13952,0,69760,45344.0,24416.0
+10585,2025-04-21,West,Divya Nair,Electronics,Headphones,5,44249,0,221245,143809.25,77435.75
+10586,2024-10-26,West,Karan Mehta,Groceries,Cooking Oil,12,691,0.1,7462.8,5389.8,2073.0
+10587,2024-03-31,West,Karan Mehta,Furniture,Desk,12,2802,0,33624,21855.6,11768.4
+10588,2024-12-07,South,Aman Gupta,Groceries,Coffee Beans,6,389,0,2334,1517.1,816.9
+10589,2025-05-28,East,Sneha Iyer,Clothing,T-Shirt,1,1223,0,1223,794.95,428.05
+10590,2025-02-06,West,Karan Mehta,Furniture,Office Chair,11,21997,0.05,229868.65,157278.55,72590.1
+10591,2024-09-03,East,Karan Mehta,Furniture,Sofa,6,19267,0.15,98261.7,75141.3,23120.4
+10592,2024-05-21,East,Divya Nair,Furniture,Desk,12,5931,0,71172,46261.8,24910.2
+10593,2025-11-02,North,Karan Mehta,Furniture,Bookshelf,9,7533,0.15,57627.45,44068.05,13559.4
+10594,2024-01-31,West,Rohit Verma,Clothing,Sneakers,8,922,0,7376,4794.4,2581.6
+10595,2024-04-19,North,Karan Mehta,Furniture,Desk,10,21344,0,213440,138736.0,74704.0
+10596,2025-09-02,North,Rohit Verma,Furniture,Desk,2,5893,0.05,11196.7,7660.9,3535.8
+10597,2025-12-30,West,Sneha Iyer,Clothing,Jeans,8,1091,0,8728,5673.2,3054.8
+10598,2025-02-22,West,Priya Sharma,Electronics,Laptop,12,44796,0,537552,349408.8,188143.2
+10599,2024-06-30,West,Divya Nair,Groceries,Tea Box,6,494,0.2,2371.2,1926.6,444.6
+10600,2024-02-12,West,Karan Mehta,Groceries,Snack Pack,12,617,0.15,6293.4,4812.6,1480.8
+10601,2025-12-22,North,Sneha Iyer,Electronics,Tablet,8,3579,0.05,27200.4,18610.8,8589.6
+10602,2024-02-10,North,Priya Sharma,Groceries,Tea Box,5,872,0.2,3488.0,2834.0,654.0
+10603,2024-10-19,West,Rohit Verma,Groceries,Cooking Oil,10,225,0.05,2137.5,1462.5,675.0
+10604,2025-10-23,North,Priya Sharma,Groceries,Rice 5kg,10,503,0,5030,3269.5,1760.5
+10605,2025-04-06,West,Karan Mehta,Electronics,Smartphone,12,14033,0,168396,109457.4,58938.6
+10606,2025-12-09,North,Aman Gupta,Furniture,Office Chair,12,22277,0.1,240591.6,173760.6,66831.0
+10607,2025-12-25,South,Sneha Iyer,Groceries,Tea Box,9,254,0,2286,1485.9,800.1
+10608,2025-08-02,South,Priya Sharma,Furniture,Desk,12,15248,0.15,155529.6,118934.4,36595.2
+10609,2025-04-01,North,Priya Sharma,Clothing,Jeans,4,3435,0,13740,8931.0,4809.0
+10610,2025-04-14,North,Karan Mehta,Groceries,Coffee Beans,8,755,0.05,5738.0,3926.0,1812.0
+10611,2025-04-09,North,Karan Mehta,Groceries,Coffee Beans,10,364,0.1,3276.0,2366.0,910.0
+10612,2025-10-05,South,Priya Sharma,Furniture,Office Chair,1,12936,0.2,10348.8,8408.4,1940.4
+10613,2024-02-03,North,Aman Gupta,Clothing,Jacket,2,960,0,1920,1248.0,672.0
+10614,2025-09-17,East,Aman Gupta,Furniture,Sofa,2,12078,0.2,19324.8,15701.4,3623.4
+10615,2024-03-10,North,Rohit Verma,Groceries,Tea Box,8,361,0,2888,1877.2,1010.8
+10616,2025-06-23,South,Divya Nair,Groceries,Tea Box,4,665,0.15,2261.0,1729.0,532.0
+10617,2025-10-06,East,Sneha Iyer,Electronics,Smartwatch,10,21541,0.1,193869.0,140016.5,53852.5
+10618,2024-12-28,West,Karan Mehta,Furniture,Bed Frame,12,17809,0.1,192337.2,138910.2,53427.0
+10619,2024-08-26,North,Aman Gupta,Clothing,Jeans,1,783,0.2,626.4,508.95,117.45
+10620,2024-07-31,North,Rohit Verma,Groceries,Coffee Beans,6,91,0.15,464.1,354.9,109.2
+10621,2024-07-25,North,Rohit Verma,Clothing,Jacket,5,1626,0,8130,5284.5,2845.5
+10622,2024-04-26,West,Divya Nair,Clothing,Jacket,10,1019,0,10190,6623.5,3566.5
+10623,2024-12-12,North,Divya Nair,Groceries,Coffee Beans,3,551,0.2,1322.4,1074.45,247.95
+10624,2025-07-03,West,Divya Nair,Clothing,Sneakers,1,2614,0.15,2221.9,1699.1,522.8
+10625,2024-11-19,East,Rohit Verma,Electronics,Smartphone,2,10584,0.05,20109.6,13759.2,6350.4
+10626,2025-10-03,West,Priya Sharma,Furniture,Bed Frame,10,11601,0.15,98608.5,75406.5,23202.0
+10627,2024-02-02,North,Sneha Iyer,Clothing,Sneakers,4,1539,0.1,5540.4,4001.4,1539.0
+10628,2024-11-05,East,Aman Gupta,Furniture,Office Chair,4,16041,0.2,51331.2,41706.6,9624.6
+10629,2025-05-09,East,Sneha Iyer,Furniture,Desk,12,11669,0,140028,91018.2,49009.8
+10630,2024-04-10,North,Sneha Iyer,Furniture,Desk,7,5295,0,37065,24092.25,12972.75
+10631,2025-12-04,West,Aman Gupta,Electronics,Laptop,2,34916,0,69832,45390.8,24441.2
+10632,2025-08-14,East,Priya Sharma,Clothing,Jeans,4,2480,0.2,7936.0,6448.0,1488.0
+10633,2025-03-27,South,Priya Sharma,Electronics,Laptop,5,8301,0.1,37354.5,26978.25,10376.25
+10634,2024-04-14,East,Karan Mehta,Furniture,Bed Frame,6,6138,0.1,33145.2,23938.2,9207.0
+10635,2024-09-07,East,Karan Mehta,Furniture,Office Chair,6,16037,0,96222,62544.3,33677.7
+10636,2025-04-27,West,Aman Gupta,Electronics,Headphones,2,28748,0.1,51746.4,37372.4,14374.0
+10637,2025-08-29,East,Rohit Verma,Groceries,Tea Box,6,766,0.2,3676.8,2987.4,689.4
+10638,2025-06-30,South,Aman Gupta,Electronics,Smartwatch,12,31488,0.15,321177.6,245606.4,75571.2
+10639,2025-10-21,South,Priya Sharma,Groceries,Coffee Beans,3,481,0,1443,937.95,505.05
+10640,2025-12-17,West,Sneha Iyer,Clothing,Jacket,1,762,0.05,723.9,495.3,228.6
+10641,2025-04-17,East,Karan Mehta,Furniture,Bookshelf,10,18144,0.2,145152.0,117936.0,27216.0
+10642,2024-04-19,North,Rohit Verma,Clothing,Cap,9,2718,0,24462,15900.3,8561.7
+10643,2025-09-27,South,Sneha Iyer,Furniture,Bed Frame,7,12664,0.1,79783.2,57621.2,22162.0
+10644,2025-03-17,East,Karan Mehta,Groceries,Tea Box,12,765,0,9180,5967.0,3213.0
+10645,2025-12-29,West,Rohit Verma,Groceries,Rice 5kg,9,395,0.05,3377.25,2310.75,1066.5
+10646,2024-03-12,West,Rohit Verma,Electronics,Tablet,8,43070,0,344560,223964.0,120596.0
+10647,2024-05-22,South,Sneha Iyer,Electronics,Smartphone,9,19903,0.05,170170.65,116432.55,53738.1
+10648,2024-07-19,East,Karan Mehta,Furniture,Bookshelf,11,15745,0,173195,112576.75,60618.25
+10649,2025-08-19,West,Priya Sharma,Electronics,Tablet,5,4890,0,24450,15892.5,8557.5
+10650,2025-12-21,East,Aman Gupta,Clothing,T-Shirt,4,2717,0.15,9237.8,7064.2,2173.6
+10651,2024-11-21,West,Sneha Iyer,Groceries,Coffee Beans,9,566,0,5094,3311.1,1782.9
+10652,2024-07-11,West,Priya Sharma,Groceries,Snack Pack,5,91,0,455,295.75,159.25
+10653,2025-10-25,West,Divya Nair,Electronics,Smartphone,7,9698,0.2,54308.8,44125.9,10182.9
+10654,2025-03-01,West,Karan Mehta,Groceries,Tea Box,3,645,0.2,1548.0,1257.75,290.25
+10655,2025-04-05,South,Priya Sharma,Groceries,Snack Pack,7,590,0.2,3304.0,2684.5,619.5
+10656,2024-08-30,East,Aman Gupta,Clothing,Sneakers,1,3187,0,3187,2071.55,1115.45
+10657,2025-08-17,South,Divya Nair,Groceries,Rice 5kg,12,609,0,7308,4750.2,2557.8
+10658,2025-06-19,West,Divya Nair,Electronics,Smartphone,12,44298,0.15,451839.6,345524.4,106315.2
+10659,2025-07-06,North,Rohit Verma,Clothing,Cap,9,2159,0.05,18459.45,12630.15,5829.3
+10660,2025-08-10,East,Rohit Verma,Clothing,Sneakers,5,3146,0.15,13370.5,10224.5,3146.0
+10661,2024-11-07,West,Karan Mehta,Clothing,T-Shirt,3,2988,0.2,7171.2,5826.6,1344.6
+10662,2025-10-01,West,Aman Gupta,Electronics,Laptop,3,33934,0,101802,66171.3,35630.7
+10663,2025-09-22,East,Aman Gupta,Clothing,Jacket,12,1015,0.15,10353.0,7917.0,2436.0
+10664,2024-06-03,South,Rohit Verma,Groceries,Snack Pack,12,898,0.1,9698.4,7004.4,2694.0
+10665,2024-02-03,South,Karan Mehta,Clothing,T-Shirt,3,3455,0,10365,6737.25,3627.75
+10666,2025-11-07,South,Karan Mehta,Groceries,Cooking Oil,12,350,0.2,3360.0,2730.0,630.0
+10667,2024-04-28,West,Sneha Iyer,Electronics,Smartphone,8,20550,0.1,147960.0,106860.0,41100.0
+10668,2024-08-27,West,Rohit Verma,Groceries,Coffee Beans,3,375,0.2,900.0,731.25,168.75
+10669,2025-04-04,North,Aman Gupta,Groceries,Snack Pack,9,705,0.15,5393.25,4124.25,1269.0
+10670,2024-10-06,East,Aman Gupta,Clothing,Jacket,5,1902,0.2,7608.0,6181.5,1426.5
+10671,2025-11-22,South,Karan Mehta,Furniture,Bed Frame,6,11765,0.15,60001.5,45883.5,14118.0
+10672,2024-01-09,West,Aman Gupta,Electronics,Headphones,9,7609,0,68481,44512.65,23968.35
+10673,2024-10-17,North,Aman Gupta,Clothing,Jeans,10,2733,0.2,21864.0,17764.5,4099.5
+10674,2024-08-10,North,Karan Mehta,Electronics,Headphones,3,25438,0.1,68682.6,49604.1,19078.5
+10675,2024-07-08,East,Rohit Verma,Electronics,Smartphone,8,44085,0,352680,229242.0,123438.0
+10676,2025-03-13,South,Aman Gupta,Clothing,Jacket,5,1891,0,9455,6145.75,3309.25
+10677,2024-09-21,West,Aman Gupta,Clothing,Jeans,8,1908,0.15,12974.4,9921.6,3052.8
+10678,2025-05-18,West,Priya Sharma,Electronics,Smartphone,10,42961,0,429610,279246.5,150363.5
+10679,2024-04-15,North,Karan Mehta,Electronics,Headphones,12,17223,0,206676,134339.4,72336.6
+10680,2025-10-30,West,Rohit Verma,Electronics,Headphones,3,22415,0.1,60520.5,43709.25,16811.25
+10681,2025-12-25,West,Sneha Iyer,Groceries,Coffee Beans,12,83,0.05,946.2,647.4,298.8
+10682,2025-12-06,East,Rohit Verma,Groceries,Rice 5kg,11,727,0.15,6797.45,5198.05,1599.4
+10683,2024-04-02,East,Aman Gupta,Clothing,Cap,8,1131,0.1,8143.2,5881.2,2262.0
+10684,2024-02-10,East,Divya Nair,Groceries,Cooking Oil,7,447,0.05,2972.55,2033.85,938.7
+10685,2024-03-27,South,Aman Gupta,Groceries,Cooking Oil,4,580,0.05,2204.0,1508.0,696.0
+10686,2024-03-05,West,Aman Gupta,Clothing,Sneakers,1,1683,0.15,1430.55,1093.95,336.6
+10687,2024-02-13,South,Divya Nair,Groceries,Rice 5kg,11,629,0,6919,4497.35,2421.65
+10688,2025-08-16,North,Divya Nair,Furniture,Office Chair,3,22924,0.1,61894.8,44701.8,17193.0
+10689,2024-02-16,North,Priya Sharma,Furniture,Desk,11,11570,0.1,114543.0,82725.5,31817.5
+10690,2024-06-23,North,Sneha Iyer,Electronics,Headphones,10,41145,0.05,390877.5,267442.5,123435.0
+10691,2024-12-11,North,Divya Nair,Groceries,Snack Pack,10,892,0,8920,5798.0,3122.0
+10692,2024-02-16,North,Aman Gupta,Furniture,Bookshelf,5,15103,0,75515,49084.75,26430.25
+10693,2025-07-20,South,Karan Mehta,Furniture,Sofa,1,4775,0.05,4536.25,3103.75,1432.5
+10694,2024-06-10,North,Aman Gupta,Electronics,Smartwatch,1,12558,0.1,11302.2,8162.7,3139.5
+10695,2024-10-17,South,Priya Sharma,Groceries,Coffee Beans,3,541,0.05,1541.85,1054.95,486.9
+10696,2024-09-01,North,Karan Mehta,Furniture,Bed Frame,3,21555,0.2,51732.0,42032.25,9699.75
+10697,2024-11-04,North,Karan Mehta,Clothing,Sneakers,4,2471,0.1,8895.6,6424.6,2471.0
+10698,2025-01-05,South,Rohit Verma,Furniture,Sofa,1,5192,0.2,4153.6,3374.8,778.8
+10699,2025-04-30,South,Divya Nair,Groceries,Cooking Oil,1,371,0,371,241.15,129.85
+10700,2025-03-21,West,Aman Gupta,Clothing,Jacket,2,1020,0.2,1632.0,1326.0,306.0
+10701,2024-01-30,North,Aman Gupta,Groceries,Tea Box,4,413,0.05,1569.4,1073.8,495.6
+10702,2024-07-22,North,Rohit Verma,Clothing,Jeans,4,3321,0.2,10627.2,8634.6,1992.6
+10703,2024-07-23,North,Sneha Iyer,Groceries,Cooking Oil,10,228,0,2280,1482.0,798.0
+10704,2025-09-16,West,Rohit Verma,Groceries,Cooking Oil,3,447,0,1341,871.65,469.35
+10705,2024-07-26,North,Divya Nair,Clothing,Jeans,10,859,0.2,6872.0,5583.5,1288.5
+10706,2025-04-21,South,Rohit Verma,Groceries,Coffee Beans,4,888,0.2,2841.6,2308.8,532.8
+10707,2025-10-15,South,Aman Gupta,Furniture,Bed Frame,7,17530,0.05,116574.5,79761.5,36813.0
+10708,2025-04-18,West,Divya Nair,Clothing,T-Shirt,4,2078,0,8312,5402.8,2909.2
+10709,2025-08-28,North,Sneha Iyer,Furniture,Bed Frame,1,16922,0.1,15229.8,10999.3,4230.5
+10710,2024-02-04,West,Sneha Iyer,Groceries,Tea Box,12,326,0,3912,2542.8,1369.2
+10711,2025-07-25,South,Priya Sharma,Electronics,Smartwatch,6,20184,0,121104,78717.6,42386.4
+10712,2025-05-06,West,Karan Mehta,Clothing,Jeans,12,2163,0.2,20764.8,16871.4,3893.4
+10713,2024-05-21,East,Divya Nair,Groceries,Cooking Oil,8,152,0.05,1155.2,790.4,364.8
+10714,2025-12-08,North,Rohit Verma,Clothing,Cap,7,2808,0.1,17690.4,12776.4,4914.0
+10715,2024-07-31,East,Divya Nair,Electronics,Tablet,1,34533,0,34533,22446.45,12086.55
+10716,2025-01-27,North,Rohit Verma,Clothing,Sneakers,6,2588,0,15528,10093.2,5434.8
+10717,2025-07-28,East,Priya Sharma,Furniture,Desk,9,22767,0.2,163922.4,133186.95,30735.45
+10718,2025-08-17,East,Rohit Verma,Furniture,Desk,5,23789,0,118945,77314.25,41630.75
+10719,2024-03-05,West,Sneha Iyer,Clothing,Jacket,9,2225,0.1,18022.5,13016.25,5006.25
+10720,2025-11-25,East,Divya Nair,Clothing,Sneakers,12,2175,0,26100,16965.0,9135.0
+10721,2025-02-04,North,Aman Gupta,Furniture,Bookshelf,3,5170,0.05,14734.5,10081.5,4653.0
+10722,2024-06-03,North,Rohit Verma,Furniture,Bed Frame,7,5826,0.05,38742.9,26508.3,12234.6
+10723,2025-03-30,South,Aman Gupta,Electronics,Laptop,1,16025,0.05,15223.75,10416.25,4807.5
+10724,2025-08-15,West,Karan Mehta,Clothing,Jacket,11,2123,0,23353,15179.45,8173.55
+10725,2025-08-03,South,Rohit Verma,Furniture,Bookshelf,4,13686,0.2,43795.2,35583.6,8211.6
+10726,2024-02-18,East,Sneha Iyer,Furniture,Bookshelf,3,6768,0,20304,13197.6,7106.4
+10727,2024-07-05,South,Priya Sharma,Furniture,Desk,2,11875,0.05,22562.5,15437.5,7125.0
+10728,2024-09-23,South,Karan Mehta,Clothing,Jeans,12,1598,0,19176,12464.4,6711.6
+10729,2025-01-16,South,Karan Mehta,Groceries,Tea Box,5,591,0.2,2364.0,1920.75,443.25
+10730,2024-05-28,South,Aman Gupta,Groceries,Snack Pack,12,742,0.15,7568.4,5787.6,1780.8
+10731,2024-10-29,South,Karan Mehta,Groceries,Snack Pack,12,195,0.15,1989.0,1521.0,468.0
+10732,2025-05-05,North,Rohit Verma,Electronics,Smartphone,1,27121,0,27121,17628.65,9492.35
+10733,2024-04-04,South,Karan Mehta,Clothing,T-Shirt,9,1101,0,9909,6440.85,3468.15
+10734,2025-07-05,West,Priya Sharma,Groceries,Rice 5kg,8,603,0,4824,3135.6,1688.4
+10735,2025-11-13,South,Divya Nair,Clothing,Sneakers,7,1827,0,12789,8312.85,4476.15
+10736,2024-12-19,West,Karan Mehta,Clothing,Jacket,2,3337,0.2,5339.2,4338.1,1001.1
+10737,2025-03-29,West,Divya Nair,Clothing,Jeans,7,2749,0,19243,12507.95,6735.05
+10738,2024-07-31,East,Aman Gupta,Clothing,Sneakers,10,327,0.15,2779.5,2125.5,654.0
+10739,2024-10-06,West,Divya Nair,Groceries,Cooking Oil,10,470,0,4700,3055.0,1645.0
+10740,2025-07-21,East,Karan Mehta,Groceries,Rice 5kg,5,554,0,2770,1800.5,969.5
+10741,2024-01-28,East,Rohit Verma,Electronics,Smartphone,11,42517,0.15,397533.95,303996.55,93537.4
+10742,2024-10-21,West,Divya Nair,Groceries,Cooking Oil,11,863,0,9493,6170.45,3322.55
+10743,2025-05-19,East,Karan Mehta,Electronics,Tablet,8,37865,0.15,257482.0,196898.0,60584.0
+10744,2025-05-02,North,Rohit Verma,Electronics,Laptop,3,38919,0.05,110919.15,75892.05,35027.1
+10745,2025-12-10,South,Aman Gupta,Furniture,Bookshelf,5,15246,0,76230,49549.5,26680.5
+10746,2024-10-23,North,Karan Mehta,Clothing,Cap,4,3432,0.1,12355.2,8923.2,3432.0
+10747,2024-06-20,East,Rohit Verma,Clothing,Jacket,11,2488,0,27368,17789.2,9578.8
+10748,2024-05-27,East,Rohit Verma,Electronics,Smartphone,8,27800,0,222400,144560.0,77840.0
+10749,2024-06-07,North,Sneha Iyer,Furniture,Desk,8,5319,0.05,40424.4,27658.8,12765.6
+10750,2024-12-22,South,Sneha Iyer,Clothing,Jacket,10,1005,0,10050,6532.5,3517.5
+10751,2024-01-30,South,Divya Nair,Electronics,Smartphone,3,15648,0,46944,30513.6,16430.4
+10752,2024-03-21,North,Aman Gupta,Groceries,Rice 5kg,8,190,0,1520,988.0,532.0
+10753,2025-11-06,North,Rohit Verma,Electronics,Smartwatch,1,5141,0.2,4112.8,3341.65,771.15
+10754,2024-04-08,South,Karan Mehta,Electronics,Tablet,4,12909,0,51636,33563.4,18072.6
+10755,2024-05-29,East,Rohit Verma,Clothing,Cap,3,1290,0.1,3483.0,2515.5,967.5
+10756,2024-03-10,North,Karan Mehta,Electronics,Tablet,4,13353,0.1,48070.8,34717.8,13353.0
+10757,2024-01-05,West,Rohit Verma,Electronics,Smartphone,12,39425,0,473100,307515.0,165585.0
+10758,2024-07-04,West,Priya Sharma,Clothing,Sneakers,9,762,0,6858,4457.7,2400.3
+10759,2024-05-06,South,Sneha Iyer,Groceries,Rice 5kg,6,121,0,726,471.9,254.1
+10760,2024-12-01,West,Rohit Verma,Groceries,Rice 5kg,8,534,0,4272,2776.8,1495.2
+10761,2025-07-21,West,Priya Sharma,Groceries,Snack Pack,2,263,0,526,341.9,184.1
+10762,2025-11-21,West,Sneha Iyer,Groceries,Rice 5kg,9,202,0,1818,1181.7,636.3
+10763,2025-02-08,North,Divya Nair,Groceries,Tea Box,3,426,0,1278,830.7,447.3
+10764,2025-09-01,South,Sneha Iyer,Groceries,Rice 5kg,12,810,0.2,7776.0,6318.0,1458.0
+10765,2025-08-18,East,Sneha Iyer,Clothing,Sneakers,11,2284,0,25124,16330.6,8793.4
+10766,2024-05-30,North,Rohit Verma,Groceries,Rice 5kg,8,217,0,1736,1128.4,607.6
+10767,2024-04-11,West,Divya Nair,Electronics,Headphones,1,12537,0,12537,8149.05,4387.95
+10768,2024-06-05,North,Aman Gupta,Clothing,Cap,11,2208,0,24288,15787.2,8500.8
+10769,2025-11-08,East,Karan Mehta,Groceries,Coffee Beans,6,862,0,5172,3361.8,1810.2
+10770,2025-03-16,West,Rohit Verma,Electronics,Smartwatch,7,29803,0,208621,135603.65,73017.35
+10771,2025-07-24,West,Sneha Iyer,Clothing,Jeans,3,1893,0.2,4543.2,3691.35,851.85
+10772,2024-04-22,West,Sneha Iyer,Groceries,Tea Box,9,480,0,4320,2808.0,1512.0
+10773,2025-05-21,East,Rohit Verma,Groceries,Tea Box,6,126,0,756,491.4,264.6
+10774,2025-01-10,North,Divya Nair,Clothing,Cap,6,2053,0,12318,8006.7,4311.3
+10775,2025-02-25,South,Priya Sharma,Clothing,T-Shirt,4,2727,0.15,9271.8,7090.2,2181.6
+10776,2024-03-08,East,Priya Sharma,Clothing,T-Shirt,1,453,0.15,385.05,294.45,90.6
+10777,2025-03-08,North,Divya Nair,Groceries,Snack Pack,8,466,0.1,3355.2,2423.2,932.0
+10778,2025-02-03,North,Sneha Iyer,Clothing,Cap,2,2334,0.2,3734.4,3034.2,700.2
+10779,2025-11-14,East,Rohit Verma,Clothing,Jeans,7,2902,0,20314,13204.1,7109.9
+10780,2025-07-02,East,Aman Gupta,Furniture,Bookshelf,5,14673,0.15,62360.25,47687.25,14673.0
+10781,2024-04-04,East,Rohit Verma,Electronics,Tablet,2,37921,0,75842,49297.3,26544.7
+10782,2024-12-21,East,Sneha Iyer,Electronics,Laptop,11,36186,0.05,378143.7,258729.9,119413.8
+10783,2024-09-14,South,Aman Gupta,Groceries,Tea Box,11,591,0,6501,4225.65,2275.35
+10784,2025-11-07,West,Karan Mehta,Groceries,Snack Pack,12,285,0,3420,2223.0,1197.0
+10785,2025-04-18,South,Divya Nair,Furniture,Desk,11,15766,0.2,138740.8,112726.9,26013.9
+10786,2024-03-06,East,Rohit Verma,Furniture,Sofa,11,9903,0,108933,70806.45,38126.55
+10787,2025-02-19,South,Priya Sharma,Furniture,Office Chair,1,11675,0.1,10507.5,7588.75,2918.75
+10788,2025-03-22,South,Priya Sharma,Groceries,Rice 5kg,5,888,0.2,3552.0,2886.0,666.0
+10789,2024-10-11,West,Aman Gupta,Furniture,Office Chair,1,11786,0.2,9428.8,7660.9,1767.9
+10790,2024-03-06,North,Sneha Iyer,Groceries,Snack Pack,12,664,0.15,6772.8,5179.2,1593.6
+10791,2025-05-27,East,Sneha Iyer,Electronics,Tablet,2,16402,0.2,26243.2,21322.6,4920.6
+10792,2024-11-16,West,Divya Nair,Clothing,Cap,12,1192,0,14304,9297.6,5006.4
+10793,2024-06-28,West,Sneha Iyer,Furniture,Bookshelf,5,3332,0,16660,10829.0,5831.0
+10794,2025-12-17,West,Sneha Iyer,Electronics,Laptop,11,16944,0.05,177064.8,121149.6,55915.2
+10795,2025-01-11,North,Divya Nair,Clothing,T-Shirt,11,3050,0,33550,21807.5,11742.5
+10796,2025-07-19,East,Divya Nair,Groceries,Snack Pack,2,477,0,954,620.1,333.9
+10797,2025-02-06,North,Priya Sharma,Clothing,Jacket,5,2097,0,10485,6815.25,3669.75
+10798,2025-10-21,East,Aman Gupta,Groceries,Rice 5kg,8,814,0.05,6186.4,4232.8,1953.6
+10799,2024-04-12,North,Rohit Verma,Furniture,Bookshelf,7,19447,0.05,129322.55,88483.85,40838.7
+10800,2025-12-12,South,Divya Nair,Electronics,Headphones,8,42815,0,342520,222638.0,119882.0
+10801,2025-10-05,North,Aman Gupta,Clothing,Jacket,3,3222,0.2,7732.8,6282.9,1449.9
+10802,2025-10-26,West,Rohit Verma,Furniture,Bed Frame,8,5874,0.15,39943.2,30544.8,9398.4
+10803,2025-08-30,South,Aman Gupta,Clothing,Jacket,7,1911,0.2,10701.6,8695.05,2006.55
+10804,2025-08-07,North,Karan Mehta,Furniture,Office Chair,11,22033,0.05,230244.85,157535.95,72708.9
+10805,2024-07-22,North,Sneha Iyer,Clothing,Jeans,10,1365,0,13650,8872.5,4777.5
+10806,2025-01-11,North,Aman Gupta,Furniture,Bed Frame,12,15759,0.2,151286.4,122920.2,28366.2
+10807,2025-11-20,South,Divya Nair,Groceries,Rice 5kg,4,844,0.05,3207.2,2194.4,1012.8
+10808,2025-01-26,South,Karan Mehta,Furniture,Sofa,4,23690,0,94760,61594.0,33166.0
+10809,2025-02-22,East,Rohit Verma,Furniture,Office Chair,4,16277,0.1,58597.2,42320.2,16277.0
+10810,2025-12-01,North,Sneha Iyer,Groceries,Rice 5kg,3,783,0,2349,1526.85,822.15
+10811,2025-12-31,East,Aman Gupta,Groceries,Coffee Beans,2,420,0,840,546.0,294.0
+10812,2025-04-27,North,Aman Gupta,Clothing,Cap,5,1860,0.05,8835.0,6045.0,2790.0
+10813,2025-11-18,North,Karan Mehta,Clothing,Jeans,3,2363,0,7089,4607.85,2481.15
+10814,2025-04-24,East,Divya Nair,Furniture,Office Chair,9,6146,0,55314,35954.1,19359.9
+10815,2024-02-15,East,Divya Nair,Furniture,Sofa,6,10770,0.2,51696.0,42003.0,9693.0
+10816,2024-09-27,South,Rohit Verma,Clothing,Sneakers,12,2576,0.15,26275.2,20092.8,6182.4
+10817,2025-03-26,South,Aman Gupta,Electronics,Smartphone,4,12802,0,51208,33285.2,17922.8
+10818,2025-12-23,North,Sneha Iyer,Groceries,Coffee Beans,1,654,0.05,621.3,425.1,196.2
+10819,2025-04-13,South,Aman Gupta,Groceries,Rice 5kg,6,264,0.2,1267.2,1029.6,237.6
+10820,2024-06-21,South,Karan Mehta,Clothing,Cap,1,1039,0,1039,675.35,363.65
+10821,2024-09-09,East,Aman Gupta,Groceries,Rice 5kg,5,684,0,3420,2223.0,1197.0
+10822,2024-11-27,North,Sneha Iyer,Furniture,Office Chair,12,17223,0,206676,134339.4,72336.6
+10823,2025-08-31,North,Divya Nair,Electronics,Laptop,10,30494,0.2,243952.0,198211.0,45741.0
+10824,2025-08-05,North,Divya Nair,Furniture,Desk,5,3319,0.1,14935.5,10786.75,4148.75
+10825,2025-09-08,West,Rohit Verma,Groceries,Rice 5kg,3,101,0.2,242.4,196.95,45.45
+10826,2024-08-01,West,Rohit Verma,Furniture,Sofa,11,6550,0.05,68447.5,46832.5,21615.0
+10827,2025-03-18,South,Rohit Verma,Clothing,Cap,11,2399,0.05,25069.55,17152.85,7916.7
+10828,2025-04-01,East,Karan Mehta,Groceries,Coffee Beans,10,512,0.2,4096.0,3328.0,768.0
+10829,2025-01-12,West,Aman Gupta,Furniture,Sofa,1,12698,0,12698,8253.7,4444.3
+10830,2025-10-25,North,Rohit Verma,Furniture,Sofa,8,4094,0,32752,21288.8,11463.2
+10831,2024-05-10,West,Rohit Verma,Clothing,Jeans,10,613,0.1,5517.0,3984.5,1532.5
+10832,2024-04-20,North,Sneha Iyer,Groceries,Coffee Beans,11,340,0.1,3366.0,2431.0,935.0
+10833,2024-03-24,West,Priya Sharma,Electronics,Headphones,3,26552,0.15,67707.6,51776.4,15931.2
+10834,2024-10-31,West,Divya Nair,Clothing,Cap,8,1698,0,13584,8829.6,4754.4
+10835,2024-07-08,East,Divya Nair,Electronics,Tablet,2,29229,0.05,55535.1,37997.7,17537.4
+10836,2024-04-29,West,Sneha Iyer,Electronics,Smartphone,12,27348,0.15,278949.6,213314.4,65635.2
+10837,2025-05-13,East,Divya Nair,Clothing,Cap,11,658,0,7238,4704.7,2533.3
+10838,2024-01-15,North,Divya Nair,Furniture,Office Chair,4,8356,0,33424,21725.6,11698.4
+10839,2025-10-27,South,Aman Gupta,Furniture,Sofa,5,6355,0,31775,20653.75,11121.25
+10840,2024-04-29,West,Sneha Iyer,Furniture,Desk,8,16229,0,129832,84390.8,45441.2
+10841,2024-10-28,East,Aman Gupta,Groceries,Rice 5kg,2,505,0.2,808.0,656.5,151.5
+10842,2025-05-22,West,Sneha Iyer,Clothing,T-Shirt,8,3268,0.15,22222.4,16993.6,5228.8
+10843,2025-05-14,North,Sneha Iyer,Furniture,Office Chair,10,19629,0.15,166846.5,127588.5,39258.0
+10844,2025-03-03,West,Karan Mehta,Groceries,Rice 5kg,11,526,0,5786,3760.9,2025.1
+10845,2024-06-14,West,Rohit Verma,Clothing,Jeans,8,1199,0.15,8153.2,6234.8,1918.4
+10846,2024-12-13,East,Divya Nair,Groceries,Cooking Oil,12,748,0.15,7629.6,5834.4,1795.2
+10847,2025-01-03,South,Rohit Verma,Groceries,Cooking Oil,12,212,0,2544,1653.6,890.4
+10848,2024-07-23,West,Aman Gupta,Furniture,Bed Frame,7,11450,0.1,72135.0,52097.5,20037.5
+10849,2024-02-18,East,Rohit Verma,Electronics,Laptop,11,11194,0.2,98507.2,80037.1,18470.1
+10850,2024-03-06,North,Karan Mehta,Clothing,Sneakers,4,1217,0,4868,3164.2,1703.8
+10851,2024-12-14,East,Priya Sharma,Clothing,T-Shirt,12,3042,0.15,31028.4,23727.6,7300.8
+10852,2024-02-21,North,Aman Gupta,Groceries,Coffee Beans,10,122,0.1,1098.0,793.0,305.0
+10853,2024-04-17,South,Rohit Verma,Furniture,Office Chair,3,24705,0.1,66703.5,48174.75,18528.75
+10854,2025-05-25,East,Rohit Verma,Electronics,Smartphone,3,8859,0.2,21261.6,17275.05,3986.55
+10855,2024-01-07,East,Rohit Verma,Furniture,Sofa,9,4292,0.15,32833.8,25108.2,7725.6
+10856,2025-02-28,South,Karan Mehta,Clothing,Jeans,7,2056,0.05,13672.4,9354.8,4317.6
+10857,2025-04-14,West,Priya Sharma,Clothing,T-Shirt,1,647,0,647,420.55,226.45
+10858,2025-02-15,North,Sneha Iyer,Furniture,Sofa,1,22519,0,22519,14637.35,7881.65
+10859,2025-10-08,West,Divya Nair,Clothing,Sneakers,12,3255,0,39060,25389.0,13671.0
+10860,2024-12-18,South,Divya Nair,Electronics,Laptop,7,30041,0.1,189258.3,136686.55,52571.75
+10861,2025-09-25,West,Priya Sharma,Groceries,Snack Pack,5,422,0.05,2004.5,1371.5,633.0
+10862,2024-05-09,North,Karan Mehta,Clothing,Jeans,9,1695,0.15,12966.75,9915.75,3051.0
+10863,2024-06-12,East,Priya Sharma,Electronics,Headphones,5,28505,0,142525,92641.25,49883.75
+10864,2025-01-16,East,Aman Gupta,Clothing,Cap,1,2138,0.1,1924.2,1389.7,534.5
+10865,2024-01-06,South,Divya Nair,Groceries,Snack Pack,10,761,0.1,6849.0,4946.5,1902.5
+10866,2025-09-01,East,Rohit Verma,Furniture,Bookshelf,11,23534,0.05,245930.3,168268.1,77662.2
+10867,2025-06-16,East,Karan Mehta,Furniture,Office Chair,10,13338,0,133380,86697.0,46683.0
+10868,2025-12-29,North,Aman Gupta,Groceries,Coffee Beans,1,299,0.05,284.05,194.35,89.7
+10869,2024-03-20,West,Karan Mehta,Clothing,Cap,9,1380,0.05,11799.0,8073.0,3726.0
+10870,2025-10-13,West,Divya Nair,Groceries,Coffee Beans,7,210,0.05,1396.5,955.5,441.0
+10871,2025-12-29,North,Divya Nair,Groceries,Cooking Oil,4,844,0,3376,2194.4,1181.6
+10872,2025-07-26,West,Aman Gupta,Clothing,T-Shirt,2,1486,0.1,2674.8,1931.8,743.0
+10873,2024-06-05,East,Rohit Verma,Electronics,Laptop,5,20066,0,100330,65214.5,35115.5
+10874,2024-05-25,East,Rohit Verma,Groceries,Rice 5kg,4,205,0.1,738.0,533.0,205.0
+10875,2024-12-23,West,Sneha Iyer,Electronics,Headphones,10,21096,0.2,168768.0,137124.0,31644.0
+10876,2025-01-21,South,Priya Sharma,Groceries,Tea Box,9,540,0.15,4131.0,3159.0,972.0
+10877,2025-04-04,North,Karan Mehta,Furniture,Bookshelf,11,14922,0.05,155934.9,106692.3,49242.6
+10878,2024-12-13,East,Divya Nair,Electronics,Smartwatch,2,11653,0.15,19810.1,15148.9,4661.2
+10879,2025-12-25,North,Divya Nair,Clothing,Cap,9,2834,0.1,22955.4,16578.9,6376.5
+10880,2024-02-24,North,Aman Gupta,Furniture,Sofa,11,7389,0.2,65023.2,52831.35,12191.85
+10881,2024-07-29,West,Aman Gupta,Furniture,Bed Frame,9,11999,0,107991,70194.15,37796.85
+10882,2025-05-18,West,Priya Sharma,Electronics,Laptop,7,2376,0,16632,10810.8,5821.2
+10883,2024-04-03,South,Rohit Verma,Electronics,Headphones,3,12771,0,38313,24903.45,13409.55
+10884,2024-11-10,North,Karan Mehta,Groceries,Cooking Oil,6,139,0,834,542.1,291.9
+10885,2025-02-03,South,Sneha Iyer,Electronics,Laptop,6,17703,0,106218,69041.7,37176.3
+10886,2024-09-02,West,Aman Gupta,Furniture,Sofa,5,11931,0.05,56672.25,38775.75,17896.5
+10887,2024-03-08,West,Divya Nair,Groceries,Rice 5kg,4,680,0.15,2312.0,1768.0,544.0
+10888,2024-04-13,South,Rohit Verma,Furniture,Bed Frame,10,16113,0.1,145017.0,104734.5,40282.5
+10889,2024-07-27,South,Priya Sharma,Furniture,Bookshelf,9,19691,0,177219,115192.35,62026.65
+10890,2025-04-20,North,Aman Gupta,Clothing,Jeans,8,1327,0.05,10085.2,6900.4,3184.8
+10891,2024-12-25,East,Aman Gupta,Furniture,Bed Frame,3,19951,0,59853,38904.45,20948.55
+10892,2025-02-08,East,Sneha Iyer,Electronics,Smartphone,4,40806,0,163224,106095.6,57128.4
+10893,2025-10-12,East,Priya Sharma,Clothing,Sneakers,11,1162,0.1,11503.8,8308.3,3195.5
+10894,2024-12-02,North,Karan Mehta,Electronics,Smartphone,8,1080,0.05,8208.0,5616.0,2592.0
+10895,2025-07-23,North,Divya Nair,Groceries,Coffee Beans,11,767,0.05,8015.15,5484.05,2531.1
+10896,2025-11-19,West,Karan Mehta,Electronics,Laptop,6,26146,0,156876,101969.4,54906.6
+10897,2024-05-07,South,Sneha Iyer,Groceries,Snack Pack,1,367,0.15,311.95,238.55,73.4
+10898,2025-12-27,North,Karan Mehta,Clothing,Jeans,11,1259,0,13849,9001.85,4847.15
+10899,2024-02-07,South,Aman Gupta,Clothing,Sneakers,4,754,0.1,2714.4,1960.4,754.0
+10900,2025-05-27,South,Divya Nair,Groceries,Cooking Oil,12,697,0.1,7527.6,5436.6,2091.0
+10901,2024-06-28,South,Divya Nair,Electronics,Tablet,2,9151,0.1,16471.8,11896.3,4575.5
+10902,2024-10-07,East,Divya Nair,Furniture,Office Chair,9,1564,0.15,11964.6,9149.4,2815.2
+10903,2025-10-27,West,Sneha Iyer,Electronics,Laptop,5,8776,0.05,41686.0,28522.0,13164.0
+10904,2025-01-05,North,Rohit Verma,Electronics,Smartphone,7,35692,0.05,237351.8,162398.6,74953.2
+10905,2024-07-18,North,Divya Nair,Clothing,T-Shirt,4,1323,0,5292,3439.8,1852.2
+10906,2024-12-03,North,Aman Gupta,Clothing,T-Shirt,8,2727,0.15,18543.6,14180.4,4363.2
+10907,2024-12-08,North,Sneha Iyer,Clothing,Jeans,4,1666,0.2,5331.2,4331.6,999.6
+10908,2024-08-30,West,Aman Gupta,Electronics,Tablet,11,30058,0,330638,214914.7,115723.3
+10909,2024-02-04,North,Priya Sharma,Groceries,Snack Pack,1,705,0.15,599.25,458.25,141.0
+10910,2025-03-18,North,Karan Mehta,Electronics,Headphones,1,20127,0.1,18114.3,13082.55,5031.75
+10911,2025-02-24,North,Sneha Iyer,Furniture,Bed Frame,7,15528,0,108696,70652.4,38043.6
+10912,2024-12-13,East,Karan Mehta,Electronics,Smartwatch,4,7878,0.15,26785.2,20482.8,6302.4
+10913,2024-03-10,South,Divya Nair,Furniture,Bed Frame,9,13145,0.15,100559.25,76898.25,23661.0
+10914,2025-09-27,South,Priya Sharma,Groceries,Cooking Oil,1,678,0.05,644.1,440.7,203.4
+10915,2025-06-09,South,Priya Sharma,Clothing,Jacket,8,1704,0,13632,8860.8,4771.2
+10916,2024-01-09,South,Karan Mehta,Furniture,Office Chair,9,15330,0,137970,89680.5,48289.5
+10917,2025-10-17,East,Priya Sharma,Furniture,Office Chair,11,24266,0.1,240233.4,173501.9,66731.5
+10918,2025-12-10,East,Karan Mehta,Clothing,Cap,5,964,0.05,4579.0,3133.0,1446.0
+10919,2024-02-13,North,Divya Nair,Groceries,Cooking Oil,4,298,0,1192,774.8,417.2
+10920,2025-05-07,South,Sneha Iyer,Clothing,Sneakers,3,340,0,1020,663.0,357.0
+10921,2024-01-31,East,Sneha Iyer,Electronics,Smartphone,4,42175,0,168700,109655.0,59045.0
+10922,2024-01-31,East,Priya Sharma,Furniture,Desk,4,7210,0,28840,18746.0,10094.0
+10923,2024-07-01,South,Rohit Verma,Furniture,Office Chair,2,23698,0.15,40286.6,30807.4,9479.2
+10924,2024-04-23,East,Sneha Iyer,Clothing,Jeans,4,3007,0.1,10825.2,7818.2,3007.0
+10925,2025-09-30,North,Priya Sharma,Groceries,Rice 5kg,3,467,0.15,1190.85,910.65,280.2
+10926,2025-01-18,West,Divya Nair,Clothing,Cap,4,2705,0.2,8656.0,7033.0,1623.0
+10927,2025-07-02,East,Priya Sharma,Clothing,Jeans,1,817,0.1,735.3,531.05,204.25
+10928,2025-05-15,West,Divya Nair,Furniture,Office Chair,10,6986,0.2,55888.0,45409.0,10479.0
+10929,2025-10-22,West,Priya Sharma,Clothing,Sneakers,6,3144,0.15,16034.4,12261.6,3772.8
+10930,2025-05-21,West,Divya Nair,Groceries,Snack Pack,10,304,0,3040,1976.0,1064.0
+10931,2025-04-07,South,Rohit Verma,Furniture,Sofa,7,20222,0,141554,92010.1,49543.9
+10932,2025-07-17,North,Rohit Verma,Electronics,Smartphone,8,34801,0,278408,180965.2,97442.8
+10933,2025-04-21,West,Sneha Iyer,Clothing,Sneakers,7,2337,0,16359,10633.35,5725.65
+10934,2025-01-26,West,Priya Sharma,Electronics,Smartphone,5,43093,0,215465,140052.25,75412.75
+10935,2025-05-28,South,Aman Gupta,Electronics,Laptop,2,5475,0,10950,7117.5,3832.5
+10936,2024-12-07,East,Rohit Verma,Furniture,Bookshelf,12,7746,0,92952,60418.8,32533.2
+10937,2025-07-10,East,Rohit Verma,Clothing,T-Shirt,6,2675,0.15,13642.5,10432.5,3210.0
+10938,2024-01-13,South,Sneha Iyer,Groceries,Tea Box,4,319,0.1,1148.4,829.4,319.0
+10939,2025-08-24,East,Aman Gupta,Groceries,Coffee Beans,6,794,0.05,4525.8,3096.6,1429.2
+10940,2024-08-02,North,Rohit Verma,Groceries,Coffee Beans,3,835,0,2505,1628.25,876.75
+10941,2025-05-26,South,Sneha Iyer,Clothing,Jacket,7,2502,0,17514,11384.1,6129.9
+10942,2025-08-24,North,Priya Sharma,Electronics,Tablet,3,22443,0.1,60596.1,43763.85,16832.25
+10943,2025-09-14,South,Sneha Iyer,Groceries,Coffee Beans,2,566,0,1132,735.8,396.2
+10944,2024-12-02,North,Priya Sharma,Groceries,Snack Pack,2,785,0.1,1413.0,1020.5,392.5
+10945,2025-05-15,South,Aman Gupta,Electronics,Smartphone,7,19400,0.15,115430.0,88270.0,27160.0
+10946,2025-06-20,North,Rohit Verma,Electronics,Smartwatch,9,1523,0.05,13021.65,8909.55,4112.1
+10947,2024-06-09,West,Sneha Iyer,Electronics,Smartphone,12,5306,0.2,50937.6,41386.8,9550.8
+10948,2024-07-29,West,Priya Sharma,Clothing,Sneakers,10,2706,0.1,24354.0,17589.0,6765.0
+10949,2025-12-02,South,Aman Gupta,Groceries,Snack Pack,3,699,0.2,1677.6,1363.05,314.55
+10950,2024-09-09,West,Sneha Iyer,Clothing,Cap,8,3319,0,26552,17258.8,9293.2
+10951,2025-10-23,East,Sneha Iyer,Groceries,Snack Pack,10,263,0.1,2367.0,1709.5,657.5
+10952,2025-03-18,South,Divya Nair,Groceries,Coffee Beans,10,124,0,1240,806.0,434.0
+10953,2024-06-10,East,Divya Nair,Clothing,Cap,2,1984,0.1,3571.2,2579.2,992.0
+10954,2024-05-04,North,Karan Mehta,Clothing,T-Shirt,6,975,0,5850,3802.5,2047.5
+10955,2025-06-02,North,Aman Gupta,Electronics,Smartwatch,11,31071,0.05,324691.95,222157.65,102534.3
+10956,2024-07-18,North,Rohit Verma,Groceries,Rice 5kg,2,846,0.05,1607.4,1099.8,507.6
+10957,2025-05-11,North,Karan Mehta,Groceries,Rice 5kg,11,223,0.05,2330.35,1594.45,735.9
+10958,2024-10-12,North,Karan Mehta,Furniture,Desk,2,11138,0.15,18934.6,14479.4,4455.2
+10959,2025-02-04,North,Divya Nair,Furniture,Office Chair,5,15939,0,79695,51801.75,27893.25
+10960,2024-02-05,North,Divya Nair,Furniture,Sofa,9,23210,0,208890,135778.5,73111.5
+10961,2025-02-03,North,Karan Mehta,Clothing,Sneakers,1,3442,0,3442,2237.3,1204.7
+10962,2025-01-18,North,Aman Gupta,Furniture,Desk,7,1977,0.15,11763.15,8995.35,2767.8
+10963,2025-11-16,North,Divya Nair,Electronics,Smartphone,3,11747,0,35241,22906.65,12334.35
+10964,2024-11-30,South,Karan Mehta,Clothing,Cap,4,2052,0,8208,5335.2,2872.8
+10965,2024-08-06,East,Priya Sharma,Electronics,Laptop,1,27154,0.05,25796.3,17650.1,8146.2
+10966,2024-08-05,North,Divya Nair,Groceries,Cooking Oil,5,124,0,620,403.0,217.0
+10967,2024-08-11,West,Aman Gupta,Groceries,Snack Pack,12,337,0,4044,2628.6,1415.4
+10968,2025-09-06,South,Rohit Verma,Clothing,Sneakers,3,1602,0.05,4565.7,3123.9,1441.8
+10969,2024-03-10,West,Sneha Iyer,Clothing,T-Shirt,9,2362,0.15,18069.3,13817.7,4251.6
+10970,2024-01-14,North,Rohit Verma,Furniture,Office Chair,4,9480,0,37920,24648.0,13272.0
+10971,2024-05-20,East,Priya Sharma,Clothing,Sneakers,3,2929,0,8787,5711.55,3075.45
+10972,2025-09-04,South,Rohit Verma,Groceries,Snack Pack,6,890,0.05,5073.0,3471.0,1602.0
+10973,2025-10-25,South,Divya Nair,Clothing,T-Shirt,6,1143,0,6858,4457.7,2400.3
+10974,2025-11-11,West,Karan Mehta,Furniture,Desk,6,15995,0,95970,62380.5,33589.5
+10975,2025-05-18,North,Divya Nair,Electronics,Smartphone,3,14183,0.1,38294.1,27656.85,10637.25
+10976,2025-07-16,North,Sneha Iyer,Furniture,Desk,12,11706,0,140472,91306.8,49165.2
+10977,2024-09-07,South,Rohit Verma,Groceries,Cooking Oil,5,286,0,1430,929.5,500.5
+10978,2025-05-07,West,Sneha Iyer,Electronics,Laptop,3,31648,0.1,85449.6,61713.6,23736.0
+10979,2025-03-19,North,Sneha Iyer,Furniture,Sofa,7,11337,0,79359,51583.35,27775.65
+10980,2025-07-20,West,Sneha Iyer,Furniture,Bookshelf,5,10780,0.1,48510.0,35035.0,13475.0
+10981,2025-05-07,South,Divya Nair,Electronics,Laptop,8,13626,0,109008,70855.2,38152.8
+10982,2025-05-27,West,Sneha Iyer,Clothing,Sneakers,7,2305,0.15,13714.75,10487.75,3227.0
+10983,2025-08-25,North,Aman Gupta,Electronics,Smartwatch,7,37867,0.05,251815.55,172294.85,79520.7
+10984,2024-09-18,West,Divya Nair,Clothing,Cap,12,536,0.05,6110.4,4180.8,1929.6
+10985,2025-03-10,West,Aman Gupta,Furniture,Desk,6,24652,0.15,125725.2,96142.8,29582.4
+10986,2025-11-12,West,Divya Nair,Furniture,Bookshelf,3,9607,0.15,24497.85,18733.65,5764.2
+10987,2024-06-14,North,Divya Nair,Electronics,Headphones,12,25988,0,311856,202706.4,109149.6
+10988,2025-06-14,South,Sneha Iyer,Furniture,Sofa,5,17905,0.05,85048.75,58191.25,26857.5
+10989,2025-08-23,North,Aman Gupta,Clothing,Sneakers,11,884,0.15,8265.4,6320.6,1944.8
+10990,2024-08-02,North,Priya Sharma,Groceries,Snack Pack,8,872,0.15,5929.6,4534.4,1395.2
+10991,2025-03-03,West,Priya Sharma,Groceries,Snack Pack,3,217,0,651,423.15,227.85
+10992,2025-05-13,North,Sneha Iyer,Furniture,Bed Frame,10,7582,0.15,64447.0,49283.0,15164.0
+10993,2024-07-06,West,Sneha Iyer,Furniture,Bookshelf,11,5078,0,55858,36307.7,19550.3
+10994,2024-10-27,North,Rohit Verma,Electronics,Smartwatch,2,23223,0.05,44123.7,30189.9,13933.8
+10995,2025-05-11,North,Rohit Verma,Electronics,Headphones,1,44402,0,44402,28861.3,15540.7
+10996,2025-06-18,East,Sneha Iyer,Electronics,Smartwatch,8,22887,0,183096,119012.4,64083.6
+10997,2025-11-29,South,Rohit Verma,Clothing,Jacket,11,2801,0,30811,20027.15,10783.85
+10998,2024-12-04,West,Divya Nair,Electronics,Headphones,7,9900,0.2,55440.0,45045.0,10395.0
+10999,2025-06-27,East,Sneha Iyer,Clothing,Jeans,10,2409,0.15,20476.5,15658.5,4818.0
+11000,2024-07-11,North,Divya Nair,Electronics,Laptop,6,3798,0,22788,14812.2,7975.8
+11001,2025-09-13,North,Rohit Verma,Groceries,Coffee Beans,7,182,0.15,1082.9,828.1,254.8
+11002,2025-01-29,South,Divya Nair,Clothing,Cap,3,3235,0,9705,6308.25,3396.75
+11003,2024-05-10,East,Divya Nair,Groceries,Rice 5kg,9,198,0.05,1692.9,1158.3,534.6
+11004,2025-11-09,South,Priya Sharma,Furniture,Desk,11,4956,0,54516,35435.4,19080.6
+11005,2024-06-13,East,Priya Sharma,Clothing,Sneakers,12,2250,0,27000,17550.0,9450.0
+11006,2025-11-12,West,Aman Gupta,Furniture,Bed Frame,12,8833,0.1,95396.4,68897.4,26499.0
+11007,2024-03-07,West,Divya Nair,Clothing,Sneakers,11,1255,0,13805,8973.25,4831.75
+11008,2024-04-28,North,Aman Gupta,Clothing,T-Shirt,6,3349,0.1,18084.6,13061.1,5023.5
+11009,2025-01-11,West,Karan Mehta,Furniture,Bookshelf,12,11684,0.1,126187.2,91135.2,35052.0
+11010,2024-07-13,East,Rohit Verma,Groceries,Coffee Beans,11,696,0.1,6890.4,4976.4,1914.0
+11011,2024-08-15,North,Karan Mehta,Electronics,Smartwatch,8,21504,0.05,163430.4,111820.8,51609.6
+11012,2025-11-27,East,Priya Sharma,Groceries,Cooking Oil,12,693,0,8316,5405.4,2910.6
+11013,2024-11-12,West,Divya Nair,Electronics,Laptop,4,33241,0,132964,86426.6,46537.4
+11014,2024-12-07,South,Divya Nair,Furniture,Desk,12,7366,0.05,83972.4,57454.8,26517.6
+11015,2024-11-02,West,Rohit Verma,Furniture,Office Chair,7,12913,0.05,85871.45,58754.15,27117.3
+11016,2024-03-14,South,Divya Nair,Clothing,Jacket,9,836,0.2,6019.2,4890.6,1128.6
+11017,2025-08-17,West,Divya Nair,Electronics,Laptop,3,38624,0.05,110078.4,75316.8,34761.6
+11018,2024-10-25,South,Divya Nair,Furniture,Desk,4,1799,0.2,5756.8,4677.4,1079.4
+11019,2025-08-12,West,Sneha Iyer,Electronics,Smartphone,11,11824,0.05,123560.8,84541.6,39019.2
+11020,2024-07-02,East,Karan Mehta,Electronics,Headphones,7,10536,0,73752,47938.8,25813.2
+11021,2024-02-04,West,Sneha Iyer,Electronics,Smartphone,5,39869,0.05,189377.75,129574.25,59803.5
+11022,2025-12-09,West,Rohit Verma,Electronics,Smartwatch,11,43607,0,479677,311790.05,167886.95
+11023,2024-04-29,West,Divya Nair,Electronics,Headphones,11,34206,0.1,338639.4,244572.9,94066.5
+11024,2025-08-09,North,Karan Mehta,Groceries,Snack Pack,3,799,0.05,2277.15,1558.05,719.1
+11025,2024-11-01,East,Aman Gupta,Furniture,Office Chair,12,7558,0,90696,58952.4,31743.6
+11026,2025-02-07,North,Priya Sharma,Groceries,Rice 5kg,11,791,0,8701,5655.65,3045.35
+11027,2024-01-06,North,Aman Gupta,Groceries,Snack Pack,3,245,0,735,477.75,257.25
+11028,2025-07-29,North,Aman Gupta,Clothing,T-Shirt,9,2529,0.05,21622.95,14794.65,6828.3
+11029,2025-11-04,East,Aman Gupta,Electronics,Smartphone,9,20028,0,180252,117163.8,63088.2
+11030,2025-08-13,East,Karan Mehta,Groceries,Snack Pack,9,181,0.15,1384.65,1058.85,325.8
+11031,2024-02-15,South,Priya Sharma,Furniture,Office Chair,5,5897,0,29485,19165.25,10319.75
+11032,2025-08-28,South,Divya Nair,Clothing,Jacket,10,2552,0,25520,16588.0,8932.0
+11033,2025-01-25,West,Aman Gupta,Furniture,Sofa,5,24257,0,121285,78835.25,42449.75
+11034,2024-03-13,East,Karan Mehta,Clothing,Jeans,11,2777,0.05,29019.65,19855.55,9164.1
+11035,2024-06-06,West,Aman Gupta,Clothing,Sneakers,10,1406,0.1,12654.0,9139.0,3515.0
+11036,2024-04-22,East,Divya Nair,Groceries,Rice 5kg,2,359,0,718,466.7,251.3
+11037,2024-08-19,North,Sneha Iyer,Clothing,T-Shirt,4,805,0.1,2898.0,2093.0,805.0
+11038,2024-11-09,East,Divya Nair,Groceries,Rice 5kg,10,702,0,7020,4563.0,2457.0
+11039,2024-02-19,West,Priya Sharma,Furniture,Bookshelf,6,19577,0.05,111588.9,76350.3,35238.6
+11040,2025-08-29,North,Divya Nair,Furniture,Bookshelf,9,23047,0.05,197051.85,134824.95,62226.9
+11041,2025-08-04,East,Divya Nair,Clothing,T-Shirt,4,3194,0,12776,8304.4,4471.6
+11042,2025-03-25,East,Rohit Verma,Clothing,Sneakers,7,1550,0.2,8680.0,7052.5,1627.5
+11043,2024-03-30,East,Aman Gupta,Clothing,Sneakers,11,3289,0,36179,23516.35,12662.65
+11044,2024-06-18,East,Karan Mehta,Electronics,Headphones,8,1500,0.15,10200.0,7800.0,2400.0
+11045,2024-05-19,North,Sneha Iyer,Groceries,Coffee Beans,1,87,0.15,73.95,56.55,17.4
+11046,2025-03-11,North,Karan Mehta,Clothing,Jeans,8,3428,0,27424,17825.6,9598.4
+11047,2024-06-28,South,Karan Mehta,Electronics,Laptop,6,4136,0,24816,16130.4,8685.6
+11048,2025-01-17,South,Karan Mehta,Electronics,Laptop,2,19809,0,39618,25751.7,13866.3
+11049,2024-08-06,West,Priya Sharma,Electronics,Tablet,5,42937,0.1,193216.5,139545.25,53671.25
+11050,2025-05-14,North,Karan Mehta,Electronics,Laptop,8,22331,0,178648,116121.2,62526.8
+11051,2024-12-24,East,Aman Gupta,Furniture,Sofa,2,17623,0.1,31721.4,22909.9,8811.5
+11052,2025-06-10,North,Sneha Iyer,Furniture,Sofa,1,23016,0.05,21865.2,14960.4,6904.8
+11053,2025-02-08,East,Sneha Iyer,Clothing,Jacket,3,745,0.15,1899.75,1452.75,447.0
+11054,2025-03-25,East,Divya Nair,Furniture,Desk,7,13271,0,92897,60383.05,32513.95
+11055,2024-07-13,South,Sneha Iyer,Clothing,T-Shirt,7,956,0,6692,4349.8,2342.2
+11056,2025-05-05,West,Sneha Iyer,Clothing,T-Shirt,9,3225,0,29025,18866.25,10158.75
+11057,2025-02-13,North,Aman Gupta,Groceries,Cooking Oil,1,592,0,592,384.8,207.2
+11058,2025-12-01,East,Sneha Iyer,Furniture,Office Chair,10,15732,0,157320,102258.0,55062.0
+11059,2025-05-12,South,Karan Mehta,Electronics,Smartwatch,3,34304,0.2,82329.6,66892.8,15436.8
+11060,2024-04-27,West,Priya Sharma,Clothing,Jeans,8,3291,0.1,23695.2,17113.2,6582.0
+11061,2024-07-04,South,Priya Sharma,Furniture,Bed Frame,2,14649,0,29298,19043.7,10254.3
+11062,2024-05-29,South,Aman Gupta,Groceries,Rice 5kg,1,393,0.15,334.05,255.45,78.6
+11063,2025-10-10,East,Sneha Iyer,Furniture,Desk,8,18207,0,145656,94676.4,50979.6
+11064,2024-11-07,East,Rohit Verma,Electronics,Laptop,6,28198,0,169188,109972.2,59215.8
+11065,2024-02-11,East,Priya Sharma,Electronics,Headphones,5,31736,0.05,150746.0,103142.0,47604.0
+11066,2024-07-08,East,Rohit Verma,Clothing,Sneakers,5,3040,0.15,12920.0,9880.0,3040.0
+11067,2025-07-19,East,Divya Nair,Furniture,Bookshelf,6,18829,0,112974,73433.1,39540.9
+11068,2025-10-27,West,Aman Gupta,Clothing,Jeans,2,3341,0,6682,4343.3,2338.7
+11069,2024-02-12,West,Aman Gupta,Furniture,Desk,2,21783,0.15,37031.1,28317.9,8713.2
+11070,2025-04-30,South,Aman Gupta,Furniture,Bed Frame,3,15203,0,45609,29645.85,15963.15
+11071,2025-07-27,West,Divya Nair,Clothing,Jacket,12,577,0.05,6577.8,4500.6,2077.2
+11072,2025-06-20,East,Divya Nair,Electronics,Smartphone,3,19782,0.2,47476.8,38574.9,8901.9
+11073,2025-12-11,West,Divya Nair,Furniture,Sofa,9,3957,0.2,28490.4,23148.45,5341.95
+11074,2025-06-05,West,Sneha Iyer,Groceries,Tea Box,10,83,0,830,539.5,290.5
+11075,2025-08-08,North,Karan Mehta,Furniture,Bed Frame,8,24691,0,197528,128393.2,69134.8
+11076,2024-11-06,East,Karan Mehta,Furniture,Bookshelf,2,8837,0,17674,11488.1,6185.9
+11077,2024-10-25,East,Priya Sharma,Electronics,Smartphone,5,4176,0.1,18792.0,13572.0,5220.0
+11078,2024-04-28,East,Rohit Verma,Electronics,Laptop,2,36797,0.05,69914.3,47836.1,22078.2
+11079,2025-09-18,North,Divya Nair,Clothing,Jacket,1,3292,0,3292,2139.8,1152.2
+11080,2024-09-19,North,Divya Nair,Electronics,Tablet,12,25833,0.15,263496.6,201497.4,61999.2
+11081,2025-09-10,South,Rohit Verma,Furniture,Sofa,5,20559,0.05,97655.25,66816.75,30838.5
+11082,2024-06-08,West,Rohit Verma,Groceries,Cooking Oil,3,265,0.05,755.25,516.75,238.5
+11083,2024-07-08,West,Divya Nair,Furniture,Desk,3,10742,0,32226,20946.9,11279.1
+11084,2024-06-30,South,Aman Gupta,Groceries,Tea Box,3,545,0.15,1389.75,1062.75,327.0
+11085,2025-02-16,South,Divya Nair,Electronics,Tablet,1,40337,0,40337,26219.05,14117.95
+11086,2024-04-22,South,Priya Sharma,Electronics,Headphones,2,18341,0,36682,23843.3,12838.7
+11087,2024-01-10,East,Divya Nair,Electronics,Tablet,2,14059,0.1,25306.2,18276.7,7029.5
+11088,2025-03-30,East,Sneha Iyer,Furniture,Bookshelf,3,3330,0,9990,6493.5,3496.5
+11089,2025-10-04,North,Aman Gupta,Electronics,Headphones,9,20247,0,182223,118444.95,63778.05
+11090,2024-01-02,South,Sneha Iyer,Furniture,Office Chair,7,13077,0,91539,59500.35,32038.65
+11091,2025-12-01,West,Priya Sharma,Groceries,Rice 5kg,2,445,0,890,578.5,311.5
+11092,2025-09-22,East,Aman Gupta,Clothing,T-Shirt,1,1029,0.1,926.1,668.85,257.25
+11093,2024-12-08,South,Divya Nair,Furniture,Sofa,11,21972,0,241692,157099.8,84592.2
+11094,2024-10-04,East,Divya Nair,Groceries,Snack Pack,2,751,0,1502,976.3,525.7
+11095,2024-11-23,West,Divya Nair,Furniture,Sofa,8,5208,0.15,35414.4,27081.6,8332.8
+11096,2024-10-12,East,Priya Sharma,Furniture,Office Chair,3,13054,0.05,37203.9,25455.3,11748.6
+11097,2025-05-07,East,Priya Sharma,Groceries,Tea Box,11,642,0.05,6708.9,4590.3,2118.6
+11098,2025-07-05,South,Sneha Iyer,Groceries,Tea Box,2,619,0.1,1114.2,804.7,309.5
+11099,2025-12-11,South,Rohit Verma,Furniture,Office Chair,1,2062,0.05,1958.9,1340.3,618.6
+11100,2024-05-16,East,Rohit Verma,Electronics,Headphones,3,20113,0.05,57322.05,39220.35,18101.7
+11101,2024-09-05,North,Divya Nair,Furniture,Desk,3,24299,0.05,69252.15,47383.05,21869.1
+11102,2024-01-27,North,Divya Nair,Groceries,Snack Pack,2,568,0.2,908.8,738.4,170.4
+11103,2025-08-31,South,Rohit Verma,Furniture,Office Chair,3,9529,0.1,25728.3,18581.55,7146.75
+11104,2025-03-02,West,Divya Nair,Furniture,Desk,3,24390,0.05,69511.5,47560.5,21951.0
+11105,2024-12-11,East,Aman Gupta,Groceries,Rice 5kg,3,698,0.2,1675.2,1361.1,314.1
+11106,2024-06-26,West,Sneha Iyer,Furniture,Office Chair,11,19658,0.1,194614.2,140554.7,54059.5
+11107,2025-05-28,West,Priya Sharma,Clothing,Jeans,5,1846,0.15,7845.5,5999.5,1846.0
+11108,2024-08-04,North,Priya Sharma,Groceries,Tea Box,7,159,0.2,890.4,723.45,166.95
+11109,2025-12-10,East,Divya Nair,Groceries,Coffee Beans,11,135,0.2,1188.0,965.25,222.75
+11110,2025-01-15,East,Aman Gupta,Groceries,Cooking Oil,2,877,0.2,1403.2,1140.1,263.1
+11111,2024-12-09,East,Priya Sharma,Electronics,Smartphone,9,7777,0,69993,45495.45,24497.55
+11112,2024-11-12,South,Divya Nair,Furniture,Bed Frame,1,10320,0.1,9288.0,6708.0,2580.0
+11113,2024-02-15,North,Rohit Verma,Groceries,Rice 5kg,2,849,0,1698,1103.7,594.3
+11114,2025-02-11,West,Divya Nair,Furniture,Bookshelf,6,24524,0,147144,95643.6,51500.4
+11115,2025-02-21,South,Aman Gupta,Electronics,Tablet,10,25842,0,258420,167973.0,90447.0
+11116,2024-06-14,North,Divya Nair,Furniture,Sofa,2,8566,0,17132,11135.8,5996.2
+11117,2024-06-13,South,Rohit Verma,Clothing,Sneakers,5,2064,0.15,8772.0,6708.0,2064.0
+11118,2025-11-30,South,Karan Mehta,Groceries,Cooking Oil,10,722,0.05,6859.0,4693.0,2166.0
+11119,2024-04-09,East,Karan Mehta,Electronics,Smartphone,2,33496,0,66992,43544.8,23447.2
+11120,2024-10-29,East,Karan Mehta,Furniture,Office Chair,6,4423,0.15,22557.3,17249.7,5307.6
+11121,2025-04-16,East,Sneha Iyer,Clothing,Sneakers,11,2629,0,28919,18797.35,10121.65
+11122,2025-01-07,West,Karan Mehta,Clothing,Sneakers,11,1802,0.2,15857.6,12884.3,2973.3
+11123,2025-10-01,North,Divya Nair,Clothing,Jacket,7,1376,0,9632,6260.8,3371.2
+11124,2025-09-27,North,Priya Sharma,Electronics,Smartphone,2,19848,0.05,37711.2,25802.4,11908.8
+11125,2024-03-15,West,Divya Nair,Furniture,Sofa,2,16765,0.1,30177.0,21794.5,8382.5
+11126,2025-04-21,South,Divya Nair,Electronics,Headphones,2,26814,0,53628,34858.2,18769.8
+11127,2024-03-07,West,Priya Sharma,Clothing,Jacket,12,1440,0,17280,11232.0,6048.0
+11128,2025-07-12,South,Divya Nair,Furniture,Sofa,4,20118,0.2,64377.6,52306.8,12070.8
+11129,2025-01-24,West,Sneha Iyer,Electronics,Laptop,4,4344,0.15,14769.6,11294.4,3475.2
+11130,2025-03-09,South,Aman Gupta,Clothing,Jacket,3,1959,0,5877,3820.05,2056.95
+11131,2025-12-30,South,Divya Nair,Groceries,Coffee Beans,5,518,0,2590,1683.5,906.5
+11132,2024-10-31,East,Sneha Iyer,Furniture,Desk,8,19047,0,152376,99044.4,53331.6
+11133,2025-12-14,West,Aman Gupta,Groceries,Snack Pack,9,820,0.15,6273.0,4797.0,1476.0
+11134,2025-08-15,East,Aman Gupta,Furniture,Bookshelf,3,6332,0,18996,12347.4,6648.6
+11135,2025-11-21,North,Sneha Iyer,Groceries,Snack Pack,3,672,0,2016,1310.4,705.6
+11136,2024-02-07,West,Divya Nair,Furniture,Desk,9,21191,0,190719,123967.35,66751.65
+11137,2024-08-02,North,Rohit Verma,Furniture,Bed Frame,6,11394,0.2,54691.2,44436.6,10254.6
+11138,2024-05-07,West,Sneha Iyer,Groceries,Coffee Beans,6,615,0.2,2952.0,2398.5,553.5
+11139,2024-12-09,West,Sneha Iyer,Electronics,Smartphone,6,12393,0.1,66922.2,48332.7,18589.5
+11140,2025-03-22,West,Divya Nair,Groceries,Snack Pack,5,186,0,930,604.5,325.5
+11141,2025-10-27,West,Aman Gupta,Electronics,Tablet,8,41683,0.05,316790.8,216751.6,100039.2
+11142,2025-05-30,West,Priya Sharma,Electronics,Laptop,4,30594,0,122376,79544.4,42831.6
+11143,2025-04-25,West,Sneha Iyer,Electronics,Laptop,11,26739,0,294129,191183.85,102945.15
+11144,2025-06-03,East,Rohit Verma,Clothing,Jacket,7,317,0,2219,1442.35,776.65
+11145,2024-01-16,East,Karan Mehta,Electronics,Smartphone,12,40118,0.1,433274.4,312920.4,120354.0
+11146,2025-03-16,West,Priya Sharma,Furniture,Bed Frame,10,14388,0.1,129492.0,93522.0,35970.0
+11147,2025-03-15,South,Sneha Iyer,Furniture,Sofa,6,6691,0,40146,26094.9,14051.1
+11148,2025-12-28,North,Divya Nair,Furniture,Bed Frame,10,22055,0,220550,143357.5,77192.5
+11149,2024-11-26,North,Aman Gupta,Furniture,Office Chair,7,22107,0,154749,100586.85,54162.15
+11150,2024-01-29,West,Aman Gupta,Electronics,Tablet,12,9355,0.2,89808.0,72969.0,16839.0
+11151,2025-01-01,South,Rohit Verma,Furniture,Desk,4,9536,0.2,30515.2,24793.6,5721.6
+11152,2025-01-22,East,Aman Gupta,Clothing,T-Shirt,3,2914,0.2,6993.6,5682.3,1311.3
+11153,2024-04-15,North,Aman Gupta,Electronics,Smartwatch,3,19311,0,57933,37656.45,20276.55
+11154,2025-05-21,West,Aman Gupta,Clothing,Jeans,8,601,0.15,4086.8,3125.2,961.6
+11155,2024-03-19,West,Rohit Verma,Furniture,Sofa,11,6779,0,74569,48469.85,26099.15
+11156,2024-07-01,East,Rohit Verma,Electronics,Headphones,8,41039,0,328312,213402.8,114909.2
+11157,2025-06-18,South,Karan Mehta,Clothing,T-Shirt,1,2421,0.2,1936.8,1573.65,363.15
+11158,2024-06-05,North,Priya Sharma,Furniture,Bookshelf,1,6040,0.15,5134.0,3926.0,1208.0
+11159,2025-12-09,East,Sneha Iyer,Furniture,Bookshelf,4,12921,0.15,43931.4,33594.6,10336.8
+11160,2024-10-28,West,Karan Mehta,Groceries,Coffee Beans,7,282,0.15,1677.9,1283.1,394.8
+11161,2024-10-14,East,Priya Sharma,Groceries,Rice 5kg,4,513,0.1,1846.8,1333.8,513.0
+11162,2024-10-05,North,Karan Mehta,Clothing,Cap,7,2623,0,18361,11934.65,6426.35
+11163,2025-10-09,South,Aman Gupta,Electronics,Smartwatch,9,17384,0.1,140810.4,101696.4,39114.0
+11164,2025-10-22,North,Aman Gupta,Clothing,Sneakers,3,1061,0,3183,2068.95,1114.05
+11165,2024-03-15,East,Priya Sharma,Furniture,Bookshelf,6,1815,0,10890,7078.5,3811.5
+11166,2024-12-02,East,Priya Sharma,Furniture,Sofa,9,14135,0,127215,82689.75,44525.25
+11167,2025-06-23,East,Divya Nair,Furniture,Office Chair,10,3951,0.05,37534.5,25681.5,11853.0
+11168,2025-11-29,East,Priya Sharma,Groceries,Snack Pack,4,127,0,508,330.2,177.8
+11169,2025-03-07,West,Priya Sharma,Electronics,Headphones,10,22222,0.1,199998.0,144443.0,55555.0
+11170,2024-01-22,North,Sneha Iyer,Clothing,T-Shirt,5,451,0.1,2029.5,1465.75,563.75
+11171,2024-02-10,North,Sneha Iyer,Clothing,T-Shirt,2,1425,0.2,2280.0,1852.5,427.5
+11172,2024-12-20,East,Sneha Iyer,Groceries,Rice 5kg,10,793,0.05,7533.5,5154.5,2379.0
+11173,2025-05-20,North,Aman Gupta,Electronics,Laptop,4,3934,0,15736,10228.4,5507.6
+11174,2025-12-05,South,Aman Gupta,Groceries,Cooking Oil,4,784,0.2,2508.8,2038.4,470.4
+11175,2024-02-23,North,Aman Gupta,Clothing,T-Shirt,5,1648,0.1,7416.0,5356.0,2060.0
+11176,2025-01-23,South,Karan Mehta,Clothing,Jeans,8,1607,0.2,10284.8,8356.4,1928.4
+11177,2025-08-21,North,Karan Mehta,Groceries,Coffee Beans,9,757,0.05,6472.35,4428.45,2043.9
+11178,2024-10-14,South,Aman Gupta,Clothing,Sneakers,5,639,0.1,2875.5,2076.75,798.75
+11179,2024-09-05,North,Sneha Iyer,Furniture,Office Chair,1,1930,0.05,1833.5,1254.5,579.0
+11180,2025-01-29,North,Rohit Verma,Furniture,Sofa,4,18789,0.2,60124.8,48851.4,11273.4
+11181,2024-11-15,North,Priya Sharma,Groceries,Cooking Oil,4,715,0.1,2574.0,1859.0,715.0
+11182,2024-07-26,North,Rohit Verma,Groceries,Cooking Oil,7,671,0.15,3992.45,3053.05,939.4
+11183,2024-04-14,North,Divya Nair,Furniture,Sofa,2,2043,0,4086,2655.9,1430.1
+11184,2024-01-30,West,Rohit Verma,Groceries,Tea Box,5,442,0.05,2099.5,1436.5,663.0
+11185,2024-08-05,West,Karan Mehta,Furniture,Sofa,6,15961,0,95766,62247.9,33518.1
+11186,2024-02-20,South,Rohit Verma,Groceries,Coffee Beans,4,362,0.1,1303.2,941.2,362.0
+11187,2025-09-14,West,Aman Gupta,Groceries,Tea Box,11,193,0,2123,1379.95,743.05
+11188,2024-04-27,East,Priya Sharma,Electronics,Headphones,2,35673,0.1,64211.4,46374.9,17836.5
+11189,2025-12-17,West,Aman Gupta,Groceries,Coffee Beans,4,255,0.2,816.0,663.0,153.0
+11190,2024-07-27,East,Divya Nair,Clothing,Jacket,1,2361,0.1,2124.9,1534.65,590.25
+11191,2025-05-03,South,Rohit Verma,Clothing,Jeans,11,1067,0.05,11150.15,7629.05,3521.1
+11192,2024-05-25,West,Rohit Verma,Electronics,Smartwatch,1,12433,0.15,10568.05,8081.45,2486.6
+11193,2024-01-10,North,Sneha Iyer,Clothing,Sneakers,4,485,0.1,1746.0,1261.0,485.0
+11194,2025-11-27,South,Priya Sharma,Clothing,Jeans,2,3315,0.05,6298.5,4309.5,1989.0
+11195,2025-05-17,East,Divya Nair,Clothing,Cap,8,2179,0.2,13945.6,11330.8,2614.8
+11196,2024-12-27,West,Aman Gupta,Clothing,Jacket,5,384,0.05,1824.0,1248.0,576.0
+11197,2024-08-13,West,Aman Gupta,Furniture,Bookshelf,4,24300,0,97200,63180.0,34020.0
+11198,2024-04-01,North,Rohit Verma,Furniture,Sofa,11,16221,0,178431,115980.15,62450.85
+11199,2025-11-26,West,Karan Mehta,Clothing,Jacket,7,1080,0.1,6804.0,4914.0,1890.0
+11200,2025-06-16,North,Sneha Iyer,Clothing,Cap,8,1481,0,11848,7701.2,4146.8
+11201,2025-05-25,South,Karan Mehta,Furniture,Sofa,5,19789,0,98945,64314.25,34630.75
+11202,2025-05-13,East,Aman Gupta,Clothing,T-Shirt,8,1459,0,11672,7586.8,4085.2
+11203,2024-02-24,North,Sneha Iyer,Groceries,Snack Pack,6,337,0,2022,1314.3,707.7
+11204,2024-12-24,South,Aman Gupta,Clothing,Cap,12,3302,0.05,37642.8,25755.6,11887.2
+11205,2025-08-22,South,Aman Gupta,Electronics,Laptop,8,24041,0.05,182711.6,125013.2,57698.4
+11206,2025-03-08,East,Rohit Verma,Groceries,Rice 5kg,10,526,0.15,4471.0,3419.0,1052.0
+11207,2024-11-26,East,Priya Sharma,Furniture,Desk,7,8037,0,56259,36568.35,19690.65
+11208,2024-10-31,South,Sneha Iyer,Groceries,Tea Box,7,532,0.15,3165.4,2420.6,744.8
+11209,2024-11-16,East,Sneha Iyer,Clothing,Sneakers,8,2189,0.1,15760.8,11382.8,4378.0
+11210,2024-01-28,South,Karan Mehta,Groceries,Rice 5kg,5,462,0,2310,1501.5,808.5
+11211,2025-09-27,West,Priya Sharma,Clothing,T-Shirt,7,2195,0.2,12292.0,9987.25,2304.75
+11212,2025-06-14,North,Aman Gupta,Groceries,Rice 5kg,5,688,0,3440,2236.0,1204.0
+11213,2024-10-24,North,Aman Gupta,Groceries,Snack Pack,12,837,0.15,8537.4,6528.6,2008.8
+11214,2024-02-24,South,Karan Mehta,Furniture,Bed Frame,12,5969,0.15,60883.8,46558.2,14325.6
+11215,2024-06-07,North,Sneha Iyer,Clothing,Jacket,10,575,0,5750,3737.5,2012.5
+11216,2025-09-10,North,Priya Sharma,Electronics,Tablet,4,7589,0.05,28838.2,19731.4,9106.8
+11217,2025-02-04,East,Sneha Iyer,Electronics,Headphones,8,12861,0.2,82310.4,66877.2,15433.2
+11218,2025-09-19,North,Sneha Iyer,Groceries,Tea Box,3,225,0.2,540.0,438.75,101.25
+11219,2025-11-04,South,Sneha Iyer,Furniture,Desk,8,10984,0.1,79084.8,57116.8,21968.0
+11220,2025-05-19,West,Sneha Iyer,Clothing,Jacket,12,2007,0,24084,15654.6,8429.4
+11221,2024-01-29,North,Karan Mehta,Clothing,Sneakers,7,1540,0.15,9163.0,7007.0,2156.0
+11222,2025-10-28,East,Priya Sharma,Groceries,Rice 5kg,8,242,0,1936,1258.4,677.6
+11223,2025-05-27,West,Karan Mehta,Furniture,Bookshelf,2,22993,0.15,39088.1,29890.9,9197.2
+11224,2025-07-30,South,Rohit Verma,Clothing,Sneakers,11,579,0.05,6050.55,4139.85,1910.7
+11225,2025-01-20,South,Karan Mehta,Groceries,Tea Box,12,345,0,4140,2691.0,1449.0
+11226,2025-12-15,East,Karan Mehta,Clothing,Cap,10,484,0.2,3872.0,3146.0,726.0
+11227,2024-06-11,North,Sneha Iyer,Furniture,Office Chair,11,12105,0.2,106524.0,86550.75,19973.25
+11228,2024-08-30,West,Sneha Iyer,Electronics,Smartphone,2,4858,0,9716,6315.4,3400.6
+11229,2024-03-15,North,Priya Sharma,Groceries,Snack Pack,6,466,0,2796,1817.4,978.6
+11230,2025-10-14,East,Sneha Iyer,Furniture,Desk,8,8889,0,71112,46222.8,24889.2
+11231,2025-03-20,North,Divya Nair,Furniture,Office Chair,11,8169,0,89859,58408.35,31450.65
+11232,2025-01-03,North,Rohit Verma,Groceries,Tea Box,3,274,0.2,657.6,534.3,123.3
+11233,2024-07-31,East,Rohit Verma,Groceries,Tea Box,10,529,0.05,5025.5,3438.5,1587.0
+11234,2025-10-02,North,Priya Sharma,Groceries,Rice 5kg,9,590,0,5310,3451.5,1858.5
+11235,2024-02-22,South,Rohit Verma,Clothing,T-Shirt,5,1765,0.2,7060.0,5736.25,1323.75
+11236,2024-06-10,South,Karan Mehta,Clothing,T-Shirt,10,1935,0,19350,12577.5,6772.5
+11237,2025-07-13,West,Rohit Verma,Electronics,Tablet,11,2764,0,30404,19762.6,10641.4
+11238,2024-07-24,South,Priya Sharma,Clothing,T-Shirt,9,555,0.05,4745.25,3246.75,1498.5
+11239,2024-03-15,North,Sneha Iyer,Electronics,Laptop,10,40936,0,409360,266084.0,143276.0
+11240,2024-10-04,North,Sneha Iyer,Electronics,Headphones,9,15561,0.05,133046.55,91031.85,42014.7
+11241,2024-11-06,North,Aman Gupta,Furniture,Office Chair,4,21427,0.15,72851.8,55710.2,17141.6
+11242,2024-01-19,West,Sneha Iyer,Groceries,Rice 5kg,12,517,0.1,5583.6,4032.6,1551.0
+11243,2024-05-21,North,Karan Mehta,Electronics,Smartwatch,6,23854,0,143124,93030.6,50093.4
+11244,2024-08-31,North,Priya Sharma,Furniture,Office Chair,7,20113,0.2,112632.8,91514.15,21118.65
+11245,2024-09-12,North,Priya Sharma,Electronics,Headphones,8,12635,0,101080,65702.0,35378.0
+11246,2025-09-08,South,Karan Mehta,Furniture,Bookshelf,7,23047,0,161329,104863.85,56465.15
+11247,2024-03-19,South,Sneha Iyer,Clothing,Cap,12,2116,0,25392,16504.8,8887.2
+11248,2025-01-10,East,Rohit Verma,Clothing,Jeans,12,727,0,8724,5670.6,3053.4
+11249,2025-02-24,North,Priya Sharma,Groceries,Snack Pack,3,839,0.1,2265.3,1636.05,629.25
+11250,2024-08-03,South,Aman Gupta,Electronics,Laptop,4,29654,0,118616,77100.4,41515.6
+11251,2024-01-22,East,Rohit Verma,Groceries,Rice 5kg,10,141,0,1410,916.5,493.5
+11252,2025-09-16,North,Sneha Iyer,Groceries,Coffee Beans,7,290,0.05,1928.5,1319.5,609.0
+11253,2024-07-07,North,Divya Nair,Groceries,Tea Box,5,436,0,2180,1417.0,763.0
+11254,2025-09-15,South,Aman Gupta,Clothing,Jacket,6,2051,0.15,10460.1,7998.9,2461.2
+11255,2024-02-28,West,Divya Nair,Electronics,Tablet,11,19636,0.1,194396.4,140397.4,53999.0
+11256,2025-08-04,West,Sneha Iyer,Clothing,Jeans,12,362,0.2,3475.2,2823.6,651.6
+11257,2025-11-29,South,Karan Mehta,Clothing,T-Shirt,5,1916,0.1,8622.0,6227.0,2395.0
+11258,2024-10-07,East,Divya Nair,Clothing,Jacket,10,1557,0.15,13234.5,10120.5,3114.0
+11259,2024-11-24,West,Sneha Iyer,Clothing,Jeans,1,2210,0,2210,1436.5,773.5
+11260,2025-05-06,North,Karan Mehta,Furniture,Sofa,2,21499,0,42998,27948.7,15049.3
+11261,2025-03-27,East,Rohit Verma,Furniture,Bookshelf,8,8952,0,71616,46550.4,25065.6
+11262,2025-09-24,North,Divya Nair,Electronics,Smartphone,1,12875,0.1,11587.5,8368.75,3218.75
+11263,2024-11-20,South,Aman Gupta,Electronics,Tablet,12,17777,0.2,170659.2,138660.6,31998.6
+11264,2024-12-27,South,Rohit Verma,Electronics,Tablet,2,5877,0.1,10578.6,7640.1,2938.5
+11265,2024-03-20,East,Karan Mehta,Furniture,Desk,6,3839,0,23034,14972.1,8061.9
+11266,2024-05-26,East,Rohit Verma,Electronics,Laptop,7,43528,0.1,274226.4,198052.4,76174.0
+11267,2024-02-01,North,Rohit Verma,Furniture,Bookshelf,3,2336,0,7008,4555.2,2452.8
+11268,2024-11-16,West,Karan Mehta,Clothing,Jeans,1,1860,0.15,1581.0,1209.0,372.0
+11269,2024-03-21,West,Karan Mehta,Electronics,Smartphone,12,8745,0.05,99693.0,68211.0,31482.0
+11270,2025-11-06,East,Priya Sharma,Groceries,Snack Pack,10,328,0.2,2624.0,2132.0,492.0
+11271,2025-01-05,East,Divya Nair,Furniture,Sofa,2,16082,0,32164,20906.6,11257.4
+11272,2024-03-22,North,Rohit Verma,Clothing,Cap,11,1243,0.2,10938.4,8887.45,2050.95
+11273,2025-03-04,South,Karan Mehta,Furniture,Bed Frame,4,23589,0,94356,61331.4,33024.6
+11274,2025-09-12,East,Rohit Verma,Clothing,Jacket,2,2024,0,4048,2631.2,1416.8
+11275,2025-08-12,South,Sneha Iyer,Groceries,Cooking Oil,1,349,0.2,279.2,226.85,52.35
+11276,2025-07-21,South,Aman Gupta,Groceries,Rice 5kg,7,154,0,1078,700.7,377.3
+11277,2025-06-11,East,Priya Sharma,Groceries,Coffee Beans,7,380,0,2660,1729.0,931.0
+11278,2024-12-10,North,Divya Nair,Clothing,Cap,1,2138,0.15,1817.3,1389.7,427.6
+11279,2025-04-05,West,Divya Nair,Groceries,Snack Pack,3,165,0,495,321.75,173.25
+11280,2024-01-08,West,Rohit Verma,Clothing,Sneakers,8,3259,0,26072,16946.8,9125.2
+11281,2024-04-09,West,Rohit Verma,Furniture,Bookshelf,1,18463,0.1,16616.7,12000.95,4615.75
+11282,2025-03-12,West,Rohit Verma,Clothing,Jacket,3,3309,0,9927,6452.55,3474.45
+11283,2025-03-16,East,Aman Gupta,Clothing,Cap,6,785,0,4710,3061.5,1648.5
+11284,2025-05-13,South,Rohit Verma,Groceries,Cooking Oil,5,762,0,3810,2476.5,1333.5
+11285,2024-05-24,South,Aman Gupta,Electronics,Smartphone,10,3404,0,34040,22126.0,11914.0
+11286,2024-01-07,East,Priya Sharma,Groceries,Rice 5kg,5,535,0.1,2407.5,1738.75,668.75
+11287,2024-05-09,North,Divya Nair,Groceries,Snack Pack,12,585,0,7020,4563.0,2457.0
+11288,2024-03-29,North,Rohit Verma,Furniture,Bookshelf,2,3936,0.1,7084.8,5116.8,1968.0
+11289,2024-12-09,North,Divya Nair,Clothing,Sneakers,12,2075,0.15,21165.0,16185.0,4980.0
+11290,2025-06-17,North,Divya Nair,Clothing,Jeans,11,860,0.05,8987.0,6149.0,2838.0
+11291,2024-08-13,West,Priya Sharma,Furniture,Bookshelf,8,17776,0,142208,92435.2,49772.8
+11292,2025-10-12,South,Aman Gupta,Electronics,Tablet,7,5208,0,36456,23696.4,12759.6
+11293,2025-12-28,West,Divya Nair,Furniture,Office Chair,5,13961,0,69805,45373.25,24431.75
+11294,2025-10-15,South,Rohit Verma,Clothing,Sneakers,4,2286,0.2,7315.2,5943.6,1371.6
+11295,2025-10-07,East,Karan Mehta,Groceries,Tea Box,8,195,0.2,1248.0,1014.0,234.0
+11296,2024-10-21,East,Priya Sharma,Groceries,Coffee Beans,11,555,0,6105,3968.25,2136.75
+11297,2025-11-07,West,Divya Nair,Electronics,Laptop,3,32502,0.15,82880.1,63378.9,19501.2
+11298,2024-08-28,East,Karan Mehta,Electronics,Laptop,4,27604,0,110416,71770.4,38645.6
+11299,2024-09-24,West,Sneha Iyer,Clothing,Sneakers,7,523,0.05,3477.95,2379.65,1098.3
+11300,2024-08-12,East,Sneha Iyer,Clothing,T-Shirt,7,982,0,6874,4468.1,2405.9
+11301,2025-10-02,East,Priya Sharma,Electronics,Tablet,10,36174,0.2,289392.0,235131.0,54261.0
+11302,2025-01-23,East,Karan Mehta,Electronics,Laptop,2,43721,0,87442,56837.3,30604.7
+11303,2025-07-02,West,Divya Nair,Furniture,Desk,4,6788,0.05,25794.4,17648.8,8145.6
+11304,2024-08-08,North,Aman Gupta,Furniture,Office Chair,9,17933,0.05,153327.15,104908.05,48419.1
+11305,2024-02-13,East,Aman Gupta,Furniture,Bookshelf,4,24046,0,96184,62519.6,33664.4
+11306,2024-05-06,South,Divya Nair,Groceries,Coffee Beans,5,596,0.15,2533.0,1937.0,596.0
+11307,2025-12-21,North,Divya Nair,Groceries,Rice 5kg,9,833,0.1,6747.3,4873.05,1874.25
+11308,2025-02-04,East,Rohit Verma,Furniture,Bed Frame,7,2267,0.05,15075.55,10314.85,4760.7
+11309,2024-07-26,West,Sneha Iyer,Electronics,Laptop,5,28949,0.1,130270.5,94084.25,36186.25
+11310,2024-10-12,South,Sneha Iyer,Groceries,Snack Pack,1,861,0.1,774.9,559.65,215.25
+11311,2024-04-20,North,Sneha Iyer,Groceries,Cooking Oil,4,656,0,2624,1705.6,918.4
+11312,2025-10-20,South,Divya Nair,Clothing,Jacket,2,993,0.2,1588.8,1290.9,297.9
+11313,2025-05-16,South,Sneha Iyer,Furniture,Office Chair,10,18650,0.2,149200.0,121225.0,27975.0
+11314,2024-08-26,East,Sneha Iyer,Electronics,Smartwatch,5,22942,0.15,97503.5,74561.5,22942.0
+11315,2025-08-01,East,Divya Nair,Groceries,Rice 5kg,4,591,0,2364,1536.6,827.4
+11316,2025-10-29,West,Divya Nair,Furniture,Bookshelf,8,19679,0,157432,102330.8,55101.2
+11317,2024-04-17,West,Priya Sharma,Groceries,Rice 5kg,1,204,0,204,132.6,71.4
+11318,2024-07-21,North,Sneha Iyer,Groceries,Rice 5kg,8,578,0,4624,3005.6,1618.4
+11319,2025-07-14,North,Rohit Verma,Groceries,Coffee Beans,2,772,0,1544,1003.6,540.4
+11320,2025-06-19,East,Karan Mehta,Clothing,Cap,11,1488,0.15,13912.8,10639.2,3273.6
+11321,2024-07-28,East,Sneha Iyer,Clothing,Cap,8,3358,0.2,21491.2,17461.6,4029.6
+11322,2024-05-18,West,Aman Gupta,Furniture,Bed Frame,6,7372,0,44232,28750.8,15481.2
+11323,2024-01-06,South,Divya Nair,Clothing,Jeans,2,1655,0,3310,2151.5,1158.5
+11324,2025-10-01,South,Aman Gupta,Groceries,Tea Box,6,433,0.15,2208.3,1688.7,519.6
+11325,2024-01-15,East,Sneha Iyer,Furniture,Bookshelf,10,13534,0.05,128573.0,87971.0,40602.0
+11326,2024-09-17,South,Aman Gupta,Furniture,Office Chair,12,10674,0.1,115279.2,83257.2,32022.0
+11327,2024-04-14,West,Rohit Verma,Furniture,Bed Frame,10,21317,0.2,170536.0,138560.5,31975.5
+11328,2025-09-22,South,Aman Gupta,Groceries,Cooking Oil,4,230,0,920,598.0,322.0
+11329,2024-06-17,East,Aman Gupta,Groceries,Rice 5kg,1,515,0.15,437.75,334.75,103.0
+11330,2025-04-28,North,Priya Sharma,Clothing,Jacket,9,3469,0.15,26537.85,20293.65,6244.2
+11331,2025-04-30,East,Karan Mehta,Clothing,Jacket,2,980,0.2,1568.0,1274.0,294.0
+11332,2024-10-11,West,Sneha Iyer,Furniture,Sofa,12,23958,0.05,273121.2,186872.4,86248.8
+11333,2025-10-29,North,Rohit Verma,Clothing,Jeans,8,3283,0,26264,17071.6,9192.4
+11334,2025-09-23,East,Priya Sharma,Furniture,Sofa,12,7917,0.1,85503.6,61752.6,23751.0
+11335,2024-07-18,East,Rohit Verma,Electronics,Tablet,2,24974,0.1,44953.2,32466.2,12487.0
+11336,2024-10-06,West,Sneha Iyer,Electronics,Laptop,1,17383,0.1,15644.7,11298.95,4345.75
+11337,2024-02-01,West,Sneha Iyer,Groceries,Tea Box,3,638,0.2,1531.2,1244.1,287.1
+11338,2024-04-16,North,Karan Mehta,Electronics,Laptop,12,10839,0.2,104054.4,84544.2,19510.2
+11339,2024-05-14,North,Aman Gupta,Electronics,Smartwatch,8,42577,0,340616,221400.4,119215.6
+11340,2025-07-11,North,Rohit Verma,Clothing,Jeans,11,993,0.15,9284.55,7099.95,2184.6
+11341,2025-01-10,West,Divya Nair,Electronics,Smartwatch,11,4829,0.1,47807.1,34527.35,13279.75
+11342,2024-05-31,South,Sneha Iyer,Clothing,T-Shirt,1,1113,0.1,1001.7,723.45,278.25
+11343,2025-02-23,East,Rohit Verma,Furniture,Office Chair,9,5357,0.1,43391.7,31338.45,12053.25
+11344,2025-12-14,West,Aman Gupta,Electronics,Tablet,2,6735,0,13470,8755.5,4714.5
+11345,2024-11-21,North,Priya Sharma,Electronics,Smartphone,11,25345,0,278795,181216.75,97578.25
+11346,2024-11-11,East,Aman Gupta,Furniture,Desk,7,7332,0.1,46191.6,33360.6,12831.0
+11347,2024-11-19,South,Rohit Verma,Groceries,Cooking Oil,4,794,0.05,3017.2,2064.4,952.8
+11348,2024-09-27,East,Karan Mehta,Electronics,Smartwatch,6,23662,0.2,113577.6,92281.8,21295.8
+11349,2025-10-08,West,Priya Sharma,Furniture,Office Chair,9,8402,0,75618,49151.7,26466.3
+11350,2025-10-23,East,Divya Nair,Clothing,Jeans,9,671,0.2,4831.2,3925.35,905.85
+11351,2024-08-03,West,Rohit Verma,Clothing,Jeans,1,2996,0,2996,1947.4,1048.6
+11352,2025-05-01,East,Rohit Verma,Furniture,Sofa,10,23071,0,230710,149961.5,80748.5
+11353,2025-12-19,North,Priya Sharma,Electronics,Laptop,7,31962,0,223734,145427.1,78306.9
+11354,2024-07-10,South,Sneha Iyer,Clothing,Jacket,9,2098,0.05,17937.9,12273.3,5664.6
+11355,2025-08-30,West,Priya Sharma,Groceries,Coffee Beans,5,574,0.15,2439.5,1865.5,574.0
+11356,2025-02-14,South,Karan Mehta,Clothing,T-Shirt,2,3470,0.1,6246.0,4511.0,1735.0
+11357,2025-02-14,South,Rohit Verma,Electronics,Smartphone,10,35146,0,351460,228449.0,123011.0
+11358,2024-05-13,North,Rohit Verma,Clothing,T-Shirt,3,1921,0.05,5474.85,3745.95,1728.9
+11359,2024-01-01,South,Rohit Verma,Furniture,Desk,5,7548,0.05,35853.0,24531.0,11322.0
+11360,2024-04-02,East,Aman Gupta,Furniture,Desk,8,12795,0.1,92124.0,66534.0,25590.0
+11361,2025-12-04,West,Divya Nair,Groceries,Cooking Oil,7,861,0,6027,3917.55,2109.45
+11362,2025-01-31,South,Sneha Iyer,Furniture,Bookshelf,6,23610,0.1,127494.0,92079.0,35415.0
+11363,2025-02-07,West,Divya Nair,Electronics,Laptop,12,39232,0,470784,306009.6,164774.4
+11364,2024-08-28,East,Karan Mehta,Clothing,Jacket,1,3378,0,3378,2195.7,1182.3
+11365,2025-10-23,West,Priya Sharma,Furniture,Desk,1,11393,0,11393,7405.45,3987.55
+11366,2025-01-28,South,Rohit Verma,Furniture,Sofa,5,23627,0,118135,76787.75,41347.25
+11367,2025-03-07,West,Divya Nair,Furniture,Desk,9,16734,0.15,128015.1,97893.9,30121.2
+11368,2024-04-13,South,Rohit Verma,Groceries,Rice 5kg,3,782,0.05,2228.7,1524.9,703.8
+11369,2024-01-12,West,Aman Gupta,Groceries,Coffee Beans,5,729,0,3645,2369.25,1275.75
+11370,2025-09-10,East,Sneha Iyer,Groceries,Tea Box,12,194,0.2,1862.4,1513.2,349.2
+11371,2024-07-02,West,Divya Nair,Groceries,Tea Box,2,804,0.1,1447.2,1045.2,402.0
+11372,2024-09-21,West,Sneha Iyer,Furniture,Bed Frame,1,10731,0.2,8584.8,6975.15,1609.65
+11373,2025-05-16,North,Karan Mehta,Groceries,Snack Pack,11,425,0.15,3973.75,3038.75,935.0
+11374,2024-10-30,East,Priya Sharma,Electronics,Tablet,5,24188,0,120940,78611.0,42329.0
+11375,2024-10-31,North,Rohit Verma,Electronics,Tablet,12,3199,0,38388,24952.2,13435.8
+11376,2024-06-28,North,Priya Sharma,Electronics,Tablet,12,10279,0,123348,80176.2,43171.8
+11377,2024-12-19,South,Divya Nair,Groceries,Tea Box,9,158,0,1422,924.3,497.7
+11378,2025-01-16,North,Sneha Iyer,Electronics,Smartphone,9,5961,0,53649,34871.85,18777.15
+11379,2025-03-08,South,Divya Nair,Groceries,Rice 5kg,5,199,0.2,796.0,646.75,149.25
+11380,2024-07-15,South,Divya Nair,Clothing,Jacket,1,2237,0.2,1789.6,1454.05,335.55
+11381,2025-03-23,East,Karan Mehta,Clothing,Jeans,11,1932,0.15,18064.2,13813.8,4250.4
+11382,2024-10-18,West,Priya Sharma,Clothing,T-Shirt,1,831,0,831,540.15,290.85
+11383,2025-04-18,South,Priya Sharma,Clothing,T-Shirt,1,561,0,561,364.65,196.35
+11384,2025-12-30,West,Divya Nair,Groceries,Tea Box,10,567,0.1,5103.0,3685.5,1417.5
+11385,2024-01-13,East,Rohit Verma,Clothing,Jacket,8,3341,0,26728,17373.2,9354.8
+11386,2025-06-29,East,Sneha Iyer,Furniture,Sofa,1,20220,0.05,19209.0,13143.0,6066.0
+11387,2025-07-28,South,Divya Nair,Clothing,T-Shirt,9,1495,0,13455,8745.75,4709.25
+11388,2025-04-07,South,Karan Mehta,Groceries,Rice 5kg,10,658,0.05,6251.0,4277.0,1974.0
+11389,2025-03-01,West,Priya Sharma,Electronics,Laptop,7,36031,0.2,201773.6,163941.05,37832.55
+11390,2024-05-06,South,Priya Sharma,Electronics,Smartwatch,2,38204,0.2,61126.4,49665.2,11461.2
+11391,2025-02-14,South,Sneha Iyer,Groceries,Snack Pack,10,451,0.15,3833.5,2931.5,902.0
+11392,2024-04-18,West,Priya Sharma,Clothing,Cap,7,1472,0,10304,6697.6,3606.4
+11393,2024-06-30,North,Karan Mehta,Groceries,Snack Pack,6,779,0,4674,3038.1,1635.9
+11394,2025-01-27,West,Priya Sharma,Groceries,Coffee Beans,11,221,0.1,2187.9,1580.15,607.75
+11395,2025-09-26,West,Aman Gupta,Electronics,Tablet,6,40764,0.15,207896.4,158979.6,48916.8
+11396,2025-04-28,North,Divya Nair,Electronics,Laptop,10,43668,0.2,349344.0,283842.0,65502.0
+11397,2024-07-16,East,Divya Nair,Furniture,Sofa,4,16972,0,67888,44127.2,23760.8
+11398,2024-05-15,North,Priya Sharma,Clothing,T-Shirt,10,1303,0.1,11727.0,8469.5,3257.5
+11399,2025-03-30,West,Karan Mehta,Furniture,Desk,11,21292,0,234212,152237.8,81974.2
+11400,2025-04-18,North,Divya Nair,Electronics,Headphones,11,27430,0,301730,196124.5,105605.5
+11401,2025-03-03,North,Divya Nair,Clothing,Cap,10,3227,0.05,30656.5,20975.5,9681.0
+11402,2025-05-07,West,Divya Nair,Electronics,Laptop,1,24614,0.15,20921.9,15999.1,4922.8
+11403,2025-10-27,North,Aman Gupta,Groceries,Coffee Beans,3,890,0,2670,1735.5,934.5
+11404,2024-06-22,East,Priya Sharma,Clothing,Sneakers,4,1383,0,5532,3595.8,1936.2
+11405,2025-10-19,West,Priya Sharma,Electronics,Smartwatch,5,23242,0,116210,75536.5,40673.5
+11406,2025-04-06,East,Karan Mehta,Clothing,Cap,1,2437,0,2437,1584.05,852.95
+11407,2024-08-14,East,Divya Nair,Clothing,Cap,5,948,0.15,4029.0,3081.0,948.0
+11408,2024-11-08,East,Priya Sharma,Groceries,Coffee Beans,12,379,0.2,3638.4,2956.2,682.2
+11409,2025-01-28,North,Priya Sharma,Clothing,Jeans,10,2693,0,26930,17504.5,9425.5
+11410,2025-01-07,South,Rohit Verma,Groceries,Coffee Beans,11,401,0.1,3969.9,2867.15,1102.75
+11411,2025-01-18,South,Karan Mehta,Groceries,Coffee Beans,8,94,0.15,639.2,488.8,150.4
+11412,2024-03-07,East,Priya Sharma,Clothing,Jeans,4,2792,0.15,9492.8,7259.2,2233.6
+11413,2024-05-02,West,Sneha Iyer,Furniture,Bookshelf,10,1899,0.2,15192.0,12343.5,2848.5
+11414,2025-06-20,East,Divya Nair,Furniture,Desk,1,22025,0.1,19822.5,14316.25,5506.25
+11415,2024-03-09,North,Aman Gupta,Clothing,Cap,8,1315,0,10520,6838.0,3682.0
+11416,2024-07-06,West,Priya Sharma,Furniture,Desk,1,10208,0,10208,6635.2,3572.8
+11417,2024-07-13,East,Aman Gupta,Electronics,Smartphone,4,15715,0.1,56574.0,40859.0,15715.0
+11418,2025-05-03,North,Rohit Verma,Groceries,Rice 5kg,11,199,0.05,2079.55,1422.85,656.7
+11419,2024-03-26,North,Karan Mehta,Groceries,Cooking Oil,10,387,0.1,3483.0,2515.5,967.5
+11420,2024-01-10,West,Divya Nair,Groceries,Rice 5kg,4,853,0.05,3241.4,2217.8,1023.6
+11421,2024-01-01,East,Sneha Iyer,Clothing,Sneakers,11,2377,0.1,23532.3,16995.55,6536.75
+11422,2024-10-17,South,Rohit Verma,Clothing,Jacket,5,1564,0.05,7429.0,5083.0,2346.0
+11423,2024-04-24,North,Rohit Verma,Furniture,Sofa,9,17745,0,159705,103808.25,55896.75
+11424,2025-03-18,West,Rohit Verma,Clothing,T-Shirt,11,1092,0,12012,7807.8,4204.2
+11425,2024-08-25,East,Rohit Verma,Furniture,Bookshelf,9,4872,0.1,39463.2,28501.2,10962.0
+11426,2024-08-03,South,Priya Sharma,Furniture,Bookshelf,7,6675,0,46725,30371.25,16353.75
+11427,2024-11-29,West,Divya Nair,Groceries,Tea Box,5,390,0,1950,1267.5,682.5
+11428,2024-05-28,East,Divya Nair,Clothing,Jacket,6,2042,0.05,11639.4,7963.8,3675.6
+11429,2025-03-03,North,Sneha Iyer,Electronics,Smartwatch,6,43122,0,258732,168175.8,90556.2
+11430,2024-01-20,East,Rohit Verma,Furniture,Desk,6,12046,0.05,68662.2,46979.4,21682.8
+11431,2024-11-29,West,Rohit Verma,Furniture,Desk,2,9467,0.15,16093.9,12307.1,3786.8
+11432,2025-05-06,West,Divya Nair,Groceries,Rice 5kg,12,701,0.1,7570.8,5467.8,2103.0
+11433,2025-01-19,North,Divya Nair,Electronics,Headphones,6,18890,0,113340,73671.0,39669.0
+11434,2024-04-23,North,Rohit Verma,Groceries,Cooking Oil,12,683,0,8196,5327.4,2868.6
+11435,2025-08-10,North,Sneha Iyer,Furniture,Bed Frame,4,20267,0.15,68907.8,52694.2,16213.6
+11436,2024-09-23,South,Aman Gupta,Clothing,T-Shirt,12,3464,0.15,35332.8,27019.2,8313.6
+11437,2024-08-07,West,Priya Sharma,Furniture,Bookshelf,8,12412,0.15,84401.6,64542.4,19859.2
+11438,2024-09-22,North,Priya Sharma,Clothing,Cap,2,2050,0.2,3280.0,2665.0,615.0
+11439,2025-05-13,North,Karan Mehta,Electronics,Tablet,6,1861,0.1,10049.4,7257.9,2791.5
+11440,2024-11-30,East,Divya Nair,Groceries,Snack Pack,2,651,0.2,1041.6,846.3,195.3
+11441,2024-04-25,North,Karan Mehta,Furniture,Bed Frame,8,22804,0,182432,118580.8,63851.2
+11442,2025-12-01,West,Sneha Iyer,Groceries,Snack Pack,12,154,0,1848,1201.2,646.8
+11443,2025-10-25,West,Aman Gupta,Clothing,Sneakers,7,326,0.2,1825.6,1483.3,342.3
+11444,2025-02-03,South,Rohit Verma,Electronics,Headphones,7,10662,0.15,63438.9,48512.1,14926.8
+11445,2024-11-30,East,Divya Nair,Groceries,Cooking Oil,10,231,0,2310,1501.5,808.5
+11446,2024-11-11,North,Karan Mehta,Furniture,Office Chair,10,5672,0,56720,36868.0,19852.0
+11447,2024-12-01,South,Priya Sharma,Clothing,Jeans,5,1410,0,7050,4582.5,2467.5
+11448,2024-12-29,West,Aman Gupta,Electronics,Smartphone,7,2466,0,17262,11220.3,6041.7
+11449,2025-01-24,West,Sneha Iyer,Electronics,Smartwatch,4,14276,0,57104,37117.6,19986.4
+11450,2024-06-28,South,Aman Gupta,Electronics,Smartphone,8,40439,0.05,307336.4,210282.8,97053.6
+11451,2024-07-14,East,Sneha Iyer,Furniture,Office Chair,5,5169,0,25845,16799.25,9045.75
+11452,2025-01-24,North,Rohit Verma,Groceries,Coffee Beans,6,747,0,4482,2913.3,1568.7
+11453,2024-08-22,West,Aman Gupta,Electronics,Smartwatch,5,43225,0.2,172900.0,140481.25,32418.75
+11454,2024-09-11,North,Priya Sharma,Furniture,Bed Frame,9,6094,0.2,43876.8,35649.9,8226.9
+11455,2024-02-09,South,Divya Nair,Electronics,Tablet,11,20007,0.2,176061.6,143050.05,33011.55
+11456,2024-06-10,South,Karan Mehta,Groceries,Cooking Oil,3,192,0.2,460.8,374.4,86.4
+11457,2024-06-15,South,Rohit Verma,Electronics,Smartwatch,7,41780,0,292460,190099.0,102361.0
+11458,2024-01-30,North,Sneha Iyer,Electronics,Laptop,1,10259,0.05,9746.05,6668.35,3077.7
+11459,2025-09-04,North,Aman Gupta,Furniture,Desk,6,4518,0,27108,17620.2,9487.8
+11460,2025-05-02,West,Priya Sharma,Groceries,Coffee Beans,10,567,0.05,5386.5,3685.5,1701.0
+11461,2024-09-20,East,Karan Mehta,Furniture,Bookshelf,11,17156,0.2,150972.8,122665.4,28307.4
+11462,2025-08-07,South,Karan Mehta,Furniture,Desk,3,8890,0.15,22669.5,17335.5,5334.0
+11463,2024-04-07,North,Priya Sharma,Groceries,Snack Pack,4,755,0,3020,1963.0,1057.0
+11464,2024-12-02,East,Priya Sharma,Groceries,Tea Box,6,228,0.1,1231.2,889.2,342.0
+11465,2024-02-05,South,Priya Sharma,Groceries,Rice 5kg,1,893,0,893,580.45,312.55
+11466,2024-06-14,North,Karan Mehta,Groceries,Snack Pack,8,723,0.2,4627.2,3759.6,867.6
+11467,2025-08-14,South,Sneha Iyer,Groceries,Coffee Beans,10,200,0.15,1700.0,1300.0,400.0
+11468,2024-10-13,South,Rohit Verma,Clothing,Jacket,6,2169,0,13014,8459.1,4554.9
+11469,2025-11-15,East,Aman Gupta,Clothing,Cap,6,404,0,2424,1575.6,848.4
+11470,2024-04-06,North,Aman Gupta,Furniture,Sofa,9,5638,0.05,48204.9,32982.3,15222.6
+11471,2025-03-22,South,Sneha Iyer,Electronics,Tablet,9,13571,0.2,97711.2,79390.35,18320.85
+11472,2024-01-18,South,Karan Mehta,Furniture,Bookshelf,9,3039,0.1,24615.9,17778.15,6837.75
+11473,2024-08-23,South,Aman Gupta,Furniture,Bookshelf,11,22304,0,245344,159473.6,85870.4
+11474,2024-06-04,East,Aman Gupta,Groceries,Cooking Oil,7,511,0.05,3398.15,2325.05,1073.1
+11475,2025-04-24,East,Aman Gupta,Clothing,Jeans,2,2576,0,5152,3348.8,1803.2
+11476,2024-08-01,West,Priya Sharma,Electronics,Headphones,3,32318,0.05,92106.3,63020.1,29086.2
+11477,2024-06-12,South,Priya Sharma,Groceries,Coffee Beans,6,223,0.05,1271.1,869.7,401.4
+11478,2024-05-06,West,Priya Sharma,Furniture,Desk,11,12230,0,134530,87444.5,47085.5
+11479,2025-06-17,North,Divya Nair,Clothing,Cap,10,3005,0,30050,19532.5,10517.5
+11480,2024-05-07,North,Divya Nair,Groceries,Cooking Oil,6,341,0,2046,1329.9,716.1
+11481,2025-10-03,South,Divya Nair,Groceries,Coffee Beans,12,615,0,7380,4797.0,2583.0
+11482,2024-03-31,West,Divya Nair,Clothing,Jeans,7,2913,0.2,16312.8,13254.15,3058.65
+11483,2024-10-13,East,Sneha Iyer,Clothing,Jacket,11,640,0,7040,4576.0,2464.0
+11484,2025-12-31,West,Priya Sharma,Groceries,Cooking Oil,10,186,0.2,1488.0,1209.0,279.0
+11485,2025-12-26,West,Karan Mehta,Groceries,Tea Box,9,696,0,6264,4071.6,2192.4
+11486,2025-08-27,North,Aman Gupta,Electronics,Tablet,4,24438,0.1,87976.8,63538.8,24438.0
+11487,2025-03-07,East,Divya Nair,Groceries,Rice 5kg,8,118,0.05,896.8,613.6,283.2
+11488,2025-10-05,South,Karan Mehta,Groceries,Rice 5kg,3,181,0,543,352.95,190.05
+11489,2025-02-26,East,Rohit Verma,Electronics,Smartwatch,11,23347,0.05,243976.15,166931.05,77045.1
+11490,2024-02-18,East,Priya Sharma,Clothing,Sneakers,4,2955,0.15,10047.0,7683.0,2364.0
+11491,2025-02-14,West,Aman Gupta,Clothing,Jeans,6,2504,0.2,12019.2,9765.6,2253.6
+11492,2024-08-21,North,Divya Nair,Clothing,Jacket,2,1581,0.05,3003.9,2055.3,948.6
+11493,2025-10-16,South,Rohit Verma,Furniture,Sofa,12,12988,0,155856,101306.4,54549.6
+11494,2024-06-12,North,Aman Gupta,Furniture,Bookshelf,4,11675,0.15,39695.0,30355.0,9340.0
+11495,2025-07-27,South,Sneha Iyer,Clothing,Cap,10,682,0.15,5797.0,4433.0,1364.0
+11496,2025-09-04,South,Divya Nair,Groceries,Snack Pack,6,216,0.05,1231.2,842.4,388.8
+11497,2024-04-16,North,Rohit Verma,Clothing,Cap,4,1307,0,5228,3398.2,1829.8
+11498,2025-11-14,West,Priya Sharma,Clothing,T-Shirt,12,1225,0.15,12495.0,9555.0,2940.0
+11499,2024-08-09,East,Priya Sharma,Furniture,Office Chair,1,17335,0.1,15601.5,11267.75,4333.75
+11500,2025-07-18,South,Karan Mehta,Furniture,Sofa,10,22053,0.15,187450.5,143344.5,44106.0
+11501,2024-09-24,West,Rohit Verma,Clothing,Jacket,6,2513,0,15078,9800.7,5277.3
+11502,2025-12-10,South,Karan Mehta,Furniture,Bookshelf,10,4666,0.05,44327.0,30329.0,13998.0
+11503,2025-07-02,South,Divya Nair,Clothing,T-Shirt,6,1217,0,7302,4746.3,2555.7
+11504,2025-08-11,West,Sneha Iyer,Electronics,Smartwatch,10,29385,0.1,264465.0,191002.5,73462.5
+11505,2025-04-04,West,Divya Nair,Electronics,Laptop,3,4979,0.15,12696.45,9709.05,2987.4
+11506,2024-10-09,West,Sneha Iyer,Clothing,T-Shirt,12,1181,0.05,13463.4,9211.8,4251.6
+11507,2024-11-13,South,Karan Mehta,Clothing,Jacket,9,3438,0.15,26300.7,20112.3,6188.4
+11508,2025-08-23,North,Divya Nair,Clothing,T-Shirt,6,3472,0.1,18748.8,13540.8,5208.0
+11509,2024-03-06,South,Priya Sharma,Groceries,Cooking Oil,10,744,0.05,7068.0,4836.0,2232.0
+11510,2024-05-02,North,Sneha Iyer,Clothing,T-Shirt,10,1861,0.05,17679.5,12096.5,5583.0
+11511,2024-05-21,North,Rohit Verma,Clothing,Jeans,6,2062,0.05,11753.4,8041.8,3711.6
+11512,2024-04-02,West,Priya Sharma,Furniture,Bookshelf,4,22708,0,90832,59040.8,31791.2
+11513,2025-04-07,East,Aman Gupta,Electronics,Tablet,10,4791,0,47910,31141.5,16768.5
+11514,2024-04-07,North,Aman Gupta,Furniture,Office Chair,6,11535,0.1,62289.0,44986.5,17302.5
+11515,2025-07-30,South,Priya Sharma,Clothing,T-Shirt,11,1044,0,11484,7464.6,4019.4
+11516,2024-12-19,East,Karan Mehta,Electronics,Smartphone,3,29681,0.1,80138.7,57877.95,22260.75
+11517,2024-06-01,North,Karan Mehta,Groceries,Rice 5kg,2,437,0.15,742.9,568.1,174.8
+11518,2024-07-03,West,Priya Sharma,Furniture,Office Chair,10,21593,0.15,183540.5,140354.5,43186.0
+11519,2025-07-15,North,Divya Nair,Groceries,Coffee Beans,9,454,0,4086,2655.9,1430.1
+11520,2024-09-02,West,Aman Gupta,Groceries,Cooking Oil,6,804,0.2,3859.2,3135.6,723.6
+11521,2025-08-28,North,Divya Nair,Electronics,Tablet,11,21807,0.15,203895.45,155920.05,47975.4
+11522,2025-06-28,South,Rohit Verma,Groceries,Tea Box,6,282,0,1692,1099.8,592.2
+11523,2025-10-03,West,Sneha Iyer,Groceries,Coffee Beans,2,186,0,372,241.8,130.2
+11524,2025-07-28,West,Rohit Verma,Groceries,Tea Box,8,136,0.1,979.2,707.2,272.0
+11525,2024-02-12,East,Karan Mehta,Furniture,Office Chair,12,19286,0,231432,150430.8,81001.2
+11526,2024-02-19,East,Sneha Iyer,Electronics,Headphones,4,23853,0.2,76329.6,62017.8,14311.8
+11527,2025-03-20,East,Divya Nair,Furniture,Bed Frame,12,8528,0,102336,66518.4,35817.6
+11528,2024-08-14,South,Sneha Iyer,Clothing,T-Shirt,4,2810,0,11240,7306.0,3934.0
+11529,2025-01-25,East,Aman Gupta,Furniture,Office Chair,4,12338,0.2,39481.6,32078.8,7402.8
+11530,2024-08-21,North,Priya Sharma,Clothing,Sneakers,3,2846,0,8538,5549.7,2988.3
+11531,2025-03-08,East,Sneha Iyer,Clothing,Jeans,12,1994,0,23928,15553.2,8374.8
+11532,2024-07-13,North,Divya Nair,Groceries,Snack Pack,12,865,0.05,9861.0,6747.0,3114.0
+11533,2024-05-11,North,Aman Gupta,Furniture,Office Chair,3,3679,0,11037,7174.05,3862.95
+11534,2024-06-20,East,Karan Mehta,Clothing,Sneakers,5,1371,0.2,5484.0,4455.75,1028.25
+11535,2024-05-02,North,Karan Mehta,Groceries,Cooking Oil,8,116,0.05,881.6,603.2,278.4
+11536,2025-05-05,South,Aman Gupta,Electronics,Headphones,7,12889,0.2,72178.4,58644.95,13533.45
+11537,2024-03-10,East,Sneha Iyer,Furniture,Sofa,12,15984,0,191808,124675.2,67132.8
+11538,2025-11-09,East,Aman Gupta,Furniture,Desk,10,6504,0,65040,42276.0,22764.0
+11539,2024-12-24,North,Sneha Iyer,Groceries,Cooking Oil,7,145,0,1015,659.75,355.25
+11540,2024-07-07,West,Aman Gupta,Furniture,Bookshelf,8,9553,0,76424,49675.6,26748.4
+11541,2025-07-24,East,Aman Gupta,Furniture,Desk,2,14932,0,29864,19411.6,10452.4
+11542,2025-09-25,East,Aman Gupta,Furniture,Bookshelf,3,23923,0.05,68180.55,46649.85,21530.7
+11543,2024-01-04,North,Priya Sharma,Electronics,Smartwatch,11,3106,0,34166,22207.9,11958.1
+11544,2025-10-26,West,Rohit Verma,Groceries,Tea Box,11,846,0,9306,6048.9,3257.1
+11545,2025-11-30,East,Rohit Verma,Groceries,Tea Box,11,545,0.1,5395.5,3896.75,1498.75
+11546,2025-01-03,East,Divya Nair,Furniture,Desk,12,14228,0,170736,110978.4,59757.6
+11547,2024-01-22,South,Aman Gupta,Groceries,Snack Pack,8,312,0.05,2371.2,1622.4,748.8
+11548,2024-05-08,West,Sneha Iyer,Clothing,Jeans,7,2118,0.05,14084.7,9636.9,4447.8
+11549,2025-01-07,West,Priya Sharma,Clothing,Jacket,12,1307,0.15,13331.4,10194.6,3136.8
+11550,2024-07-14,East,Sneha Iyer,Furniture,Bed Frame,9,13781,0,124029,80618.85,43410.15
+11551,2025-02-06,North,Karan Mehta,Furniture,Sofa,11,11340,0.05,118503.0,81081.0,37422.0
+11552,2024-02-22,East,Karan Mehta,Furniture,Desk,3,14092,0,42276,27479.4,14796.6
+11553,2025-03-29,West,Karan Mehta,Electronics,Smartphone,11,12094,0.1,119730.6,86472.1,33258.5
+11554,2024-06-08,South,Priya Sharma,Groceries,Tea Box,7,836,0,5852,3803.8,2048.2
+11555,2025-05-13,North,Divya Nair,Clothing,Cap,2,387,0.2,619.2,503.1,116.1
+11556,2024-02-24,East,Rohit Verma,Clothing,T-Shirt,4,1559,0,6236,4053.4,2182.6
+11557,2025-09-30,West,Sneha Iyer,Clothing,Cap,6,1542,0.2,7401.6,6013.8,1387.8
+11558,2025-07-29,South,Sneha Iyer,Furniture,Desk,2,21760,0.1,39168.0,28288.0,10880.0
+11559,2025-07-19,South,Aman Gupta,Groceries,Snack Pack,11,853,0,9383,6098.95,3284.05
+11560,2024-05-18,West,Sneha Iyer,Groceries,Coffee Beans,3,451,0.05,1285.35,879.45,405.9
+11561,2025-08-21,North,Sneha Iyer,Furniture,Sofa,11,12766,0,140426,91276.9,49149.1
+11562,2024-03-11,East,Divya Nair,Furniture,Desk,7,5136,0.15,30559.2,23368.8,7190.4
+11563,2024-11-24,East,Karan Mehta,Clothing,T-Shirt,8,2717,0,21736,14128.4,7607.6
+11564,2025-01-08,East,Karan Mehta,Clothing,Jeans,1,983,0.15,835.55,638.95,196.6
+11565,2024-09-01,West,Sneha Iyer,Clothing,Jacket,6,3371,0.15,17192.1,13146.9,4045.2
+11566,2025-04-14,North,Priya Sharma,Electronics,Laptop,10,1499,0.05,14240.5,9743.5,4497.0
+11567,2024-07-23,West,Aman Gupta,Groceries,Coffee Beans,12,464,0,5568,3619.2,1948.8
+11568,2025-01-10,East,Priya Sharma,Groceries,Coffee Beans,6,580,0,3480,2262.0,1218.0
+11569,2024-09-30,North,Divya Nair,Electronics,Smartwatch,6,34144,0.2,163891.2,133161.6,30729.6
+11570,2024-04-19,South,Rohit Verma,Furniture,Office Chair,2,20240,0,40480,26312.0,14168.0
+11571,2024-03-18,East,Karan Mehta,Electronics,Headphones,2,11039,0.15,18766.3,14350.7,4415.6
+11572,2024-12-04,North,Aman Gupta,Electronics,Tablet,12,9890,0,118680,77142.0,41538.0
+11573,2024-04-03,West,Divya Nair,Electronics,Headphones,4,14576,0.05,55388.8,37897.6,17491.2
+11574,2024-11-24,South,Divya Nair,Furniture,Sofa,8,24643,0,197144,128143.6,69000.4
+11575,2025-11-23,South,Karan Mehta,Electronics,Smartwatch,1,6013,0,6013,3908.45,2104.55
+11576,2025-07-09,North,Priya Sharma,Furniture,Office Chair,3,8961,0.15,22850.55,17473.95,5376.6
+11577,2025-08-29,West,Karan Mehta,Clothing,Cap,11,2047,0.2,18013.6,14636.05,3377.55
+11578,2024-12-19,North,Divya Nair,Furniture,Bed Frame,11,10722,0,117942,76662.3,41279.7
+11579,2024-03-04,East,Divya Nair,Electronics,Smartwatch,1,41422,0.2,33137.6,26924.3,6213.3
+11580,2025-04-01,East,Karan Mehta,Electronics,Headphones,6,40482,0,242892,157879.8,85012.2
+11581,2024-11-22,West,Rohit Verma,Groceries,Snack Pack,8,639,0.15,4345.2,3322.8,1022.4
+11582,2024-07-13,South,Aman Gupta,Furniture,Bed Frame,12,14926,0,179112,116422.8,62689.2
+11583,2025-02-16,West,Priya Sharma,Groceries,Coffee Beans,3,222,0.2,532.8,432.9,99.9
+11584,2024-11-20,West,Rohit Verma,Groceries,Cooking Oil,1,234,0.1,210.6,152.1,58.5
+11585,2024-07-07,North,Sneha Iyer,Furniture,Office Chair,8,10376,0,83008,53955.2,29052.8
+11586,2025-05-24,East,Karan Mehta,Groceries,Cooking Oil,5,701,0.15,2979.25,2278.25,701.0
+11587,2025-05-26,South,Sneha Iyer,Groceries,Coffee Beans,11,148,0,1628,1058.2,569.8
+11588,2025-12-23,East,Priya Sharma,Groceries,Tea Box,4,506,0.05,1922.8,1315.6,607.2
+11589,2024-01-14,East,Divya Nair,Clothing,Jeans,5,2805,0.1,12622.5,9116.25,3506.25
+11590,2024-05-12,East,Divya Nair,Clothing,Jacket,3,2239,0,6717,4366.05,2350.95
+11591,2025-04-02,South,Priya Sharma,Clothing,Sneakers,6,2896,0.2,13900.8,11294.4,2606.4
+11592,2024-10-14,East,Divya Nair,Clothing,Cap,4,2891,0,11564,7516.6,4047.4
+11593,2025-12-26,West,Karan Mehta,Furniture,Desk,8,11771,0.05,89459.6,61209.2,28250.4
+11594,2024-05-31,West,Sneha Iyer,Clothing,T-Shirt,10,2141,0.2,17128.0,13916.5,3211.5
+11595,2024-07-16,East,Aman Gupta,Clothing,Jeans,8,2893,0,23144,15043.6,8100.4
+11596,2024-12-30,South,Rohit Verma,Groceries,Tea Box,6,629,0,3774,2453.1,1320.9
+11597,2025-10-23,North,Rohit Verma,Furniture,Bed Frame,12,7887,0.1,85179.6,61518.6,23661.0
+11598,2024-10-16,West,Divya Nair,Furniture,Sofa,1,10052,0,10052,6533.8,3518.2
+11599,2024-01-26,North,Rohit Verma,Electronics,Smartwatch,8,10474,0.1,75412.8,54464.8,20948.0
+11600,2024-06-09,North,Rohit Verma,Groceries,Snack Pack,8,701,0.05,5327.6,3645.2,1682.4
+11601,2024-10-18,South,Rohit Verma,Furniture,Bed Frame,1,3217,0.05,3056.15,2091.05,965.1
+11602,2025-01-12,West,Karan Mehta,Furniture,Bookshelf,1,15729,0.05,14942.55,10223.85,4718.7
+11603,2024-07-01,North,Divya Nair,Clothing,Cap,5,3398,0,16990,11043.5,5946.5
+11604,2025-06-07,West,Aman Gupta,Electronics,Smartphone,2,9969,0,19938,12959.7,6978.3
+11605,2025-12-31,East,Rohit Verma,Furniture,Office Chair,6,15021,0,90126,58581.9,31544.1
+11606,2025-05-19,North,Karan Mehta,Groceries,Tea Box,7,238,0.1,1499.4,1082.9,416.5
+11607,2024-04-01,South,Aman Gupta,Furniture,Sofa,5,9340,0.15,39695.0,30355.0,9340.0
+11608,2025-07-25,South,Sneha Iyer,Electronics,Headphones,1,3564,0,3564,2316.6,1247.4
+11609,2024-05-20,West,Divya Nair,Clothing,Jacket,11,2389,0,26279,17081.35,9197.65
+11610,2025-05-19,North,Aman Gupta,Electronics,Smartwatch,4,39444,0.1,141998.4,102554.4,39444.0
+11611,2025-05-18,North,Karan Mehta,Electronics,Laptop,6,34167,0,205002,133251.3,71750.7
+11612,2025-07-03,East,Rohit Verma,Electronics,Tablet,9,25330,0.2,182376.0,148180.5,34195.5
+11613,2024-07-25,South,Rohit Verma,Clothing,Jacket,5,2964,0.05,14079.0,9633.0,4446.0
+11614,2024-01-30,West,Priya Sharma,Groceries,Tea Box,3,189,0.15,481.95,368.55,113.4
+11615,2024-07-29,East,Divya Nair,Furniture,Bed Frame,11,20939,0.05,218812.55,149713.85,69098.7
+11616,2024-02-25,East,Priya Sharma,Furniture,Bed Frame,9,11654,0.2,83908.8,68175.9,15732.9
+11617,2024-07-04,West,Divya Nair,Clothing,Jeans,7,1900,0.2,10640.0,8645.0,1995.0
+11618,2024-06-18,East,Divya Nair,Groceries,Coffee Beans,4,80,0.2,256.0,208.0,48.0
+11619,2024-02-01,East,Aman Gupta,Electronics,Headphones,5,29967,0,149835,97392.75,52442.25
+11620,2024-04-09,South,Divya Nair,Electronics,Laptop,4,28532,0.05,108421.6,74183.2,34238.4
+11621,2025-10-31,North,Aman Gupta,Electronics,Laptop,5,10095,0,50475,32808.75,17666.25
+11622,2024-05-03,South,Aman Gupta,Electronics,Smartwatch,2,6442,0.15,10951.4,8374.6,2576.8
+11623,2025-07-24,North,Divya Nair,Clothing,Jacket,10,3295,0,32950,21417.5,11532.5
+11624,2024-08-08,West,Aman Gupta,Electronics,Smartwatch,1,33399,0,33399,21709.35,11689.65
+11625,2024-01-14,East,Divya Nair,Electronics,Headphones,5,32202,0.15,136858.5,104656.5,32202.0
+11626,2024-10-05,West,Aman Gupta,Furniture,Desk,11,19955,0.15,186579.25,142678.25,43901.0
+11627,2025-05-15,East,Rohit Verma,Furniture,Office Chair,2,13535,0.1,24363.0,17595.5,6767.5
+11628,2024-06-16,South,Rohit Verma,Clothing,Jacket,12,1967,0.1,21243.6,15342.6,5901.0
+11629,2025-02-15,East,Rohit Verma,Clothing,Sneakers,3,3067,0.05,8740.95,5980.65,2760.3
+11630,2025-01-03,East,Priya Sharma,Groceries,Rice 5kg,6,541,0.2,2596.8,2109.9,486.9
+11631,2025-07-06,East,Karan Mehta,Furniture,Office Chair,11,21121,0.15,197481.35,151015.15,46466.2
+11632,2024-06-12,West,Aman Gupta,Furniture,Desk,7,17929,0.1,112952.7,81576.95,31375.75
+11633,2024-04-16,South,Divya Nair,Electronics,Laptop,4,22747,0.15,77339.8,59142.2,18197.6
+11634,2025-01-17,West,Priya Sharma,Groceries,Tea Box,10,849,0,8490,5518.5,2971.5
+11635,2024-08-19,South,Divya Nair,Groceries,Cooking Oil,1,227,0,227,147.55,79.45
+11636,2025-12-12,West,Rohit Verma,Clothing,Jeans,4,695,0,2780,1807.0,973.0
+11637,2024-01-17,North,Priya Sharma,Electronics,Laptop,3,5475,0,16425,10676.25,5748.75
+11638,2025-03-08,North,Divya Nair,Clothing,Sneakers,10,1888,0,18880,12272.0,6608.0
+11639,2024-11-07,West,Divya Nair,Groceries,Tea Box,10,583,0,5830,3789.5,2040.5
+11640,2025-05-26,North,Rohit Verma,Clothing,Jacket,12,3383,0.2,32476.8,26387.4,6089.4
+11641,2024-04-10,East,Divya Nair,Groceries,Tea Box,8,579,0.2,3705.6,3010.8,694.8
+11642,2024-03-29,North,Aman Gupta,Groceries,Snack Pack,4,468,0.15,1591.2,1216.8,374.4
+11643,2024-12-11,West,Aman Gupta,Furniture,Bed Frame,6,19608,0.2,94118.4,76471.2,17647.2
+11644,2025-04-07,West,Aman Gupta,Furniture,Bed Frame,1,20945,0,20945,13614.25,7330.75
+11645,2025-06-02,South,Sneha Iyer,Groceries,Rice 5kg,5,749,0.15,3183.25,2434.25,749.0
+11646,2024-02-19,North,Divya Nair,Clothing,Cap,9,2150,0.2,15480.0,12577.5,2902.5
+11647,2024-06-15,East,Sneha Iyer,Electronics,Laptop,2,10944,0.05,20793.6,14227.2,6566.4
+11648,2024-09-12,South,Sneha Iyer,Electronics,Smartwatch,1,20610,0.2,16488.0,13396.5,3091.5
+11649,2025-11-30,West,Divya Nair,Groceries,Cooking Oil,2,215,0.15,365.5,279.5,86.0
+11650,2025-09-11,West,Rohit Verma,Electronics,Smartwatch,12,28978,0.15,295575.6,226028.4,69547.2
+11651,2025-01-12,West,Aman Gupta,Electronics,Smartwatch,5,29392,0,146960,95524.0,51436.0
+11652,2024-03-07,East,Sneha Iyer,Electronics,Laptop,7,34034,0,238238,154854.7,83383.3
+11653,2024-06-14,South,Divya Nair,Electronics,Tablet,4,30035,0.1,108126.0,78091.0,30035.0
+11654,2024-09-26,South,Karan Mehta,Groceries,Rice 5kg,7,317,0,2219,1442.35,776.65
+11655,2024-05-30,West,Aman Gupta,Clothing,Jeans,6,349,0.1,1884.6,1361.1,523.5
+11656,2025-11-12,North,Rohit Verma,Clothing,Cap,3,2267,0,6801,4420.65,2380.35
+11657,2024-07-12,West,Priya Sharma,Groceries,Coffee Beans,2,728,0.15,1237.6,946.4,291.2
+11658,2025-07-08,South,Karan Mehta,Electronics,Smartphone,3,5256,0.1,14191.2,10249.2,3942.0
+11659,2024-06-17,East,Priya Sharma,Furniture,Sofa,5,3455,0,17275,11228.75,6046.25
+11660,2024-11-24,South,Divya Nair,Groceries,Rice 5kg,12,700,0.2,6720.0,5460.0,1260.0
+11661,2024-08-18,West,Divya Nair,Furniture,Sofa,11,9408,0,103488,67267.2,36220.8
+11662,2025-05-24,North,Sneha Iyer,Electronics,Smartwatch,2,37610,0,75220,48893.0,26327.0
+11663,2025-10-18,East,Sneha Iyer,Electronics,Laptop,5,31241,0.2,124964.0,101533.25,23430.75
+11664,2025-07-02,West,Karan Mehta,Clothing,Jacket,8,2714,0.1,19540.8,14112.8,5428.0
+11665,2025-11-29,East,Aman Gupta,Furniture,Sofa,12,12720,0.1,137376.0,99216.0,38160.0
+11666,2025-10-08,East,Rohit Verma,Electronics,Laptop,5,39756,0,198780,129207.0,69573.0
+11667,2024-09-02,East,Priya Sharma,Furniture,Bookshelf,6,23654,0,141924,92250.6,49673.4
+11668,2025-09-04,South,Divya Nair,Groceries,Cooking Oil,5,450,0.15,1912.5,1462.5,450.0
+11669,2025-07-09,West,Karan Mehta,Clothing,Jeans,9,3267,0,29403,19111.95,10291.05
+11670,2025-10-15,East,Priya Sharma,Furniture,Desk,11,13787,0.05,144074.15,98577.05,45497.1
+11671,2024-10-04,East,Priya Sharma,Groceries,Tea Box,5,207,0.05,983.25,672.75,310.5
+11672,2025-07-17,North,Priya Sharma,Groceries,Rice 5kg,5,677,0.2,2708.0,2200.25,507.75
+11673,2024-10-10,East,Aman Gupta,Groceries,Cooking Oil,7,190,0.05,1263.5,864.5,399.0
+11674,2025-03-23,North,Priya Sharma,Groceries,Snack Pack,3,900,0,2700,1755.0,945.0
+11675,2024-02-12,North,Karan Mehta,Electronics,Laptop,9,18390,0.15,140683.5,107581.5,33102.0
+11676,2025-03-09,North,Aman Gupta,Furniture,Office Chair,2,21959,0,43918,28546.7,15371.3
+11677,2025-03-16,South,Karan Mehta,Furniture,Desk,10,10240,0.2,81920.0,66560.0,15360.0
+11678,2024-08-30,East,Priya Sharma,Furniture,Office Chair,3,8156,0,24468,15904.2,8563.8
+11679,2024-06-13,East,Sneha Iyer,Electronics,Tablet,2,7070,0,14140,9191.0,4949.0
+11680,2025-04-15,South,Rohit Verma,Furniture,Desk,2,9324,0.05,17715.6,12121.2,5594.4
+11681,2025-08-16,South,Priya Sharma,Groceries,Coffee Beans,2,534,0.05,1014.6,694.2,320.4
+11682,2024-06-02,West,Aman Gupta,Groceries,Tea Box,9,583,0.05,4984.65,3410.55,1574.1
+11683,2025-06-20,North,Sneha Iyer,Clothing,Jacket,9,2111,0,18999,12349.35,6649.65
+11684,2025-01-16,West,Priya Sharma,Furniture,Office Chair,7,8641,0.05,57462.65,39316.55,18146.1
+11685,2024-10-07,South,Sneha Iyer,Furniture,Bookshelf,10,2295,0,22950,14917.5,8032.5
+11686,2025-10-22,North,Sneha Iyer,Electronics,Smartwatch,10,23421,0.05,222499.5,152236.5,70263.0
+11687,2025-03-22,North,Sneha Iyer,Groceries,Coffee Beans,5,455,0,2275,1478.75,796.25
+11688,2025-05-05,South,Karan Mehta,Furniture,Desk,11,21131,0.2,185952.8,151086.65,34866.15
+11689,2024-02-07,North,Priya Sharma,Groceries,Snack Pack,2,792,0.1,1425.6,1029.6,396.0
+11690,2024-02-21,East,Sneha Iyer,Clothing,T-Shirt,3,2085,0.2,5004.0,4065.75,938.25
+11691,2024-07-09,East,Priya Sharma,Furniture,Sofa,9,9096,0,81864,53211.6,28652.4
+11692,2025-08-09,West,Sneha Iyer,Furniture,Bookshelf,3,2063,0.15,5260.65,4022.85,1237.8
+11693,2024-03-19,East,Priya Sharma,Electronics,Headphones,9,8935,0,80415,52269.75,28145.25
+11694,2024-07-02,South,Priya Sharma,Furniture,Bed Frame,1,7129,0.1,6416.1,4633.85,1782.25
+11695,2024-01-22,South,Priya Sharma,Electronics,Smartwatch,1,31540,0.2,25232.0,20501.0,4731.0
+11696,2025-09-15,East,Sneha Iyer,Clothing,Cap,4,3209,0.15,10910.6,8343.4,2567.2
+11697,2024-09-11,North,Aman Gupta,Furniture,Bed Frame,7,1518,0.1,9563.4,6906.9,2656.5
+11698,2025-05-16,West,Karan Mehta,Groceries,Tea Box,8,885,0.1,6372.0,4602.0,1770.0
+11699,2025-08-14,West,Priya Sharma,Groceries,Snack Pack,9,291,0,2619,1702.35,916.65
+11700,2025-09-06,North,Karan Mehta,Clothing,Jacket,7,1526,0,10682,6943.3,3738.7
+11701,2024-11-18,North,Priya Sharma,Groceries,Cooking Oil,7,684,0.2,3830.4,3112.2,718.2
+11702,2024-05-23,South,Priya Sharma,Clothing,Sneakers,1,1335,0.05,1268.25,867.75,400.5
+11703,2025-04-22,South,Sneha Iyer,Groceries,Snack Pack,3,229,0.15,583.95,446.55,137.4
+11704,2024-04-13,North,Rohit Verma,Clothing,Jacket,8,2075,0.1,14940.0,10790.0,4150.0
+11705,2024-10-28,West,Aman Gupta,Clothing,Cap,8,1657,0,13256,8616.4,4639.6
+11706,2025-06-02,North,Priya Sharma,Furniture,Office Chair,12,10334,0.1,111607.2,80605.2,31002.0
+11707,2024-08-11,West,Sneha Iyer,Clothing,T-Shirt,6,1721,0,10326,6711.9,3614.1
+11708,2024-10-18,North,Sneha Iyer,Clothing,T-Shirt,8,448,0.2,2867.2,2329.6,537.6
+11709,2025-07-15,West,Rohit Verma,Electronics,Smartphone,11,29626,0,325886,211825.9,114060.1
+11710,2024-07-20,West,Rohit Verma,Electronics,Tablet,7,15233,0,106631,69310.15,37320.85
+11711,2024-05-16,South,Sneha Iyer,Furniture,Sofa,3,19425,0,58275,37878.75,20396.25
+11712,2024-01-01,North,Rohit Verma,Electronics,Smartphone,12,32431,0,389172,252961.8,136210.2
+11713,2025-11-19,North,Divya Nair,Groceries,Rice 5kg,8,461,0.2,2950.4,2397.2,553.2
+11714,2025-04-25,East,Divya Nair,Clothing,Cap,11,937,0.15,8760.95,6699.55,2061.4
+11715,2025-08-26,South,Priya Sharma,Clothing,Cap,1,1414,0.1,1272.6,919.1,353.5
+11716,2024-11-03,North,Karan Mehta,Groceries,Coffee Beans,5,648,0,3240,2106.0,1134.0
+11717,2024-08-12,South,Aman Gupta,Furniture,Sofa,12,18075,0.15,184365.0,140985.0,43380.0
+11718,2025-02-13,East,Rohit Verma,Groceries,Tea Box,2,572,0.15,972.4,743.6,228.8
+11719,2024-03-08,West,Sneha Iyer,Clothing,T-Shirt,7,2238,0,15666,10182.9,5483.1
+11720,2025-01-14,South,Sneha Iyer,Electronics,Laptop,8,26774,0.05,203482.4,139224.8,64257.6
+11721,2024-08-28,South,Rohit Verma,Clothing,Jeans,3,2730,0.2,6552.0,5323.5,1228.5
+11722,2024-03-25,North,Divya Nair,Electronics,Headphones,1,10633,0,10633,6911.45,3721.55
+11723,2025-12-15,North,Sneha Iyer,Furniture,Office Chair,3,5873,0.15,14976.15,11452.35,3523.8
+11724,2025-12-03,North,Aman Gupta,Clothing,Cap,3,709,0.1,1914.3,1382.55,531.75
+11725,2024-03-25,North,Priya Sharma,Electronics,Tablet,3,26415,0.1,71320.5,51509.25,19811.25
+11726,2024-10-25,East,Priya Sharma,Electronics,Tablet,2,31099,0.15,52868.3,40428.7,12439.6
+11727,2025-12-17,South,Divya Nair,Electronics,Smartwatch,5,2899,0,14495,9421.75,5073.25
+11728,2025-12-12,East,Karan Mehta,Groceries,Coffee Beans,5,490,0.05,2327.5,1592.5,735.0
+11729,2024-08-28,South,Priya Sharma,Clothing,Jacket,8,935,0,7480,4862.0,2618.0
+11730,2024-03-01,North,Sneha Iyer,Electronics,Smartphone,3,10586,0,31758,20642.7,11115.3
+11731,2025-12-05,South,Divya Nair,Clothing,Cap,8,802,0.15,5453.6,4170.4,1283.2
+11732,2025-11-18,West,Divya Nair,Clothing,Jeans,1,1900,0,1900,1235.0,665.0
+11733,2024-03-08,East,Sneha Iyer,Electronics,Headphones,3,33411,0.2,80186.4,65151.45,15034.95
+11734,2025-12-27,South,Rohit Verma,Clothing,Sneakers,12,1589,0.1,17161.2,12394.2,4767.0
+11735,2025-12-17,South,Rohit Verma,Furniture,Office Chair,7,17454,0,122178,79415.7,42762.3
+11736,2024-05-23,West,Rohit Verma,Furniture,Bed Frame,4,15192,0,60768,39499.2,21268.8
+11737,2025-10-08,East,Rohit Verma,Clothing,Jacket,1,3460,0,3460,2249.0,1211.0
+11738,2024-08-04,East,Karan Mehta,Furniture,Bookshelf,7,20849,0,145943,94862.95,51080.05
+11739,2025-03-21,East,Karan Mehta,Electronics,Smartwatch,8,3717,0.05,28249.2,19328.4,8920.8
+11740,2025-08-26,West,Sneha Iyer,Electronics,Smartwatch,10,38279,0,382790,248813.5,133976.5
+11741,2025-04-05,North,Priya Sharma,Clothing,Jacket,11,1917,0,21087,13706.55,7380.45
+11742,2025-06-27,South,Sneha Iyer,Furniture,Office Chair,4,1573,0,6292,4089.8,2202.2
+11743,2024-10-07,East,Karan Mehta,Groceries,Rice 5kg,11,298,0.1,2950.2,2130.7,819.5
+11744,2025-11-08,South,Sneha Iyer,Clothing,T-Shirt,9,2532,0,22788,14812.2,7975.8
+11745,2024-01-15,East,Divya Nair,Groceries,Rice 5kg,4,212,0.15,720.8,551.2,169.6
+11746,2024-09-21,East,Sneha Iyer,Furniture,Bookshelf,3,8187,0,24561,15964.65,8596.35
+11747,2024-04-09,North,Aman Gupta,Clothing,Jacket,3,1281,0.2,3074.4,2497.95,576.45
+11748,2024-10-03,West,Rohit Verma,Furniture,Office Chair,2,19017,0,38034,24722.1,13311.9
+11749,2025-05-07,East,Aman Gupta,Clothing,T-Shirt,6,1075,0,6450,4192.5,2257.5
+11750,2024-01-19,South,Priya Sharma,Electronics,Headphones,6,11308,0,67848,44101.2,23746.8
+11751,2025-05-05,East,Sneha Iyer,Clothing,T-Shirt,7,3477,0,24339,15820.35,8518.65
+11752,2024-06-20,West,Karan Mehta,Furniture,Bed Frame,12,8930,0.05,101802.0,69654.0,32148.0
+11753,2025-07-24,East,Divya Nair,Groceries,Coffee Beans,6,543,0,3258,2117.7,1140.3
+11754,2024-01-04,East,Divya Nair,Clothing,T-Shirt,6,1590,0,9540,6201.0,3339.0
+11755,2024-05-17,North,Karan Mehta,Electronics,Tablet,3,31826,0.15,81156.3,62060.7,19095.6
+11756,2024-12-14,North,Divya Nair,Electronics,Tablet,6,16924,0,101544,66003.6,35540.4
+11757,2024-02-09,East,Divya Nair,Electronics,Headphones,3,17726,0,53178,34565.7,18612.3
+11758,2025-02-25,East,Aman Gupta,Electronics,Tablet,8,21010,0,168080,109252.0,58828.0
+11759,2024-10-18,North,Priya Sharma,Clothing,Jeans,9,710,0,6390,4153.5,2236.5
+11760,2024-04-07,East,Aman Gupta,Clothing,Jacket,3,2684,0,8052,5233.8,2818.2
+11761,2024-08-25,East,Karan Mehta,Electronics,Laptop,9,6020,0.2,43344.0,35217.0,8127.0
+11762,2025-12-08,East,Aman Gupta,Clothing,Cap,7,2021,0.15,12024.95,9195.55,2829.4
+11763,2024-12-07,South,Aman Gupta,Clothing,T-Shirt,2,737,0,1474,958.1,515.9
+11764,2025-04-25,North,Rohit Verma,Clothing,Sneakers,3,1314,0,3942,2562.3,1379.7
+11765,2024-06-21,North,Divya Nair,Furniture,Bed Frame,1,8657,0,8657,5627.05,3029.95
+11766,2024-06-22,North,Divya Nair,Furniture,Sofa,9,20397,0.2,146858.4,119322.45,27535.95
+11767,2024-07-11,South,Aman Gupta,Groceries,Tea Box,7,477,0,3339,2170.35,1168.65
+11768,2025-06-24,South,Sneha Iyer,Clothing,Jacket,10,1478,0,14780,9607.0,5173.0
+11769,2025-09-23,East,Divya Nair,Electronics,Smartwatch,10,33415,0.1,300735.0,217197.5,83537.5
+11770,2024-07-14,South,Divya Nair,Clothing,Jeans,10,1319,0.15,11211.5,8573.5,2638.0
+11771,2024-02-11,North,Divya Nair,Furniture,Desk,2,5856,0,11712,7612.8,4099.2
+11772,2025-08-11,North,Divya Nair,Electronics,Smartphone,1,27889,0.05,26494.55,18127.85,8366.7
+11773,2024-05-27,East,Rohit Verma,Furniture,Office Chair,7,23111,0,161777,105155.05,56621.95
+11774,2025-03-30,South,Sneha Iyer,Furniture,Desk,6,23318,0.05,132912.6,90940.2,41972.4
+11775,2025-05-15,North,Rohit Verma,Clothing,Sneakers,1,949,0.2,759.2,616.85,142.35
+11776,2024-03-02,East,Priya Sharma,Groceries,Tea Box,7,370,0,2590,1683.5,906.5
+11777,2024-06-30,West,Karan Mehta,Groceries,Rice 5kg,2,390,0.15,663.0,507.0,156.0
+11778,2024-08-17,East,Sneha Iyer,Groceries,Cooking Oil,7,305,0.05,2028.25,1387.75,640.5
+11779,2024-05-16,West,Sneha Iyer,Electronics,Smartphone,4,36959,0,147836,96093.4,51742.6
+11780,2024-10-01,East,Divya Nair,Clothing,Cap,2,2415,0,4830,3139.5,1690.5
+11781,2025-02-17,North,Priya Sharma,Electronics,Headphones,5,17321,0.1,77944.5,56293.25,21651.25
+11782,2025-09-20,North,Priya Sharma,Furniture,Sofa,1,24098,0.05,22893.1,15663.7,7229.4
+11783,2025-08-04,West,Priya Sharma,Clothing,T-Shirt,3,3252,0.05,9268.2,6341.4,2926.8
+11784,2024-09-14,South,Divya Nair,Clothing,Cap,7,2615,0,18305,11898.25,6406.75
+11785,2024-04-08,South,Priya Sharma,Groceries,Coffee Beans,6,562,0.2,2697.6,2191.8,505.8
+11786,2024-09-03,South,Sneha Iyer,Clothing,Sneakers,9,612,0.1,4957.2,3580.2,1377.0
+11787,2024-05-20,North,Priya Sharma,Furniture,Sofa,8,19030,0,152240,98956.0,53284.0
+11788,2025-11-28,South,Divya Nair,Groceries,Cooking Oil,4,117,0,468,304.2,163.8
+11789,2024-01-12,East,Divya Nair,Groceries,Rice 5kg,10,428,0,4280,2782.0,1498.0
+11790,2025-09-18,East,Karan Mehta,Electronics,Headphones,9,42029,0.15,321521.85,245869.65,75652.2
+11791,2024-10-10,West,Priya Sharma,Furniture,Office Chair,7,4779,0.1,30107.7,21744.45,8363.25
+11792,2024-08-22,West,Divya Nair,Clothing,T-Shirt,6,2578,0,15468,10054.2,5413.8
+11793,2024-01-28,North,Divya Nair,Electronics,Tablet,5,13418,0.15,57026.5,43608.5,13418.0
+11794,2024-02-16,South,Priya Sharma,Furniture,Desk,3,16601,0.05,47312.85,32371.95,14940.9
+11795,2024-08-19,North,Divya Nair,Furniture,Office Chair,12,13514,0.2,129734.4,105409.2,24325.2
+11796,2024-11-02,North,Priya Sharma,Groceries,Cooking Oil,8,463,0,3704,2407.6,1296.4
+11797,2025-06-29,North,Aman Gupta,Furniture,Sofa,3,3899,0,11697,7603.05,4093.95
+11798,2025-03-21,East,Divya Nair,Furniture,Desk,9,23688,0.1,191872.8,138574.8,53298.0
+11799,2024-12-03,South,Sneha Iyer,Groceries,Cooking Oil,7,365,0,2555,1660.75,894.25
+11800,2024-09-23,South,Sneha Iyer,Furniture,Office Chair,5,19045,0.2,76180.0,61896.25,14283.75
